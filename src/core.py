@@ -90,7 +90,8 @@ def chunks(p):
     course=course_name(p)
     for location,body in pages(p):
         for part in re.split(r'(?m)(?=^#+\s)',body):
-            lines=[re.sub(r'\s+',' ',x.replace('\ufffd','').strip()) for x in part.splitlines() if x.strip()]
+            lines=[re.sub(r'\s+',' ',re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f\ufffd\ue000-\uf8ff]','',x).strip())
+                   for x in part.splitlines() if x.strip()]
             if not lines: continue
             if lines[0].startswith('#'):
                 heading=lines.pop(0).lstrip('# ')
@@ -101,7 +102,7 @@ def chunks(p):
             body2=' '.join(lines)
             for i in range(0,len(body2),320):
                 s=body2[i:i+380]
-                if s and s not in seen:
+                if s and not is_noise_text(s) and s not in seen:
                     seen.add(s)
                     chunk_id=hashlib.md5(
                         f'{source}|{location}|{heading}|{s}'.encode('utf-8')
@@ -294,6 +295,29 @@ def is_content_bigram(term):
     return True
 
 
+def is_noise_text(text):
+    """过滤纯符号、控制字符、替换字符和重复乱码，不删除正常的短标题。"""
+    raw = str(text or '')
+    flat = re.sub(r'\s+', ' ', raw).strip()
+    if not flat:
+        return True
+    meaningful = len(re.findall(r'[\u4e00-\u9fffA-Za-z0-9]', flat))
+    if len(flat) >= 24 and meaningful / len(flat) < 0.34:
+        return True
+    bad_chars = len(re.findall(r'[\x00-\x08\x0b\x0c\x0e-\x1f\ufffd\ue000-\uf8ff]', raw))
+    if len(raw) >= 16 and bad_chars / len(raw) > 0.04:
+        return True
+    if len(flat) >= 30:
+        counts = {}
+        for ch in flat:
+            counts[ch] = counts.get(ch, 0) + 1
+        if max(counts.values()) / len(flat) > 0.62:
+            return True
+    if len(flat) <= 48 and re.fullmatch(r'[\s\d\.\-—_/\\:：、，,。.·*#]+', flat):
+        return True
+    return False
+
+
 def term_occurs(term, text):
     term = norm(term)
     text = norm(text)
@@ -430,6 +454,8 @@ class Index:
         hits=[]
         for j in np.argsort(-score):
             row=self.rows[j]
+            if is_noise_text(row.text):
+                continue
             if course and course != '全部课程' and row.source.split('/', 1)[0] != course:
                 continue
             overlap=words.intersection(self.keys[j])
@@ -452,7 +478,8 @@ rules=[
 
 def evidence_snippet(text, terms, width=280):
     """优先截取包含查询术语的位置，避免只显示代码或章节开头。"""
-    flat = re.sub(r'\s+', ' ', str(text or '')).strip()
+    flat = re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f\ufffd\ue000-\uf8ff]', '', str(text or ''))
+    flat = re.sub(r'\s+', ' ', flat).strip()
     if len(flat) <= width:
         return flat
     lower = flat.lower()

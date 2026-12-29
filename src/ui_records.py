@@ -61,6 +61,8 @@ def normalize_history_record(record):
                for h in record.get('hits') or [] if isinstance(h,dict) or isinstance(h,(tuple,list)) and len(h)>=3]
     for k in ('q','answer','tip','test','reason','kind'):
         r[k]=str(r.get(k) or '暂无记录')
+    if r.get('rate') is None and r.get('mastery') == 0.5:
+        r['mastery']=None
     r['term_cards']=r.get('term_cards') or []
     tags=[]
     for t in r.get('tags') or []:

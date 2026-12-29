@@ -1,6 +1,6 @@
 import streamlit as st
 from learning import enrich, LEVELS
-from learning_ui import planner, practice
+from learning_ui import planner
 from ui_pages import checklist, history_page
 from core import *
 from datetime import datetime
@@ -91,8 +91,7 @@ if a.open:
             reference=right.text_area('正确答案或教师解析',key='reference')
             topic=left.text_input('主要知识点（可选）',key='topic',max_chars=40)
             level=right.selectbox('题目难度',list(LEVELS),index=1,key='difficulty')
-            remote=st.checkbox('另请模型诊断并生成变式题',disabled=not ai)
-            st.caption('仅保存在本机；启用模型后会发送题目、作答和引用片段。')
+            st.caption('诊断和复习建议优先依据本地规则与课件证据；启用大模型回答时会发送问题、作答和引用片段。')
         with st.container(horizontal=True):
             submit=st.button('生成复盘',type='primary')
             st.button('清空',on_click=fill_question,args=('',))
@@ -109,7 +108,7 @@ if a.open:
             r.update(created_at=datetime.now().isoformat(timespec='seconds'),course=course,
                      answer_mode='拒答' if not r['hits'] else ('模型生成' if generated else '本地摘录'))
             r.update(student=student.strip(),reference=reference.strip(),difficulty=level)
-            enrich(idx,r,records,student.strip(),reference.strip(),topic.strip(),level,ai and remote and generated)
+            enrich(idx,r,records,student.strip(),reference.strip(),topic.strip(),level,False)
             records.append(normalize_history_record(r.copy()))
             with history.open('a',encoding='utf8') as f: f.write(json.dumps(r,ensure_ascii=False)+'\n')
             st.session_state.last=r
@@ -119,7 +118,6 @@ if a.open:
                 st.warning('生成接口未返回有效结果，已切换原文摘录。')
             r=st.session_state.last
             result(normalize_history_record(r.copy()), records)
-            practice(r,'current'+r.get('created_at',''))
 if b.open:
     with b:
         checklist(records)
