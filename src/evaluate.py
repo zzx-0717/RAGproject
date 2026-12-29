@@ -168,7 +168,7 @@ def report(summary):
     for name in ('检索对比','归因准确率','拒答表现'):
         path = DOCS / 'figures' / (name + '.png')
         lines.append(f'![{name}](figures/{name}.png)\n')
-    (DOCS / '报告.md').write_text('\n'.join(lines), encoding='utf8')
+    # 实验报告由人工整理，不再自动生成 docs/报告.md。
     print('\n'.join(lines[:9]))
 
 
