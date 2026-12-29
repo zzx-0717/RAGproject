@@ -54,7 +54,7 @@ def evidence(r):
             '核对结果':state,
         })
     if any(x['可信度']=='较低' for x in rows):
-        st.warning('部分证据需要人工核对。')
+        st.warning('部分引用与答案的词项重合较低，建议结合下方原文确认。')
     with st.expander('引用一致性检查'):
         st.dataframe(pd.DataFrame(rows),hide_index=True,width='stretch')
 

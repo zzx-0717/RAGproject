@@ -164,7 +164,7 @@ def audit(r):
         tokens=set(terms(norm(re.sub(r'\[\d+\]','',' '.join(pieces)))))
         coverage=len(tokens & set(terms(norm(blob))))/max(1,len(tokens))
         sim=h.get('vector_score')
-        state='未引用' if not pieces else '建议人工确认' if coverage<.5 or sim is None or sim<.55 else '词项支持较多'
+        state='未引用' if not pieces else '引用支持较弱' if coverage<.5 or sim is None or sim<.55 else '词项支持较多'
         out.append((n,citation(h),sim,coverage,state))
     return out
 

@@ -171,7 +171,7 @@ def term_cards(r):
         aliases = [a for a in card.get('aliases', []) if a and a != card.get('term')]
         source = card.get('source', '')
         location = card.get('location', '')
-        source_text = escape(citation(card)) if source else '来源待校对'
+        source_text = escape(citation(card)) if source else '来源信息待补全'
         definition = short(card.get('definition') or '定义待补充，请对照原文。',180)
         html.append(f'''
         <div class="term-card">

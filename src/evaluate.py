@@ -1,5 +1,4 @@
 """使用课件语料和人工构造测试集进行检索、归因与拒答评测。"""
-import csv
 import json
 from pathlib import Path
 from importlib.util import find_spec
@@ -80,20 +79,6 @@ def evaluate(idx, cases, mode):
                  for k, *_ in rules},
         details=details)
     return stats
-
-
-def template(details):
-    """仅第一次写入空表，避免重跑覆盖人工评分。"""
-    path = DATA / 'human_evaluation_template.csv'
-    if path.exists():
-        return
-    fields = ('id question mode retrieval_correct answer_correct reference_supported '
-              'attribution_reasonable suggestion_usable refusal_reasonable overall_score reviewer_comment')
-    with path.open('x', encoding='utf-8-sig', newline='') as f:
-        writer = csv.DictWriter(f, fieldnames=fields.split())
-        writer.writeheader()
-        for d in details[:30]:
-            writer.writerow(dict(id=d['id'], question=d['expected']['q'], mode=d['mode']))
 
 
 def fmt(metric):
@@ -186,7 +171,7 @@ def load_material_rows():
 
 
 def main():
-    """运行三种模式并保存汇总、逐题结果和人工模板。"""
+    """运行三种模式并保存汇总和逐题结果。"""
     DOCS.mkdir(exist_ok=True)
     idx = Index(load_material_rows())
     case_files = [DATA / 'test_questions.json']
@@ -211,7 +196,6 @@ def main():
     for m,s in modes.items():
         (DOCS / f'{m}.json').write_text(json.dumps(s['details'], ensure_ascii=False, indent=2), encoding='utf8')
     (DOCS / 'evaluation_summary.json').write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding='utf8')
-    template(modes['混合']['details'])
     if find_spec('matplotlib'):
         from plot_evaluation import plot
         plot(modes)

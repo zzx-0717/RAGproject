@@ -51,7 +51,7 @@ def source_for_tag(record, tag):
         for h in hits:
             if tag and term_key_in_query(norm(tag),norm(h.get(field) or '')):
                 return citation(h)
-    return '参考来源（待核对） · '+citation(hits[0]) if hits else '暂无直接来源，需补充课件或人工核对'
+    return '参考来源信息不完整 · '+citation(hits[0]) if hits else '暂无直接来源，请补充课件或核对原文'
 
 
 def normalize_history_record(record):
