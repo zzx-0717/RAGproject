@@ -237,3 +237,5 @@ Thumbs.db
 data/practice_attempts.jsonl
 data/review_progress.json
 src/backup/
+
+.idea/
