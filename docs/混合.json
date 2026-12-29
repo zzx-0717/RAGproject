@@ -1,0 +1,4203 @@
+[
+  {
+    "id": 1,
+    "mode": "混合",
+    "expected": {
+      "q": "BM25和词频是什么关系",
+      "kind": "概念不清",
+      "tags": [
+        "BM25"
+      ],
+      "answer": "BM25 是关键词检索算法，根据词频、逆文档频率和文档长度打分。词频增加时收益逐渐饱和。它适合精确术语匹配，不能直接理解同义改写。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "BM25和词频是什么关系",
+      "kind": "概念不清",
+      "tags": [
+        "bm25"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] BM25（课程笔记）：BM25 是关键词检索算法，根据词频、逆文档频率和文档长度打分。词频增加时收益逐渐饱和。它适合精确术语匹配，不能直接理解同义改写。\n\n[2] RAG（课程笔记）：RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。",
+      "tip": "用自己的话说明“bm25”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“bm25”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "BM25",
+          "text": "BM25 是关键词检索算法，根据词频、逆文档频率和文档长度打分。词频增加时收益逐渐饱和。它适合精确术语匹配，不能直接理解同义改写。",
+          "location": "课程笔记",
+          "chunk_id": "d47b70bb433ea6a2",
+          "score": 0.9034504568576813,
+          "vector_score": 0.6521121263504028
+        },
+        {
+          "source": "课程笔记.md",
+          "title": "RAG",
+          "text": "RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。",
+          "location": "课程笔记",
+          "chunk_id": "3f4cd193d1cf0913",
+          "score": 0.4519526622420289,
+          "vector_score": 0.47463172674179077
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "关键词检索",
+          "english": "bm25",
+          "aliases": [
+            "bm25"
+          ],
+          "definition": "",
+          "source": "",
+          "location": "",
+          "frequency": 1,
+          "confidence": "medium"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "BM25"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 2,
+    "mode": "混合",
+    "expected": {
+      "q": "忘了BM25的打分因素",
+      "kind": "记忆不牢",
+      "tags": [
+        "BM25"
+      ],
+      "answer": "BM25 是关键词检索算法，根据词频、逆文档频率和文档长度打分。词频增加时收益逐渐饱和。它适合精确术语匹配，不能直接理解同义改写。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "忘了BM25的打分因素",
+      "kind": "记忆不牢",
+      "tags": [
+        "bm25"
+      ],
+      "reason": "当前按“记忆不牢”生成复习动作。",
+      "answer": "[1] BM25（课程笔记）：BM25 是关键词检索算法，根据词频、逆文档频率和文档长度打分。词频增加时收益逐渐饱和。它适合精确术语匹配，不能直接理解同义改写。\n\n[2] RAG（课程笔记）：RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。",
+      "tip": "遮住原文，默写“bm25”的定义、关键参数和一个例子，再对照[1]补全遗漏。",
+      "test": "不看资料，复述“bm25”的输入、输出和适用场景。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "BM25",
+          "text": "BM25 是关键词检索算法，根据词频、逆文档频率和文档长度打分。词频增加时收益逐渐饱和。它适合精确术语匹配，不能直接理解同义改写。",
+          "location": "课程笔记",
+          "chunk_id": "d47b70bb433ea6a2",
+          "score": 0.8564139252901077,
+          "vector_score": 0.5475865006446838
+        },
+        {
+          "source": "课程笔记.md",
+          "title": "RAG",
+          "text": "RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。",
+          "location": "课程笔记",
+          "chunk_id": "3f4cd193d1cf0913",
+          "score": 0.48089729397442516,
+          "vector_score": 0.4787032902240753
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "关键词检索",
+          "english": "bm25",
+          "aliases": [
+            "bm25"
+          ],
+          "definition": "",
+          "source": "",
+          "location": "",
+          "frequency": 1,
+          "confidence": "medium"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "BM25"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 3,
+    "mode": "混合",
+    "expected": {
+      "q": "BM25参数写错了怎么排查",
+      "kind": "计算或操作失误",
+      "tags": [
+        "BM25"
+      ],
+      "answer": "BM25 是关键词检索算法，根据词频、逆文档频率和文档长度打分。词频增加时收益逐渐饱和。它适合精确术语匹配，不能直接理解同义改写。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "BM25参数写错了怎么排查",
+      "kind": "计算或操作失误",
+      "tags": [
+        "bm25"
+      ],
+      "reason": "当前按“计算或操作失误”生成复习动作。",
+      "answer": "[1] BM25（课程笔记）：BM25 是关键词检索算法，根据词频、逆文档频率和文档长度打分。词频增加时收益逐渐饱和。它适合精确术语匹配，不能直接理解同义改写。\n\n[2] 6.9 参考资料与延伸阅读（第337页）：2009/08/26：感谢网友告知习题部分，找出 /etc 下面容量大于 50k 的那题，应使用 -type f 或 ls -ld 来 避免目录内重复显示！ 2015/06/04：将旧的基于 CentOS 5 的文章移动到此处。 2015/06/24：感谢网友“学习日记博客”的告知，whereis 以前一直写错了！这次给它订正一下！感 谢！ 2015/08/25：感谢网友“学习日记博客”的告知，cp 的参数内， -a 不仅代表 -pdr ！因为有 SELinux 的影响的关系！ 6.9 参考资料与延伸阅读 - 337 - 本文档使用 看云 构建\n\n[3] 6.9 参考资料与延伸阅读（第337页）：……005/07/25：在 SUID/SGID/SBIT 部分，依据 netman 与 小州 兄的建议，修改了部分的叙述！ 2006/04/09：在 rmdir 的范例内，少了一个 -p 的参数！ 2006/06/15：经由讨论区网友 dm421 的通知，发现 chattr 的部分关于 d 写错了，已订正。 2006/08/22：增加 rm 的一些简单的说明！尤其是“ rm ./-aaa- ”的删除方法！ 2008/09/23：将针对FC4版写的数据移到此处 2008/09/29：加入权限与指令的关系一节，并新增情境仿真题目喔！大家帮忙除错一下！ 2009/……",
+      "tip": "把“bm25”相关的输入、参数、单位和中间结果逐项列出，手工复算并定位第一个出错步骤。",
+      "test": "改变一个输入或参数，重新计算并说明结果为什么变化。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "BM25",
+          "text": "BM25 是关键词检索算法，根据词频、逆文档频率和文档长度打分。词频增加时收益逐渐饱和。它适合精确术语匹配，不能直接理解同义改写。",
+          "location": "课程笔记",
+          "chunk_id": "d47b70bb433ea6a2",
+          "score": 0.8515254116058351,
+          "vector_score": 0.5367231369018555
+        },
+        {
+          "source": "07_Linux与工具/鸟哥的 Linux 私房菜：基础学习篇 第四版.pdf",
+          "title": "6.9 参考资料与延伸阅读",
+          "text": " 2009/08/26：感谢网友告知习题部分，找出 /etc 下面容量大于 50k 的那题，应使用 -type f 或 ls -ld 来 避免目录内重复显示！ 2015/06/04：将旧的基于 CentOS 5 的文章移动到此处。 2015/06/24：感谢网友“学习日记博客”的告知，whereis 以前一直写错了！这次给它订正一下！感 谢！ 2015/08/25：感谢网友“学习日记博客”的告知，cp 的参数内， -a 不仅代表 -pdr ！因为有 SELinux 的影响的关系！ 6.9 参考资料与延伸阅读 - 337 - 本文档使用 看云 构建",
+          "location": "第337页",
+          "chunk_id": "f0c3be0c95711309",
+          "score": 0.748016547244587,
+          "vector_score": 0.6347684860229492
+        },
+        {
+          "source": "07_Linux与工具/鸟哥的 Linux 私房菜：基础学习篇 第四版.pdf",
+          "title": "6.9 参考资料与延伸阅读",
+          "text": "功能。 2005/07/25：在 SUID/SGID/SBIT 部分，依据 netman 与 小州 兄的建议，修改了部分的叙述！ 2006/04/09：在 rmdir 的范例内，少了一个 -p 的参数！ 2006/06/15：经由讨论区网友 dm421 的通知，发现 chattr 的部分关于 d 写错了，已订正。 2006/08/22：增加 rm 的一些简单的说明！尤其是“ rm ./-aaa- ”的删除方法！ 2008/09/23：将针对FC4版写的数据移到此处 2008/09/29：加入权限与指令的关系一节，并新增情境仿真题目喔！大家帮忙除错一下！ 2009/08/18：加入符号法的方式来处理 SUID/SGID/SBIT 啰！ 2009/08/26：感谢网友告知习题部分，找出 /etc 下面容量大于 50k 的那题，应使用 -type f 或 ",
+          "location": "第337页",
+          "chunk_id": "fb1edd3e5e556f29",
+          "score": 0.7222886498809985,
+          "vector_score": 0.6834779977798462
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "关键词检索",
+          "english": "bm25",
+          "aliases": [
+            "bm25"
+          ],
+          "definition": "",
+          "source": "",
+          "location": "",
+          "frequency": 1,
+          "confidence": "medium"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "BM25"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 4,
+    "mode": "混合",
+    "expected": {
+      "q": "向量检索为什么可以匹配同义表达",
+      "kind": "概念不清",
+      "tags": [
+        "向量检索"
+      ],
+      "answer": "向量检索把问题与段落编码成稠密向量，通过相似度召回语义接近的内容。归一化后内积等于余弦相似度。它能匹配同义表达，但可能漏掉精确编号。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "向量检索为什么可以匹配同义表达",
+      "kind": "概念不清",
+      "tags": [
+        "语义搜索"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] 向量检索（课程笔记）：向量检索把问题与段落编码成稠密向量，通过相似度召回语义接近的内容。归一化后内积等于余弦相似度。它能匹配同义表达，但可能漏掉精确编号。\n\n[2] RAG（课程笔记）：RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。\n\n[3] 幻灯片62：METEOR评估指标 METEOR计算流程 METEOR考虑语序一致 METEOR同义词处理 综合准确率和召回率，考虑整个语料库表现，包含同义词匹配功能。 利用WordNet扩展同义词库，对词形变化的词进行部分匹配。 通过chunk分析，比较候选译文和参考译文的语序一致程度。 计算最佳匹配的准确率和召回率的调和平均，评估句子流畅性。 1.4.3 生成任务指标 （3）METEOR",
+      "tip": "用自己的话说明“语义搜索”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“语义搜索”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "向量检索",
+          "text": "向量检索把问题与段落编码成稠密向量，通过相似度召回语义接近的内容。归一化后内积等于余弦相似度。它能匹配同义表达，但可能漏掉精确编号。",
+          "location": "课程笔记",
+          "chunk_id": "da0820d014565fef",
+          "score": 0.9366706883907319,
+          "vector_score": 0.7259348630905151
+        },
+        {
+          "source": "课程笔记.md",
+          "title": "RAG",
+          "text": "RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。",
+          "location": "课程笔记",
+          "chunk_id": "3f4cd193d1cf0913",
+          "score": 0.4573044554367153,
+          "vector_score": 0.5598629117012024
+        },
+        {
+          "source": "01_人工智能与机器学习/第1章-绪论.pptx",
+          "title": "幻灯片62",
+          "text": "METEOR评估指标 METEOR计算流程 METEOR考虑语序一致 METEOR同义词处理 综合准确率和召回率，考虑整个语料库表现，包含同义词匹配功能。 利用WordNet扩展同义词库，对词形变化的词进行部分匹配。 通过chunk分析，比较候选译文和参考译文的语序一致程度。 计算最佳匹配的准确率和召回率的调和平均，评估句子流畅性。 1.4.3 生成任务指标 （3）METEOR",
+          "location": "幻灯片62",
+          "chunk_id": "8eb074db938f12b9",
+          "score": 0.4269684879252107,
+          "vector_score": 0.5827088356018066
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "语义搜索",
+          "english": "",
+          "aliases": [
+            "向量检索"
+          ],
+          "definition": "",
+          "source": "",
+          "location": "",
+          "frequency": 1,
+          "confidence": "medium"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "向量检索"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 5,
+    "mode": "混合",
+    "expected": {
+      "q": "记不清向量检索的相似度算法",
+      "kind": "记忆不牢",
+      "tags": [
+        "向量检索"
+      ],
+      "answer": "向量检索把问题与段落编码成稠密向量，通过相似度召回语义接近的内容。归一化后内积等于余弦相似度。它能匹配同义表达，但可能漏掉精确编号。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "记不清向量检索的相似度算法",
+      "kind": "记忆不牢",
+      "tags": [
+        "语义搜索"
+      ],
+      "reason": "当前按“记忆不牢”生成复习动作。",
+      "answer": "[1] 向量检索（课程笔记）：向量检索把问题与段落编码成稠密向量，通过相似度召回语义接近的内容。归一化后内积等于余弦相似度。它能匹配同义表达，但可能漏掉精确编号。\n\n[2] 幻灯片64：Greedy Matching是计算两句话中相似度最高词的平均余弦相似度，关注点在于找出关键词。 Greedy Matching 算法 采用向量极值法计算句向量，通过余弦相似度衡量句子间的相似度。 Vector Extrema Embedding Average是计算语句相似度的方法，它通过加权平均词向量得到句向量，再用余弦相似度衡量两者间的相似度。 Embedding Average 1.4.3 生成任务指标 （5）词向量评价指标 词向量：将句子转换为向量表示\n\n[3] 第668页：……索引为i的任意词的独热向量表示，我们创建了一个全 为0的长度为N的向量，并将位置i的元素设置为1。这样，每个词都被表示为一个长度为N的向量，可以直接 由神经网络使用。 虽然独热向量很容易构建，但它们通常不是一个好的选择。一个主要原因是独热向量不能准确表达不同词之 间的相似度，比如我们经常使用的“余弦相似度”。对于向量x, y ∈Rd，它们的余弦相似度是它们之间角度的 余弦： x⊤y ∥x∥∥y∥∈[−1, 1]. (14.1.1) 由于任意两个不同词的独热向量之间的余弦相似度为0，所以独热向量不能编码词之间的相似性。 650 14. 自然语言处理：预训练",
+      "tip": "遮住原文，默写“语义搜索”的定义、关键参数和一个例子，再对照[1]补全遗漏。",
+      "test": "不看资料，复述“语义搜索”的输入、输出和适用场景。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "向量检索",
+          "text": "向量检索把问题与段落编码成稠密向量，通过相似度召回语义接近的内容。归一化后内积等于余弦相似度。它能匹配同义表达，但可能漏掉精确编号。",
+          "location": "课程笔记",
+          "chunk_id": "da0820d014565fef",
+          "score": 0.9217692470550538,
+          "vector_score": 0.6928205490112305
+        },
+        {
+          "source": "01_人工智能与机器学习/第1章-绪论.pptx",
+          "title": "幻灯片64",
+          "text": "Greedy Matching是计算两句话中相似度最高词的平均余弦相似度，关注点在于找出关键词。 Greedy Matching 算法 采用向量极值法计算句向量，通过余弦相似度衡量句子间的相似度。 Vector Extrema Embedding Average是计算语句相似度的方法，它通过加权平均词向量得到句向量，再用余弦相似度衡量两者间的相似度。 Embedding Average 1.4.3 生成任务指标 （5）词向量评价指标 词向量：将句子转换为向量表示",
+          "location": "幻灯片64",
+          "chunk_id": "957c397048fcb0ac",
+          "score": 0.7267380619415085,
+          "vector_score": 0.7014849185943604
+        },
+        {
+          "source": "01_人工智能与机器学习/d2l-zh-pytorch.pdf",
+          "title": "第668页",
+          "text": "（词典大小）为N，每 个词对应一个从0到N−1的不同整数（索引）。为了得到索引为i的任意词的独热向量表示，我们创建了一个全 为0的长度为N的向量，并将位置i的元素设置为1。这样，每个词都被表示为一个长度为N的向量，可以直接 由神经网络使用。 虽然独热向量很容易构建，但它们通常不是一个好的选择。一个主要原因是独热向量不能准确表达不同词之 间的相似度，比如我们经常使用的“余弦相似度”。对于向量x, y ∈Rd，它们的余弦相似度是它们之间角度的 余弦： x⊤y ∥x∥∥y∥∈[−1, 1]. (14.1.1) 由于任意两个不同词的独热向量之间的余弦相似度为0，所以独热向量不能编码词之间的相似性。 650 14. 自然语言处理：预训练",
+          "location": "第668页",
+          "chunk_id": "e3bd2a88eef4dff8",
+          "score": 0.5952788616793969,
+          "vector_score": 0.6199245452880859
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "语义搜索",
+          "english": "",
+          "aliases": [
+            "向量检索"
+          ],
+          "definition": "",
+          "source": "",
+          "location": "",
+          "frequency": 1,
+          "confidence": "medium"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "向量检索"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 6,
+    "mode": "混合",
+    "expected": {
+      "q": "向量检索归一化操作出错",
+      "kind": "计算或操作失误",
+      "tags": [
+        "向量检索"
+      ],
+      "answer": "向量检索把问题与段落编码成稠密向量，通过相似度召回语义接近的内容。归一化后内积等于余弦相似度。它能匹配同义表达，但可能漏掉精确编号。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "向量检索归一化操作出错",
+      "kind": "计算或操作失误",
+      "tags": [
+        "语义搜索"
+      ],
+      "reason": "当前按“计算或操作失误”生成复习动作。",
+      "answer": "[1] 向量检索（课程笔记）：向量检索把问题与段落编码成稠密向量，通过相似度召回语义接近的内容。归一化后内积等于余弦相似度。它能匹配同义表达，但可能漏掉精确编号。\n\n[2] RAG（课程笔记）：RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。\n\n[3] 5.5.3 层规范化（幻灯片65）：层规范化（Layer normalization,LN） BN使用小批量样本对每一个维度的特征进行归一化 LN对单个样本以层为单位，对每一层的所有维度的特征进行归一化 记第 层的第 个特征为 ，第 层的特征总数为 ，LN执行如下操作： LN一般对不同的特征使用不同的伸缩因子和偏移因子 计算第 层的特征的均值和方差 将每个特征归一化 乘以伸缩因子 ，加上偏移因子",
+      "tip": "把“语义搜索”相关的输入、参数、单位和中间结果逐项列出，手工复算并定位第一个出错步骤。",
+      "test": "改变一个输入或参数，重新计算并说明结果为什么变化。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "向量检索",
+          "text": "向量检索把问题与段落编码成稠密向量，通过相似度召回语义接近的内容。归一化后内积等于余弦相似度。它能匹配同义表达，但可能漏掉精确编号。",
+          "location": "课程笔记",
+          "chunk_id": "da0820d014565fef",
+          "score": 0.9229107952117921,
+          "vector_score": 0.6953573226928711
+        },
+        {
+          "source": "课程笔记.md",
+          "title": "RAG",
+          "text": "RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。",
+          "location": "课程笔记",
+          "chunk_id": "3f4cd193d1cf0913",
+          "score": 0.5897535653038559,
+          "vector_score": 0.6180736422538757
+        },
+        {
+          "source": "01_人工智能与机器学习/5深度学习-第五章 优化算法.pptx",
+          "title": "5.5.3 层规范化",
+          "text": "层规范化（Layer normalization,LN） BN使用小批量样本对每一个维度的特征进行归一化 LN对单个样本以层为单位，对每一层的所有维度的特征进行归一化 记第 层的第 个特征为 ，第 层的特征总数为 ，LN执行如下操作： LN一般对不同的特征使用不同的伸缩因子和偏移因子 计算第 层的特征的均值和方差 将每个特征归一化 乘以伸缩因子 ，加上偏移因子",
+          "location": "幻灯片65",
+          "chunk_id": "7ba68f8090ff8784",
+          "score": 0.523580300504355,
+          "vector_score": 0.5740386247634888
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "语义搜索",
+          "english": "",
+          "aliases": [
+            "向量检索"
+          ],
+          "definition": "",
+          "source": "",
+          "location": "",
+          "frequency": 1,
+          "confidence": "medium"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "向量检索"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 7,
+    "mode": "混合",
+    "expected": {
+      "q": "Rerank能找回漏掉的段落吗",
+      "kind": "概念不清",
+      "tags": [
+        "Rerank"
+      ],
+      "answer": "Rerank 即重排序，位于初步召回之后、生成之前。它对问题和候选段落重新打分，无法找回没有进入候选集的资料。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "Rerank能找回漏掉的段落吗",
+      "kind": "概念不清",
+      "tags": [
+        "rerank"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] Rerank（课程笔记）：Rerank 即重排序，位于初步召回之后、生成之前。它对问题和候选段落重新打分，无法找回没有进入候选集的资料。\n\n[2] 向量检索（课程笔记）：向量检索把问题与段落编码成稠密向量，通过相似度召回语义接近的内容。归一化后内积等于余弦相似度。它能匹配同义表达，但可能漏掉精确编号。\n\n[3] 第710页：ort os import random import torch from d2l import torch as d2l 在WikiText‐2数据集中，每行代表一个段落，其中在任意标点符号及其前面的词元之间插入空格。保留至少 有两句话的段落。为了简单起见，我们仅使用句号作为分隔符来拆分句子。我们将更复杂的句子拆分技术的 讨论留在本节末尾的练习中。 #@save d2l.DATA_HUB['wikitext-2'] = ( 'https://s3.amazonaws.com/research.metamind.io/wikitext/' 'wikit……",
+      "tip": "用自己的话说明“rerank”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“rerank”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "Rerank",
+          "text": "Rerank 即重排序，位于初步召回之后、生成之前。它对问题和候选段落重新打分，无法找回没有进入候选集的资料。",
+          "location": "课程笔记",
+          "chunk_id": "6870c805048cf559",
+          "score": 0.8929233765602114,
+          "vector_score": 0.6287186145782471
+        },
+        {
+          "source": "课程笔记.md",
+          "title": "向量检索",
+          "text": "向量检索把问题与段落编码成稠密向量，通过相似度召回语义接近的内容。归一化后内积等于余弦相似度。它能匹配同义表达，但可能漏掉精确编号。",
+          "location": "课程笔记",
+          "chunk_id": "da0820d014565fef",
+          "score": 0.49434008396349227,
+          "vector_score": 0.4878271520137787
+        },
+        {
+          "source": "01_人工智能与机器学习/d2l-zh-pytorch.pdf",
+          "title": "第710页",
+          "text": "ort os import random import torch from d2l import torch as d2l 在WikiText‐2数据集中，每行代表一个段落，其中在任意标点符号及其前面的词元之间插入空格。保留至少 有两句话的段落。为了简单起见，我们仅使用句号作为分隔符来拆分句子。我们将更复杂的句子拆分技术的 讨论留在本节末尾的练习中。 #@save d2l.DATA_HUB['wikitext-2'] = ( 'https://s3.amazonaws.com/research.metamind.io/wikitext/' 'wikitext-2-v1.zip', '3c914d17d80b1459be871a5039ac23e752a53cbe') #@save def _read_wiki(data_dir): (continu",
+          "location": "第710页",
+          "chunk_id": "446053db568a9ceb",
+          "score": 0.45043869324017916,
+          "vector_score": 0.5324575901031494
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "重排序",
+          "english": "rerank",
+          "aliases": [
+            "rerank"
+          ],
+          "definition": "",
+          "source": "",
+          "location": "",
+          "frequency": 1,
+          "confidence": "medium"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "Rerank"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 8,
+    "mode": "混合",
+    "expected": {
+      "q": "Rerank在生成之后执行吗",
+      "kind": "流程混淆",
+      "tags": [
+        "Rerank"
+      ],
+      "answer": "Rerank 即重排序，位于初步召回之后、生成之前。它对问题和候选段落重新打分，无法找回没有进入候选集的资料。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "Rerank在生成之后执行吗",
+      "kind": "流程混淆",
+      "tags": [
+        "rerank"
+      ],
+      "reason": "当前按“流程混淆”生成复习动作。",
+      "answer": "[1] Rerank（课程笔记）：Rerank 即重排序，位于初步召回之后、生成之前。它对问题和候选段落重新打分，无法找回没有进入候选集的资料。\n\n[2] RAG（课程笔记）：RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。\n\n[3] 第907页：log/messages 可以进行轮替的动作， 然后执行 了轮替之后，再给他加入这个属性！请特别留意的是，那个 /bin/kill -HUP ... 的意义，这一行的目的在于 将系统的 rsyslogd 重新以其参数文件 （rsyslog.conf） 的数据读入一次！也可以想成是 reload 的意思 啦！ 由于我们创建了一个新的空的记录文件，如果不执行此一行来重新启动服务的话， 那么记录的时候 将会发生错误呦！（请回到第十六章读一下 kill 后面的 signal 的内容说明） 18.3.2 实际测试 logrotate 的动作 好了，设置完成之后，我……",
+      "tip": "按顺序写出“rerank”的输入、处理步骤、输出和每步依赖，标出最容易颠倒的两步。",
+      "test": "画出流程图，说明上一步的输出如何成为下一步的输入。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "Rerank",
+          "text": "Rerank 即重排序，位于初步召回之后、生成之前。它对问题和候选段落重新打分，无法找回没有进入候选集的资料。",
+          "location": "课程笔记",
+          "chunk_id": "6870c805048cf559",
+          "score": 0.853827658891678,
+          "vector_score": 0.5418392419815063
+        },
+        {
+          "source": "课程笔记.md",
+          "title": "RAG",
+          "text": "RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。",
+          "location": "课程笔记",
+          "chunk_id": "3f4cd193d1cf0913",
+          "score": 0.5061680341980827,
+          "vector_score": 0.5128371715545654
+        },
+        {
+          "source": "07_Linux与工具/鸟哥的 Linux 私房菜：基础学习篇 第四版.pdf",
+          "title": "第907页",
+          "text": "log/messages 可以进行轮替的动作， 然后执行 了轮替之后，再给他加入这个属性！请特别留意的是，那个 /bin/kill -HUP ... 的意义，这一行的目的在于 将系统的 rsyslogd 重新以其参数文件 （rsyslog.conf） 的数据读入一次！也可以想成是 reload 的意思 啦！ 由于我们创建了一个新的空的记录文件，如果不执行此一行来重新启动服务的话， 那么记录的时候 将会发生错误呦！（请回到第十六章读一下 kill 后面的 signal 的内容说明） 18.3.2 实际测试 logrotate 的动作 好了，设置完成之后，我们来测试看看这样的设置是否可行呢？给他执行下面的指令： [root@study ~]# logrotate [-vf] logfile 选项与参数： -v ：启动显示模式，会显示 logrotate ",
+          "location": "第907页",
+          "chunk_id": "33794071a2b2d9a8",
+          "score": 0.48998525968248774,
+          "vector_score": 0.5051941275596619
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "重排序",
+          "english": "rerank",
+          "aliases": [
+            "rerank"
+          ],
+          "definition": "",
+          "source": "",
+          "location": "",
+          "frequency": 1,
+          "confidence": "medium"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "Rerank"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 9,
+    "mode": "混合",
+    "expected": {
+      "q": "忘了重排序的用途",
+      "kind": "记忆不牢",
+      "tags": [
+        "Rerank"
+      ],
+      "answer": "Rerank 即重排序，位于初步召回之后、生成之前。它对问题和候选段落重新打分，无法找回没有进入候选集的资料。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "忘了重排序的用途",
+      "kind": "记忆不牢",
+      "tags": [
+        "rerank"
+      ],
+      "reason": "当前按“记忆不牢”生成复习动作。",
+      "answer": "[1] Rerank（课程笔记）：Rerank 即重排序，位于初步召回之后、生成之前。它对问题和候选段落重新打分，无法找回没有进入候选集的资料。\n\n[2] RAG（课程笔记）：RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。",
+      "tip": "遮住原文，默写“rerank”的定义、关键参数和一个例子，再对照[1]补全遗漏。",
+      "test": "不看资料，复述“rerank”的输入、输出和适用场景。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "Rerank",
+          "text": "Rerank 即重排序，位于初步召回之后、生成之前。它对问题和候选段落重新打分，无法找回没有进入候选集的资料。",
+          "location": "课程笔记",
+          "chunk_id": "6870c805048cf559",
+          "score": 0.8912041074037553,
+          "vector_score": 0.6248980164527893
+        },
+        {
+          "source": "课程笔记.md",
+          "title": "RAG",
+          "text": "RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。",
+          "location": "课程笔记",
+          "chunk_id": "3f4cd193d1cf0913",
+          "score": 0.6398577421922421,
+          "vector_score": 0.5325676202774048
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "重排序",
+          "english": "rerank",
+          "aliases": [
+            "rerank"
+          ],
+          "definition": "",
+          "source": "",
+          "location": "",
+          "frequency": 1,
+          "confidence": "medium"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "Rerank"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 10,
+    "mode": "混合",
+    "expected": {
+      "q": "RAG是什么",
+      "kind": "概念不清",
+      "tags": [
+        "RAG"
+      ],
+      "answer": "RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "RAG是什么",
+      "kind": "概念不清",
+      "tags": [
+        "rag"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] RAG（课程笔记）：RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。\n\n[2] 12.5 大语言模型驱动的智能体系统：推理关键技术（幻灯片31）：● RAG研究范式不断发展，主要分为三种类型：朴素RAG、高级RAG和模块化RAG\n\n[3] 12.5 大语言模型驱动的智能体系统：推理关键技术（幻灯片30）：● 检索增强生成 RAG",
+      "tip": "用自己的话说明“rag”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“rag”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "RAG",
+          "text": "RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。",
+          "location": "课程笔记",
+          "chunk_id": "3f4cd193d1cf0913",
+          "score": 0.8073655695692756,
+          "vector_score": 0.5112313032150269
+        },
+        {
+          "source": "01_人工智能与机器学习/12深度学习-第十二章 大模型.pptx",
+          "title": "12.5 大语言模型驱动的智能体系统：推理关键技术",
+          "text": "● RAG研究范式不断发展，主要分为三种类型：朴素RAG、高级RAG和模块化RAG",
+          "location": "幻灯片31",
+          "chunk_id": "8bdc95bea6c80f16",
+          "score": 0.7811999809741974,
+          "vector_score": 0.469333291053772
+        },
+        {
+          "source": "01_人工智能与机器学习/12深度学习-第十二章 大模型.pptx",
+          "title": "12.5 大语言模型驱动的智能体系统：推理关键技术",
+          "text": "● 检索增强生成 RAG",
+          "location": "幻灯片30",
+          "chunk_id": "14ff1927bbc28832",
+          "score": 0.7155357716982016,
+          "vector_score": 0.4077390432357788
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "检索增强生成",
+          "english": "rag",
+          "aliases": [
+            "rag"
+          ],
+          "definition": "",
+          "source": "",
+          "location": "",
+          "frequency": 1,
+          "confidence": "medium"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "RAG"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 11,
+    "mode": "混合",
+    "expected": {
+      "q": "RAG建索引和编码顺序",
+      "kind": "流程混淆",
+      "tags": [
+        "RAG"
+      ],
+      "answer": "RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "RAG建索引和编码顺序",
+      "kind": "流程混淆",
+      "tags": [
+        "rag",
+        "索引"
+      ],
+      "reason": "当前按“流程混淆”生成复习动作。",
+      "answer": "[1] RAG（课程笔记）：RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。\n\n[2] 第70页：案例 1：忽略大小写的用户名查询 关键注意：函数索引只对查询中字面量匹配建索引时的表达式生效： 案例 2：日期维度查询 -- 对 UPPER(name) 的结果建索引 CREATE INDEX idx_upper_name ON users ((UPPER(name))); -- 对 DATE(create_time) 的结果建索引 CREATE INDEX idx_date_created ON orders ((DATE(create_time))); -- 对 JSON 字段提取建索引（需 CAST 转类型） CREATE INDEX idx_js……\n\n[3] 第69页：场景 3：哈希列索引 对长字符串计算哈希值，对哈希列建索引，等值查询效率极高。 MySQL 8.0 函数索引 MySQL 8.0.13+ 支持直接对函数/表达式的结果建索引，底层通过隐藏的虚拟生成列实现。 语法：表达式必须用双括号包裹。 SELECT * FROM users WHERE id_card_reverse LIKE CONCAT(REVERSE('110101199001011234'), '%'); sql -- 添加 CRC32 哈希列 ALTER TABLE users ADD COLUMN email_crc INT UNSIGNE……",
+      "tip": "按顺序写出“rag”的输入、处理步骤、输出和每步依赖，标出最容易颠倒的两步。",
+      "test": "画出流程图，说明上一步的输出如何成为下一步的输入。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "RAG",
+          "text": "RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。",
+          "location": "课程笔记",
+          "chunk_id": "3f4cd193d1cf0913",
+          "score": 0.9391559708118439,
+          "vector_score": 0.6870132684707642
+        },
+        {
+          "source": "04_数据结构与算法/索引原理详解.md(1).pdf",
+          "title": "第70页",
+          "text": "案例 1：忽略大小写的用户名查询 关键注意：函数索引只对查询中字面量匹配建索引时的表达式生效： 案例 2：日期维度查询 -- 对 UPPER(name) 的结果建索引 CREATE INDEX idx_upper_name ON users ((UPPER(name))); -- 对 DATE(create_time) 的结果建索引 CREATE INDEX idx_date_created ON orders ((DATE(create_time))); -- 对 JSON 字段提取建索引（需 CAST 转类型） CREATE INDEX idx_json_name ON employees ((CAST(data->>'$.name' AS CHAR(30)))); sql -- 没有函数索引时，UPPER(name) 导致索引失效 EXPLAI",
+          "location": "第70页",
+          "chunk_id": "a42768933d6d5911",
+          "score": 0.7348618093104782,
+          "vector_score": 0.6280933022499084
+        },
+        {
+          "source": "04_数据结构与算法/索引原理详解.md(1).pdf",
+          "title": "第69页",
+          "text": "场景 3：哈希列索引 对长字符串计算哈希值，对哈希列建索引，等值查询效率极高。 MySQL 8.0 函数索引 MySQL 8.0.13+ 支持直接对函数/表达式的结果建索引，底层通过隐藏的虚拟生成列实现。 语法：表达式必须用双括号包裹。 SELECT * FROM users WHERE id_card_reverse LIKE CONCAT(REVERSE('110101199001011234'), '%'); sql -- 添加 CRC32 哈希列 ALTER TABLE users ADD COLUMN email_crc INT UNSIGNED GENERATED ALWAYS AS (CRC32(email)) STORED; CREATE INDEX idx_email_crc ON users (email_crc); -- 查询（",
+          "location": "第69页",
+          "chunk_id": "edf25cc5566ed53a",
+          "score": 0.6375208021963885,
+          "vector_score": 0.6242830753326416
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "检索增强生成",
+          "english": "rag",
+          "aliases": [
+            "rag"
+          ],
+          "definition": "",
+          "source": "",
+          "location": "",
+          "frequency": 1,
+          "confidence": "medium"
+        },
+        {
+          "term": "索引",
+          "english": "Index",
+          "aliases": [
+            "Index"
+          ],
+          "definition": "索引（Index）是一种特殊的数据结构，其核心目的是加速数据检索。",
+          "source": "04_数据结构与算法/索引原理详解.md(1).pdf",
+          "location": "第1页",
+          "frequency": 1,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "RAG"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 12,
+    "mode": "混合",
+    "expected": {
+      "q": "记不清检索增强生成的全称",
+      "kind": "记忆不牢",
+      "tags": [
+        "RAG"
+      ],
+      "answer": "RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "记不清检索增强生成的全称",
+      "kind": "记忆不牢",
+      "tags": [
+        "rag"
+      ],
+      "reason": "当前按“记忆不牢”生成复习动作。",
+      "answer": "[1] RAG（课程笔记）：RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。\n\n[2] 12.5 大语言模型驱动的智能体系统：推理关键技术（幻灯片30）：● 检索增强生成 RAG\n\n[3] 12.5 大语言模型驱动的智能体系统：推理关键技术（幻灯片31）：● RAG研究范式不断发展，主要分为三种类型：朴素RAG、高级RAG和模块化RAG",
+      "tip": "遮住原文，默写“rag”的定义、关键参数和一个例子，再对照[1]补全遗漏。",
+      "test": "不看资料，复述“rag”的输入、输出和适用场景。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "RAG",
+          "text": "RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。",
+          "location": "课程笔记",
+          "chunk_id": "3f4cd193d1cf0913",
+          "score": 0.8525393874422769,
+          "vector_score": 0.6116175651550293
+        },
+        {
+          "source": "01_人工智能与机器学习/12深度学习-第十二章 大模型.pptx",
+          "title": "12.5 大语言模型驱动的智能体系统：推理关键技术",
+          "text": "● 检索增强生成 RAG",
+          "location": "幻灯片30",
+          "chunk_id": "14ff1927bbc28832",
+          "score": 0.7638889460270056,
+          "vector_score": 0.5151905417442322
+        },
+        {
+          "source": "01_人工智能与机器学习/12深度学习-第十二章 大模型.pptx",
+          "title": "12.5 大语言模型驱动的智能体系统：推理关键技术",
+          "text": "● RAG研究范式不断发展，主要分为三种类型：朴素RAG、高级RAG和模块化RAG",
+          "location": "幻灯片31",
+          "chunk_id": "8bdc95bea6c80f16",
+          "score": 0.7418427479267121,
+          "vector_score": 0.3818727731704712
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "检索增强生成",
+          "english": "rag",
+          "aliases": [
+            "rag"
+          ],
+          "definition": "",
+          "source": "",
+          "location": "",
+          "frequency": 1,
+          "confidence": "medium"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "RAG"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 13,
+    "mode": "混合",
+    "expected": {
+      "q": "Shuffle为什么要分组",
+      "kind": "概念不清",
+      "tags": [
+        "Shuffle"
+      ],
+      "answer": "Shuffle 位于 Map 输出与 Reduce 处理之间，负责按键分区、传输、排序和分组，让相同键的数据交给同一 Reduce 任务。它不是 Map 结束前的清洗步骤，传输可与其他 Map 任务重叠。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "Shuffle为什么要分组",
+      "kind": "概念不清",
+      "tags": [
+        "Shuffle"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] Shuffle（课程笔记）：Shuffle 位于 Map 输出与 Reduce 处理之间，负责按键分区、传输、排序和分组，让相同键的数据交给同一 Reduce 任务。它不是 Map 结束前的清洗步骤，传输可与其他 Map 任务重叠。",
+      "tip": "用自己的话说明“Shuffle”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“Shuffle”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "Shuffle",
+          "text": "Shuffle 位于 Map 输出与 Reduce 处理之间，负责按键分区、传输、排序和分组，让相同键的数据交给同一 Reduce 任务。它不是 Map 结束前的清洗步骤，传输可与其他 Map 任务重叠。",
+          "location": "课程笔记",
+          "chunk_id": "554ead1be2670107",
+          "score": 0.8206628761870916,
+          "vector_score": 0.5598690509796143
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "Shuffle",
+          "english": "",
+          "aliases": [],
+          "definition": "",
+          "source": "01_人工智能与机器学习/d2l-zh-pytorch.pdf",
+          "location": "第114页",
+          "frequency": 44,
+          "confidence": "medium"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "Shuffle"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 14,
+    "mode": "混合",
+    "expected": {
+      "q": "Shuffle在Map阶段之前吗",
+      "kind": "流程混淆",
+      "tags": [
+        "Shuffle"
+      ],
+      "answer": "Shuffle 位于 Map 输出与 Reduce 处理之间，负责按键分区、传输、排序和分组，让相同键的数据交给同一 Reduce 任务。它不是 Map 结束前的清洗步骤，传输可与其他 Map 任务重叠。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "Shuffle在Map阶段之前吗",
+      "kind": "流程混淆",
+      "tags": [
+        "Shuffle",
+        "map"
+      ],
+      "reason": "当前按“流程混淆”生成复习动作。",
+      "answer": "[1] Shuffle（课程笔记）：Shuffle 位于 Map 输出与 Reduce 处理之间，负责按键分区、传输、排序和分组，让相同键的数据交给同一 Reduce 任务。它不是 Map 结束前的清洗步骤，传输可与其他 Map 任务重叠。\n\n[2] 第6页：MapReduce的编程 l 各个map函数对所划分的数据并行处理，从不同的输入数据产生 不同的中间结果输出 l 各个reduce也各自并行计算，各自负责处理不同的中间结果 l 数据集合进行reduce处理之前,必须等到所有的map函数做完 l 在进入reduce前需要有一个同步障(barrier) Ø 这个阶段也负责对map的中间结果数据进行收集整理(aggregation & shuffle)处理,以便reduce更有效地计算最终结果, Ƙ 最 终汇总所有reduce 的输出结果即可获得最终结果\n\n[3] 第54页：9.2 开启Map 输出阶段压缩（MR 引擎） 开启map 输出阶段压缩可以减少job 中map 和Reduce task 间数据传输量。具体配置如 下： 1）案例实操： （1）开启hive 中间传输数据压缩功能 hive (default)>set hive.exec.compress.intermediate=true; （2）开启mapreduce 中map 输出压缩功能",
+      "tip": "按顺序写出“Shuffle”的输入、处理步骤、输出和每步依赖，标出最容易颠倒的两步。",
+      "test": "画出流程图，说明上一步的输出如何成为下一步的输入。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "Shuffle",
+          "text": "Shuffle 位于 Map 输出与 Reduce 处理之间，负责按键分区、传输、排序和分组，让相同键的数据交给同一 Reduce 任务。它不是 Map 结束前的清洗步骤，传输可与其他 Map 任务重叠。",
+          "location": "课程笔记",
+          "chunk_id": "554ead1be2670107",
+          "score": 0.8296556030857946,
+          "vector_score": 0.4936967194080353
+        },
+        {
+          "source": "02_大数据_Hadoop_Hive/第08章 MapReduce应用编程开发.pdf",
+          "title": "第6页",
+          "text": "MapReduce的编程 l 各个map函数对所划分的数据并行处理，从不同的输入数据产生 不同的中间结果输出 l 各个reduce也各自并行计算，各自负责处理不同的中间结果 l 数据集合进行reduce处理之前,必须等到所有的map函数做完 l 在进入reduce前需要有一个同步障(barrier) Ø 这个阶段也负责对map的中间结果数据进行收集整理(aggregation & shuffle)处理,以便reduce更有效地计算最终结果, Ƙ 最 终汇总所有reduce 的输出结果即可获得最终结果",
+          "location": "第6页",
+          "chunk_id": "410f236fad2e6e16",
+          "score": 0.79344877243042,
+          "vector_score": 0.45210838317871094
+        },
+        {
+          "source": "02_大数据_Hadoop_Hive/尚硅谷大数据技术之Hive(1).pdf",
+          "title": "第54页",
+          "text": " 9.2 开启Map 输出阶段压缩（MR 引擎） 开启map 输出阶段压缩可以减少job 中map 和Reduce task 间数据传输量。具体配置如 下： 1）案例实操： （1）开启hive 中间传输数据压缩功能 hive (default)>set hive.exec.compress.intermediate=true; （2）开启mapreduce 中map 输出压缩功能",
+          "location": "第54页",
+          "chunk_id": "6b39b579211809d9",
+          "score": 0.7186792441142591,
+          "vector_score": 0.48420965671539307
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "Shuffle",
+          "english": "",
+          "aliases": [],
+          "definition": "",
+          "source": "01_人工智能与机器学习/d2l-zh-pytorch.pdf",
+          "location": "第114页",
+          "frequency": 44,
+          "confidence": "medium"
+        },
+        {
+          "term": "映射",
+          "english": "map",
+          "aliases": [
+            "map"
+          ],
+          "definition": "（2）关联容器：非线性容器，根据键进行快速存储、检索数据的容器，如集合（set）、映射（map）。",
+          "source": "05_Java与编程基础/第六次课 泛型及容器-new.pptx",
+          "location": "幻灯片15",
+          "frequency": 1,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "Shuffle"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 15,
+    "mode": "混合",
+    "expected": {
+      "q": "忘记Shuffle的功能",
+      "kind": "记忆不牢",
+      "tags": [
+        "Shuffle"
+      ],
+      "answer": "Shuffle 位于 Map 输出与 Reduce 处理之间，负责按键分区、传输、排序和分组，让相同键的数据交给同一 Reduce 任务。它不是 Map 结束前的清洗步骤，传输可与其他 Map 任务重叠。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "忘记Shuffle的功能",
+      "kind": "记忆不牢",
+      "tags": [
+        "Shuffle"
+      ],
+      "reason": "当前按“记忆不牢”生成复习动作。",
+      "answer": "[1] 第228页：学者还是很容易忘记啦！ 4.2.3 重要的几个热键[Tab], [ctrl]-c, [ctrl]-d 在继续后面章节的学习之前，这里很需要跟大家再来报告一件事，那就是我们的文字模式里头具有很多的 功能组合键， 这些按键可以辅助我们进行指令的编写与程序的中断呢！这几个按键请大家务必要记住的！ 很重要喔！ [Tab]按键 [Tab]按键就是在键盘的大写灯切换按键（[Caps Lock]）上面的那个按键！在各种Unix-Like的Shell当 中， 这个[Tab]按键算是Linux的Bash shell最棒的功能之一了！他具有“命令补全”与“文件补齐”的功 能……\n\n[2] Shuffle（课程笔记）：Shuffle 位于 Map 输出与 Reduce 处理之间，负责按键分区、传输、排序和分组，让相同键的数据交给同一 Reduce 任务。它不是 Map 结束前的清洗步骤，传输可与其他 Map 任务重叠。",
+      "tip": "遮住原文，默写“Shuffle”的定义、关键参数和一个例子，再对照[1]补全遗漏。",
+      "test": "不看资料，复述“Shuffle”的输入、输出和适用场景。",
+      "hits": [
+        {
+          "source": "07_Linux与工具/鸟哥的 Linux 私房菜：基础学习篇 第四版.pdf",
+          "title": "第228页",
+          "text": " 学者还是很容易忘记啦！ 4.2.3 重要的几个热键[Tab], [ctrl]-c, [ctrl]-d 在继续后面章节的学习之前，这里很需要跟大家再来报告一件事，那就是我们的文字模式里头具有很多的 功能组合键， 这些按键可以辅助我们进行指令的编写与程序的中断呢！这几个按键请大家务必要记住的！ 很重要喔！ [Tab]按键 [Tab]按键就是在键盘的大写灯切换按键（[Caps Lock]）上面的那个按键！在各种Unix-Like的Shell当 中， 这个[Tab]按键算是Linux的Bash shell最棒的功能之一了！他具有“命令补全”与“文件补齐”的功 能喔！ 重点是，可以避免我们打错指令或文件名称呢！很棒吧！但是[Tab]按键在不同的地方输入，会有 不一样的结果喔！ 我们举下面的例子来说明。上一小节我们不是提到 cal 这个指令吗？如果我在命令行输",
+          "location": "第228页",
+          "chunk_id": "c65590e0063d1ed9",
+          "score": 0.7760784753801506,
+          "vector_score": 0.6496766209602356
+        },
+        {
+          "source": "课程笔记.md",
+          "title": "Shuffle",
+          "text": "Shuffle 位于 Map 输出与 Reduce 处理之间，负责按键分区、传输、排序和分组，让相同键的数据交给同一 Reduce 任务。它不是 Map 结束前的清洗步骤，传输可与其他 Map 任务重叠。",
+          "location": "课程笔记",
+          "chunk_id": "554ead1be2670107",
+          "score": 0.7707562044322966,
+          "vector_score": 0.5090553760528564
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "Shuffle",
+          "english": "",
+          "aliases": [],
+          "definition": "",
+          "source": "01_人工智能与机器学习/d2l-zh-pytorch.pdf",
+          "location": "第114页",
+          "frequency": 44,
+          "confidence": "medium"
+        }
+      ]
+    },
+    "top1": false,
+    "source_top1": false,
+    "source_top4": true,
+    "covered_tags": [
+      "Shuffle"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 16,
+    "mode": "混合",
+    "expected": {
+      "q": "文本分块太短有什么影响",
+      "kind": "概念不清",
+      "tags": [
+        "文本分块"
+      ],
+      "answer": "文本分块在编码前按章节和长度切分资料。块太长会引入噪声，太短会丢失上下文。相邻块适当重叠能保留跨边界信息。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "文本分块太短有什么影响",
+      "kind": "概念不清",
+      "tags": [
+        "切块"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] 文本分块（课程笔记）：文本分块在编码前按章节和长度切分资料。块太长会引入噪声，太短会丢失上下文。相邻块适当重叠能保留跨边界信息。\n\n[2] 第12页：HDFS核心设计 §数据副本的存放策略 数据分块存储和副本的存放，是保证可靠性和高性能的关键 将每个文件的数据进行分块存储 每一个数据块又保存有多个副本 这些数据块副本分布在不同的机器节点上\n\n[3] 15.6 针对序列级和词元级应用微调BERT（第749页）：词元级。在序列层次上，介绍了在单文本分类任务和 文本对分类（或回归）任务中，如何将文本输入的BERT表示转换为输出标签。在词元级别，我们将简要介绍 新的应用，如文本标注和问答，并说明BERT如何表示它们的输入并转换为输出标签。在微调期间，不同应用 之间的BERT所需的“最小架构更改”是额外的全连接层。在下游应用的监督学习期间，额外层的参数是从零 开始学习的，而预训练BERT模型中的所有参数都是微调的。 15.6.1 单文本分类 单文本分类将单个文本序列作为输入，并输出其分类结果。除了我们在这一章中探讨的情感分析之外，语言 可接受性语料库（Corpus o……",
+      "tip": "用自己的话说明“切块”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“切块”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "文本分块",
+          "text": "文本分块在编码前按章节和长度切分资料。块太长会引入噪声，太短会丢失上下文。相邻块适当重叠能保留跨边界信息。",
+          "location": "课程笔记",
+          "chunk_id": "e386813e2adc7011",
+          "score": 0.967058346271515,
+          "vector_score": 0.7934629917144775
+        },
+        {
+          "source": "02_大数据_Hadoop_Hive/第03章 HDFS入门.pdf",
+          "title": "第12页",
+          "text": "HDFS核心设计 §数据副本的存放策略 数据分块存储和副本的存放，是保证可靠性和高性能的关键 将每个文件的数据进行分块存储 每一个数据块又保存有多个副本 这些数据块副本分布在不同的机器节点上",
+          "location": "第12页",
+          "chunk_id": "ad34e56f5092f3b5",
+          "score": 0.4585060444678874,
+          "vector_score": 0.5815995931625366
+        },
+        {
+          "source": "01_人工智能与机器学习/d2l-zh-pytorch.pdf",
+          "title": "15.6 针对序列级和词元级应用微调BERT",
+          "text": "词元级。在序列层次上，介绍了在单文本分类任务和 文本对分类（或回归）任务中，如何将文本输入的BERT表示转换为输出标签。在词元级别，我们将简要介绍 新的应用，如文本标注和问答，并说明BERT如何表示它们的输入并转换为输出标签。在微调期间，不同应用 之间的BERT所需的“最小架构更改”是额外的全连接层。在下游应用的监督学习期间，额外层的参数是从零 开始学习的，而预训练BERT模型中的所有参数都是微调的。 15.6.1 单文本分类 单文本分类将单个文本序列作为输入，并输出其分类结果。除了我们在这一章中探讨的情感分析之外，语言 可接受性语料库（Corpus of Linguistic Acceptability，COLA）也是一个单文本分类的数据集，它的要求判 断给定的句子在语法上是否可以接受。(Warstadt et al., 2019)。例如，“I s",
+          "location": "第749页",
+          "chunk_id": "26101fe163a75d4a",
+          "score": 0.4142018419029204,
+          "vector_score": 0.5522158145904541
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "切块",
+          "english": "",
+          "aliases": [
+            "文本分块"
+          ],
+          "definition": "",
+          "source": "",
+          "location": "",
+          "frequency": 1,
+          "confidence": "medium"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "文本分块"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 17,
+    "mode": "混合",
+    "expected": {
+      "q": "文本分块与编码先后关系",
+      "kind": "流程混淆",
+      "tags": [
+        "文本分块"
+      ],
+      "answer": "文本分块在编码前按章节和长度切分资料。块太长会引入噪声，太短会丢失上下文。相邻块适当重叠能保留跨边界信息。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "文本分块与编码先后关系",
+      "kind": "流程混淆",
+      "tags": [
+        "切块"
+      ],
+      "reason": "当前按“流程混淆”生成复习动作。",
+      "answer": "[1] 文本分块（课程笔记）：文本分块在编码前按章节和长度切分资料。块太长会引入噪声，太短会丢失上下文。相邻块适当重叠能保留跨边界信息。\n\n[2] 第12页：HDFS核心设计 §数据副本的存放策略 数据分块存储和副本的存放，是保证可靠性和高性能的关键 将每个文件的数据进行分块存储 每一个数据块又保存有多个副本 这些数据块副本分布在不同的机器节点上\n\n[3] 7.定义解码器（第92页）：类似于EncoderRNN ，我们使用torch.nn.GRU 模块作为我们的解码器RNN。然而，这一次我们使 用单向GRU。需要注意的是，与编码器不同，我们将向解码器RNN每次提供一个单词。我们首先 得到当前单词的嵌入并应用抛出功能dropout 。接下来，我们将嵌入和最后的隐藏 状态转发给 GRU，得到当前的GRU输出和隐藏状态。然后，我们使用Attn模块作为一个层来获得专注权重，我 们将其乘以编码器的输出来获得我们的参与编码器输出。我们使用这个参与编码器输出作为文本 context 张量，它表示一个加权和，表示编码器输出的哪些部分需要注意。 在这里……",
+      "tip": "按顺序写出“切块”的输入、处理步骤、输出和每步依赖，标出最容易颠倒的两步。",
+      "test": "画出流程图，说明上一步的输出如何成为下一步的输入。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "文本分块",
+          "text": "文本分块在编码前按章节和长度切分资料。块太长会引入噪声，太短会丢失上下文。相邻块适当重叠能保留跨边界信息。",
+          "location": "课程笔记",
+          "chunk_id": "e386813e2adc7011",
+          "score": 0.9623731708526613,
+          "vector_score": 0.7830514907836914
+        },
+        {
+          "source": "02_大数据_Hadoop_Hive/第03章 HDFS入门.pdf",
+          "title": "第12页",
+          "text": "HDFS核心设计 §数据副本的存放策略 数据分块存储和副本的存放，是保证可靠性和高性能的关键 将每个文件的数据进行分块存储 每一个数据块又保存有多个副本 这些数据块副本分布在不同的机器节点上",
+          "location": "第12页",
+          "chunk_id": "ad34e56f5092f3b5",
+          "score": 0.5670643669142458,
+          "vector_score": 0.6123146414756775
+        },
+        {
+          "source": "01_人工智能与机器学习/PyTorch官方教程中文版.pdf",
+          "title": "7.定义解码器",
+          "text": "类似于EncoderRNN ，我们使用torch.nn.GRU 模块作为我们的解码器RNN。然而，这一次我们使 用单向GRU。需要注意的是，与编码器不同，我们将向解码器RNN每次提供一个单词。我们首先 得到当前单词的嵌入并应用抛出功能dropout 。接下来，我们将嵌入和最后的隐藏 状态转发给 GRU，得到当前的GRU输出和隐藏状态。然后，我们使用Attn模块作为一个层来获得专注权重，我 们将其乘以编码器的输出来获得我们的参与编码器输出。我们使用这个参与编码器输出作为文本 context 张量，它表示一个加权和，表示编码器输出的哪些部分需要注意。 在这里，我们使用线 性层linear layer 和softmax normalization 归一化来选择输出序列中的下一个单词。 混合前端笔记 与EncoderRNN 类似，此模块不包含任何依赖于数据的",
+          "location": "第92页",
+          "chunk_id": "1d489c67c911ab1a",
+          "score": 0.5383297692833388,
+          "vector_score": 0.5900191068649292
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "切块",
+          "english": "",
+          "aliases": [
+            "文本分块"
+          ],
+          "definition": "",
+          "source": "",
+          "location": "",
+          "frequency": 1,
+          "confidence": "medium"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "文本分块"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 18,
+    "mode": "混合",
+    "expected": {
+      "q": "文本分块长度参数写错",
+      "kind": "计算或操作失误",
+      "tags": [
+        "文本分块"
+      ],
+      "answer": "文本分块在编码前按章节和长度切分资料。块太长会引入噪声，太短会丢失上下文。相邻块适当重叠能保留跨边界信息。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "文本分块长度参数写错",
+      "kind": "计算或操作失误",
+      "tags": [
+        "切块"
+      ],
+      "reason": "当前按“计算或操作失误”生成复习动作。",
+      "answer": "[1] 文本分块（课程笔记）：文本分块在编码前按章节和长度切分资料。块太长会引入噪声，太短会丢失上下文。相邻块适当重叠能保留跨边界信息。\n\n[2] 15.1.4 整合代码（第725页）：……h_size) test_iter = d2l.load_array((test_features, torch.tensor(test_data[1])), batch_size, is_train=False) return train_iter, test_iter, vocab 小结 • 情感分析研究人们在文本中的情感，这被认为是一个文本分类问题，它将可变长度的文本序列进行转 换转换为固定长度的文本类别。 • 经过预处理后，我们可以使用词表将IMDb评论数据集加载到数据迭代器中。 练习 1. 我们可以修改本节中的哪些超参数来加速训练情感分析模型？\n\n[3] 第12页：HDFS核心设计 §数据副本的存放策略 数据分块存储和副本的存放，是保证可靠性和高性能的关键 将每个文件的数据进行分块存储 每一个数据块又保存有多个副本 这些数据块副本分布在不同的机器节点上",
+      "tip": "把“切块”相关的输入、参数、单位和中间结果逐项列出，手工复算并定位第一个出错步骤。",
+      "test": "改变一个输入或参数，重新计算并说明结果为什么变化。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "文本分块",
+          "text": "文本分块在编码前按章节和长度切分资料。块太长会引入噪声，太短会丢失上下文。相邻块适当重叠能保留跨边界信息。",
+          "location": "课程笔记",
+          "chunk_id": "e386813e2adc7011",
+          "score": 0.9548081612586976,
+          "vector_score": 0.7662403583526611
+        },
+        {
+          "source": "01_人工智能与机器学习/d2l-zh-pytorch.pdf",
+          "title": "15.1.4 整合代码",
+          "text": "ne in test_tokens]) train_iter = d2l.load_array((train_features, torch.tensor(train_data[1])), batch_size) test_iter = d2l.load_array((test_features, torch.tensor(test_data[1])), batch_size, is_train=False) return train_iter, test_iter, vocab 小结 • 情感分析研究人们在文本中的情感，这被认为是一个文本分类问题，它将可变长度的文本序列进行转 换转换为固定长度的文本类别。 • 经过预处理后，我们可以使用词表将IMDb评论数据集加载到数据迭代器中。 练习 1. 我们可以修改本节中的哪些超参数来加速训练情感分析模型？ ",
+          "location": "第725页",
+          "chunk_id": "598b397f6deb91d1",
+          "score": 0.5688985344812747,
+          "vector_score": 0.6198621988296509
+        },
+        {
+          "source": "02_大数据_Hadoop_Hive/第03章 HDFS入门.pdf",
+          "title": "第12页",
+          "text": "HDFS核心设计 §数据副本的存放策略 数据分块存储和副本的存放，是保证可靠性和高性能的关键 将每个文件的数据进行分块存储 每一个数据块又保存有多个副本 这些数据块副本分布在不同的机器节点上",
+          "location": "第12页",
+          "chunk_id": "ad34e56f5092f3b5",
+          "score": 0.5662033630909094,
+          "vector_score": 0.6091089248657227
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "切块",
+          "english": "",
+          "aliases": [
+            "文本分块"
+          ],
+          "definition": "",
+          "source": "",
+          "location": "",
+          "frequency": 1,
+          "confidence": "medium"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "文本分块"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 19,
+    "mode": "混合",
+    "expected": {
+      "q": "Prompt需要哪些内容",
+      "kind": "概念不清",
+      "tags": [
+        "Prompt"
+      ],
+      "answer": "Prompt 是提交给模型的提示词，应区分指令、用户问题与检索证据，限定回答依据并要求标注来源。证据不足时应拒答。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "Prompt需要哪些内容",
+      "kind": "概念不清",
+      "tags": [
+        "prompt"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] 12.3 大语言模型微调方法：Prompt Tuning（幻灯片15）：● Prompt Tuning 即提示词调优，是在进行大模型微调时，冻结预训练模型的参数，只对输入的提示词 Prompt 进行优化\n\n[2] Prompt（课程笔记）：Prompt 是提交给模型的提示词，应区分指令、用户问题与检索证据，限定回答依据并要求标注来源。证据不足时应拒答。\n\n[3] 10.8 本章习题（第550页）：……y clear * 简答题部分： 在 Linux 上可以找到哪些 shell（举出三个） ？那个文件记录可用的 shell ？而 Linux 默认的 shell 是？1） /bin/bash, /bin/tcsh, /bin/csh 2） /etc/shells 3） bash ，亦即是 /bin/bash。 你输入一串指令之后，发现前面写的一长串数据是错的，你想要删除光标所在处到最前面的指令串内 容，应该如何处理？按下 [crtl]+u 组合键即可！ 在 shell 环境下，有个提示字符 （prompt），他可以修改吗？要改什么？默认的提示字符内容是？",
+      "tip": "用自己的话说明“prompt”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“prompt”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "01_人工智能与机器学习/12深度学习-第十二章 大模型.pptx",
+          "title": "12.3 大语言模型微调方法：Prompt Tuning",
+          "text": "● Prompt Tuning 即提示词调优，是在进行大模型微调时，冻结预训练模型的参数，只对输入的提示词 Prompt 进行优化",
+          "location": "幻灯片15",
+          "chunk_id": "c83f4d3ca9a85c96",
+          "score": 0.804672490656376,
+          "vector_score": 0.4326055347919464
+        },
+        {
+          "source": "课程笔记.md",
+          "title": "Prompt",
+          "text": "Prompt 是提交给模型的提示词，应区分指令、用户问题与检索证据，限定回答依据并要求标注来源。证据不足时应拒答。",
+          "location": "课程笔记",
+          "chunk_id": "d24e524b84a82d43",
+          "score": 0.7873913537067634,
+          "vector_score": 0.49353036284446716
+        },
+        {
+          "source": "07_Linux与工具/鸟哥的 Linux 私房菜：基础学习篇 第四版.pdf",
+          "title": "10.8 本章习题",
+          "text": "的模样： [dmtsai@study ~]$ vim ~/.bash_logout date &gt;&gt; ~/.myhistory history 50 &gt;&gt; ~/.myhistory clear * 简答题部分： 在 Linux 上可以找到哪些 shell（举出三个） ？那个文件记录可用的 shell ？而 Linux 默认的 shell 是？1） /bin/bash, /bin/tcsh, /bin/csh 2） /etc/shells 3） bash ，亦即是 /bin/bash。 你输入一串指令之后，发现前面写的一长串数据是错的，你想要删除光标所在处到最前面的指令串内 容，应该如何处理？按下 [crtl]+u 组合键即可！ 在 shell 环境下，有个提示字符 （prompt），他可以修改吗？要改什么？默认的提示字符内容是？",
+          "location": "第550页",
+          "chunk_id": "eedc1f059e708dce",
+          "score": 0.7056401157601008,
+          "vector_score": 0.4667012691497803
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "有个提示字符",
+          "english": "prompt",
+          "aliases": [
+            "prompt"
+          ],
+          "definition": "在 shell 环境下，有个提示字符 （prompt），他可以修改吗？",
+          "source": "07_Linux与工具/鸟哥的 Linux 私房菜：基础学习篇 第四版.pdf",
+          "location": "第550页",
+          "frequency": 2,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": false,
+    "source_top1": false,
+    "source_top4": true,
+    "covered_tags": [
+      "Prompt"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 20,
+    "mode": "混合",
+    "expected": {
+      "q": "忘了提示词的约束",
+      "kind": "记忆不牢",
+      "tags": [
+        "Prompt"
+      ],
+      "answer": "Prompt 是提交给模型的提示词，应区分指令、用户问题与检索证据，限定回答依据并要求标注来源。证据不足时应拒答。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "忘了提示词的约束",
+      "kind": "记忆不牢",
+      "tags": [
+        "prompt"
+      ],
+      "reason": "当前按“记忆不牢”生成复习动作。",
+      "answer": "[1] 幻灯片6：互斥可以看成是同步的一种特殊情况，广义上的同步可定义为诸进程在执行时间上的约束，若这种约束是因为共享资源，则为互斥，否则为同步。\n\n[2] 12.3 大语言模型微调方法：Prompt Tuning（幻灯片15）：● Prompt Tuning 即提示词调优，是在进行大模型微调时，冻结预训练模型的参数，只对输入的提示词 Prompt 进行优化\n\n[3] Prompt（课程笔记）：Prompt 是提交给模型的提示词，应区分指令、用户问题与检索证据，限定回答依据并要求标注来源。证据不足时应拒答。",
+      "tip": "遮住原文，默写“prompt”的定义、关键参数和一个例子，再对照[1]补全遗漏。",
+      "test": "不看资料，复述“prompt”的输入、输出和适用场景。",
+      "hits": [
+        {
+          "source": "03_操作系统/2.4 进程同步.pptx",
+          "title": "幻灯片6",
+          "text": "互斥可以看成是同步的一种特殊情况，广义上的同步可定义为诸进程在执行时间上的约束，若这种约束是因为共享资源，则为互斥，否则为同步。",
+          "location": "幻灯片6",
+          "chunk_id": "7e81f700be31d74a",
+          "score": 0.793297815322876,
+          "vector_score": 0.5406618118286133
+        },
+        {
+          "source": "01_人工智能与机器学习/12深度学习-第十二章 大模型.pptx",
+          "title": "12.3 大语言模型微调方法：Prompt Tuning",
+          "text": "● Prompt Tuning 即提示词调优，是在进行大模型微调时，冻结预训练模型的参数，只对输入的提示词 Prompt 进行优化",
+          "location": "幻灯片15",
+          "chunk_id": "c83f4d3ca9a85c96",
+          "score": 0.7221774303400905,
+          "vector_score": 0.5102155208587646
+        },
+        {
+          "source": "课程笔记.md",
+          "title": "Prompt",
+          "text": "Prompt 是提交给模型的提示词，应区分指令、用户问题与检索证据，限定回答依据并要求标注来源。证据不足时应拒答。",
+          "location": "课程笔记",
+          "chunk_id": "d24e524b84a82d43",
+          "score": 0.7165354896567127,
+          "vector_score": 0.575799822807312
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "有个提示字符",
+          "english": "prompt",
+          "aliases": [
+            "prompt"
+          ],
+          "definition": "在 shell 环境下，有个提示字符 （prompt），他可以修改吗？",
+          "source": "07_Linux与工具/鸟哥的 Linux 私房菜：基础学习篇 第四版.pdf",
+          "location": "第550页",
+          "frequency": 2,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": false,
+    "source_top1": false,
+    "source_top4": true,
+    "covered_tags": [
+      "Prompt"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 21,
+    "mode": "混合",
+    "expected": {
+      "q": "Prompt写错导致引用缺失",
+      "kind": "计算或操作失误",
+      "tags": [
+        "Prompt"
+      ],
+      "answer": "Prompt 是提交给模型的提示词，应区分指令、用户问题与检索证据，限定回答依据并要求标注来源。证据不足时应拒答。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "Prompt写错导致引用缺失",
+      "kind": "计算或操作失误",
+      "tags": [
+        "prompt"
+      ],
+      "reason": "当前按“计算或操作失误”生成复习动作。",
+      "answer": "[1] Prompt（课程笔记）：Prompt 是提交给模型的提示词，应区分指令、用户问题与检索证据，限定回答依据并要求标注来源。证据不足时应拒答。\n\n[2] 12.3 大语言模型微调方法：Prompt Tuning（幻灯片15）：● Prompt Tuning 即提示词调优，是在进行大模型微调时，冻结预训练模型的参数，只对输入的提示词 Prompt 进行优化\n\n[3] 幻灯片81：g prompt) throws InputMismatchException { // 声明抛出异常 Scanner sc = new Scanner(System.in); System.out.print(prompt); int i = sc.nextInt(); // 因此这里不需捕获异常 return i; } }",
+      "tip": "把“prompt”相关的输入、参数、单位和中间结果逐项列出，手工复算并定位第一个出错步骤。",
+      "test": "改变一个输入或参数，重新计算并说明结果为什么变化。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "Prompt",
+          "text": "Prompt 是提交给模型的提示词，应区分指令、用户问题与检索证据，限定回答依据并要求标注来源。证据不足时应拒答。",
+          "location": "课程笔记",
+          "chunk_id": "d24e524b84a82d43",
+          "score": 0.8199128295582994,
+          "vector_score": 0.5658003091812134
+        },
+        {
+          "source": "01_人工智能与机器学习/12深度学习-第十二章 大模型.pptx",
+          "title": "12.3 大语言模型微调方法：Prompt Tuning",
+          "text": "● Prompt Tuning 即提示词调优，是在进行大模型微调时，冻结预训练模型的参数，只对输入的提示词 Prompt 进行优化",
+          "location": "幻灯片15",
+          "chunk_id": "c83f4d3ca9a85c96",
+          "score": 0.8146484977006914,
+          "vector_score": 0.4547744393348694
+        },
+        {
+          "source": "05_Java与编程基础/第二次课 JAVA基础.pptx",
+          "title": "幻灯片81",
+          "text": "g prompt) throws InputMismatchException { // 声明抛出异常 Scanner sc = new Scanner(System.in); System.out.print(prompt); int i = sc.nextInt(); // 因此这里不需捕获异常 return i; } }",
+          "location": "幻灯片81",
+          "chunk_id": "45d2831f50fe25e1",
+          "score": 0.727109866890319,
+          "vector_score": 0.5387067198753357
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "有个提示字符",
+          "english": "prompt",
+          "aliases": [
+            "prompt"
+          ],
+          "definition": "在 shell 环境下，有个提示字符 （prompt），他可以修改吗？",
+          "source": "07_Linux与工具/鸟哥的 Linux 私房菜：基础学习篇 第四版.pdf",
+          "location": "第550页",
+          "frequency": 2,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "Prompt"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 22,
+    "mode": "混合",
+    "expected": {
+      "q": "Recall的分母是什么",
+      "kind": "概念不清",
+      "tags": [
+        "Recall"
+      ],
+      "answer": "Recall 召回率等于检出的相关项数除以全部相关项数。例如共有十条相关记录，检出六条，召回率为 60%。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "Recall的分母是什么",
+      "kind": "概念不清",
+      "tags": [
+        "Recall"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] Recall（课程笔记）：Recall 召回率等于检出的相关项数除以全部相关项数。例如共有十条相关记录，检出六条，召回率为 60%。\n\n[2] 第123页：= 10 ] = 0.748 Average Recall (AR) @[ IoU=0.50:0.95 | area= all | maxDets=100 ] = 0.749 Average Recall (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.650 Average Recall (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.673 Average Recall (AR) @[ IoU=0.50:0.95 | are……\n\n[3] 第123页：……0.592 Average Precision (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.831 Average Recall (AR) @[ IoU=0.50:0.95 | area= all | maxDets= 1 ] = 0.324 Average Recall (AR) @[ IoU=0.50:0.95 | area= all | maxDets= 10 ] = 0.844 Average Recall (AR) @[ IoU=0.50:0.95 | area= all |……",
+      "tip": "用自己的话说明“Recall”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“Recall”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "Recall",
+          "text": "Recall 召回率等于检出的相关项数除以全部相关项数。例如共有十条相关记录，检出六条，召回率为 60%。",
+          "location": "课程笔记",
+          "chunk_id": "0848f0bfe7fe6641",
+          "score": 0.7770035385485996,
+          "vector_score": 0.41438594460487366
+        },
+        {
+          "source": "01_人工智能与机器学习/PyTorch官方教程中文版.pdf",
+          "title": "第123页",
+          "text": "= 10 ] = 0.748 Average Recall (AR) @[ IoU=0.50:0.95 | area= all | maxDets=100 ] = 0.749 Average Recall (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.650 Average Recall (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.673 Average Recall (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.758 IoU metric: bbox Average Precision (AP) @[ IoU=0.50:0.95 | area= al",
+          "location": "第123页",
+          "chunk_id": "733f5d212e06e084",
+          "score": 0.7435439139609462,
+          "vector_score": 0.44160544872283936
+        },
+        {
+          "source": "01_人工智能与机器学习/PyTorch官方教程中文版.pdf",
+          "title": "第123页",
+          "text": "ion (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.592 Average Precision (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.831 Average Recall (AR) @[ IoU=0.50:0.95 | area= all | maxDets= 1 ] = 0.324 Average Recall (AR) @[ IoU=0.50:0.95 | area= all | maxDets= 10 ] = 0.844 Average Recall (AR) @[ IoU=0.50:0.95 | area= all | maxDets=100 ] = 0.844 Average Recall (AR) ",
+          "location": "第123页",
+          "chunk_id": "f8b832716b6fca9d",
+          "score": 0.7369224384431965,
+          "vector_score": 0.4268910586833954
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "召回率",
+          "english": "Recall",
+          "aliases": [
+            "Recall",
+            "recall"
+          ],
+          "definition": "",
+          "source": "01_人工智能与机器学习/10深度学习-第十章 计算机视觉.pptx",
+          "location": "幻灯片14",
+          "frequency": 4,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "Recall"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 23,
+    "mode": "混合",
+    "expected": {
+      "q": "忘记召回率公式",
+      "kind": "记忆不牢",
+      "tags": [
+        "Recall"
+      ],
+      "answer": "Recall 召回率等于检出的相关项数除以全部相关项数。例如共有十条相关记录，检出六条，召回率为 60%。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "忘记召回率公式",
+      "kind": "记忆不牢",
+      "tags": [
+        "Recall"
+      ],
+      "reason": "当前按“记忆不牢”生成复习动作。",
+      "answer": "[1] Recall（课程笔记）：Recall 召回率等于检出的相关项数除以全部相关项数。例如共有十条相关记录，检出六条，召回率为 60%。\n\n[2] 幻灯片59：准确率是正确预测数量占总预测数量的比例，在样本不平衡时可能无法准确反映模型性能 准确率（Accuracy） 01 精确率是预测为正类的样本中，实际为正类的比例，计算公式为：Precision = (真正正类数量) / (预测为正类的总数) 精确率（Precision） 02 召回率是实际为正的样本被预测为正的概率，它与精确率呈反比，召回率高意味着预测正的能力强 召回率（Recall） 03 F1-Score是精确率和召回率的调和平均值，衡量二分类模型的准确性。值越大，模型越好 F1-Score 04 1.4.2 分类任务指标\n\n[3] 幻灯片14：精确率（Precision）：表示模型预测的正样本数占总正样本数的比例 召回率（Recall）：表示正样本中，被模型正确预测为正样本的比例 F1-Score：精确率和召回率的调和平均值，用于同时衡量模型的精确率和召回率 10.1.7 二分类评价指标",
+      "tip": "遮住原文，默写“Recall”的定义、关键参数和一个例子，再对照[1]补全遗漏。",
+      "test": "不看资料，复述“Recall”的输入、输出和适用场景。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "Recall",
+          "text": "Recall 召回率等于检出的相关项数除以全部相关项数。例如共有十条相关记录，检出六条，召回率为 60%。",
+          "location": "课程笔记",
+          "chunk_id": "0848f0bfe7fe6641",
+          "score": 0.8409730414860566,
+          "vector_score": 0.6954077482223511
+        },
+        {
+          "source": "01_人工智能与机器学习/第1章-绪论.pptx",
+          "title": "幻灯片59",
+          "text": "准确率是正确预测数量占总预测数量的比例，在样本不平衡时可能无法准确反映模型性能 准确率（Accuracy） 01 精确率是预测为正类的样本中，实际为正类的比例，计算公式为：Precision = (真正正类数量) / (预测为正类的总数) 精确率（Precision） 02 召回率是实际为正的样本被预测为正的概率，它与精确率呈反比，召回率高意味着预测正的能力强 召回率（Recall） 03 F1-Score是精确率和召回率的调和平均值，衡量二分类模型的准确性。值越大，模型越好 F1-Score 04 1.4.2 分类任务指标",
+          "location": "幻灯片59",
+          "chunk_id": "85f9a68290c8d377",
+          "score": 0.8332403612136842,
+          "vector_score": 0.5849785804748535
+        },
+        {
+          "source": "01_人工智能与机器学习/10深度学习-第十章 计算机视觉.pptx",
+          "title": "幻灯片14",
+          "text": "精确率（Precision）：表示模型预测的正样本数占总正样本数的比例 召回率（Recall）：表示正样本中，被模型正确预测为正样本的比例 F1-Score：精确率和召回率的调和平均值，用于同时衡量模型的精确率和召回率 10.1.7 二分类评价指标",
+          "location": "幻灯片14",
+          "chunk_id": "23540c6dd17d54fe",
+          "score": 0.701934382713925,
+          "vector_score": 0.5508589744567871
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "召回率",
+          "english": "Recall",
+          "aliases": [
+            "Recall",
+            "recall"
+          ],
+          "definition": "",
+          "source": "01_人工智能与机器学习/10深度学习-第十章 计算机视觉.pptx",
+          "location": "幻灯片14",
+          "frequency": 4,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "Recall"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 24,
+    "mode": "混合",
+    "expected": {
+      "q": "Recall算错了，检出六条共十条",
+      "kind": "计算或操作失误",
+      "tags": [
+        "Recall"
+      ],
+      "answer": "Recall 召回率等于检出的相关项数除以全部相关项数。例如共有十条相关记录，检出六条，召回率为 60%。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "Recall算错了，检出六条共十条",
+      "kind": "计算或操作失误",
+      "tags": [
+        "Recall"
+      ],
+      "reason": "当前按“计算或操作失误”生成复习动作。",
+      "answer": "[1] Recall（课程笔记）：Recall 召回率等于检出的相关项数除以全部相关项数。例如共有十条相关记录，检出六条，召回率为 60%。\n\n[2] Precision（课程笔记）：Precision 精确率等于检出的相关项数除以返回项数。例如返回八条，六条相关，精确率为 75%。\n\n[3] 第123页：……0.592 Average Precision (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.831 Average Recall (AR) @[ IoU=0.50:0.95 | area= all | maxDets= 1 ] = 0.324 Average Recall (AR) @[ IoU=0.50:0.95 | area= all | maxDets= 10 ] = 0.844 Average Recall (AR) @[ IoU=0.50:0.95 | area= all |……",
+      "tip": "把“Recall”相关的输入、参数、单位和中间结果逐项列出，手工复算并定位第一个出错步骤。",
+      "test": "改变一个输入或参数，重新计算并说明结果为什么变化。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "Recall",
+          "text": "Recall 召回率等于检出的相关项数除以全部相关项数。例如共有十条相关记录，检出六条，召回率为 60%。",
+          "location": "课程笔记",
+          "chunk_id": "0848f0bfe7fe6641",
+          "score": 0.8905822908878327,
+          "vector_score": 0.6235162019729614
+        },
+        {
+          "source": "课程笔记.md",
+          "title": "Precision",
+          "text": "Precision 精确率等于检出的相关项数除以返回项数。例如返回八条，六条相关，精确率为 75%。",
+          "location": "课程笔记",
+          "chunk_id": "aa8d9086ca666f9d",
+          "score": 0.4933465975094994,
+          "vector_score": 0.6275469064712524
+        },
+        {
+          "source": "01_人工智能与机器学习/PyTorch官方教程中文版.pdf",
+          "title": "第123页",
+          "text": "ion (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.592 Average Precision (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.831 Average Recall (AR) @[ IoU=0.50:0.95 | area= all | maxDets= 1 ] = 0.324 Average Recall (AR) @[ IoU=0.50:0.95 | area= all | maxDets= 10 ] = 0.844 Average Recall (AR) @[ IoU=0.50:0.95 | area= all | maxDets=100 ] = 0.844 Average Recall (AR) ",
+          "location": "第123页",
+          "chunk_id": "f8b832716b6fca9d",
+          "score": 0.36200320556318044,
+          "vector_score": 0.5148900747299194
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "召回率",
+          "english": "Recall",
+          "aliases": [
+            "Recall",
+            "recall"
+          ],
+          "definition": "",
+          "source": "01_人工智能与机器学习/10深度学习-第十章 计算机视觉.pptx",
+          "location": "幻灯片14",
+          "frequency": 4,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "Recall"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 25,
+    "mode": "混合",
+    "expected": {
+      "q": "Precision与返回项数的关系",
+      "kind": "概念不清",
+      "tags": [
+        "Precision"
+      ],
+      "answer": "Precision 精确率等于检出的相关项数除以返回项数。例如返回八条，六条相关，精确率为 75%。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "Precision与返回项数的关系",
+      "kind": "概念不清",
+      "tags": [
+        "Precision"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] Precision（课程笔记）：Precision 精确率等于检出的相关项数除以返回项数。例如返回八条，六条相关，精确率为 75%。\n\n[2] 幻灯片14：精确率（Precision）：表示模型预测的正样本数占总正样本数的比例 召回率（Recall）：表示正样本中，被模型正确预测为正样本的比例 F1-Score：精确率和召回率的调和平均值，用于同时衡量模型的精确率和召回率 10.1.7 二分类评价指标\n\n[3] 第51页：eException(0,\"Input Args Type Error!!!\"); } //函数本身返回值为int，需要返回int 类型的鉴别器对象 return PrimitiveObjectInspectorFactory.javaIntObjectInspector; } /** * 函数的逻辑处理 * @param arguments 输入的参数 * @return 返回值 * @throws HiveException */ @Override public Object evaluate(DeferredObject[] arguments)……",
+      "tip": "用自己的话说明“Precision”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“Precision”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "Precision",
+          "text": "Precision 精确率等于检出的相关项数除以返回项数。例如返回八条，六条相关，精确率为 75%。",
+          "location": "课程笔记",
+          "chunk_id": "aa8d9086ca666f9d",
+          "score": 0.9108249759674074,
+          "vector_score": 0.6684999465942383
+        },
+        {
+          "source": "01_人工智能与机器学习/10深度学习-第十章 计算机视觉.pptx",
+          "title": "幻灯片14",
+          "text": "精确率（Precision）：表示模型预测的正样本数占总正样本数的比例 召回率（Recall）：表示正样本中，被模型正确预测为正样本的比例 F1-Score：精确率和召回率的调和平均值，用于同时衡量模型的精确率和召回率 10.1.7 二分类评价指标",
+          "location": "幻灯片14",
+          "chunk_id": "23540c6dd17d54fe",
+          "score": 0.4322187024740151,
+          "vector_score": 0.47984009981155396
+        },
+        {
+          "source": "02_大数据_Hadoop_Hive/尚硅谷大数据技术之Hive(1).pdf",
+          "title": "第51页",
+          "text": "eException(0,\"Input Args Type Error!!!\"); } //函数本身返回值为int，需要返回int 类型的鉴别器对象 return PrimitiveObjectInspectorFactory.javaIntObjectInspector; } /** * 函数的逻辑处理 * @param arguments 输入的参数 * @return 返回值 * @throws HiveException */ @Override public Object evaluate(DeferredObject[] arguments) throws HiveException { if(arguments[0].get() == null){ return 0; } return arguments[0].get().toStri",
+          "location": "第51页",
+          "chunk_id": "7b52d305098e0ec9",
+          "score": 0.41291629178214123,
+          "vector_score": 0.6365645527839661
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "精确率",
+          "english": "Precision",
+          "aliases": [
+            "Precision",
+            "precision"
+          ],
+          "definition": "",
+          "source": "01_人工智能与机器学习/10深度学习-第十章 计算机视觉.pptx",
+          "location": "幻灯片14",
+          "frequency": 4,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "Precision"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 26,
+    "mode": "混合",
+    "expected": {
+      "q": "记不清精确率定义",
+      "kind": "记忆不牢",
+      "tags": [
+        "Precision"
+      ],
+      "answer": "Precision 精确率等于检出的相关项数除以返回项数。例如返回八条，六条相关，精确率为 75%。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "记不清精确率定义",
+      "kind": "记忆不牢",
+      "tags": [
+        "Precision"
+      ],
+      "reason": "当前按“记忆不牢”生成复习动作。",
+      "answer": "[1] Precision（课程笔记）：Precision 精确率等于检出的相关项数除以返回项数。例如返回八条，六条相关，精确率为 75%。\n\n[2] 幻灯片59：准确率是正确预测数量占总预测数量的比例，在样本不平衡时可能无法准确反映模型性能 准确率（Accuracy） 01 精确率是预测为正类的样本中，实际为正类的比例，计算公式为：Precision = (真正正类数量) / (预测为正类的总数) 精确率（Precision） 02 召回率是实际为正的样本被预测为正的概率，它与精确率呈反比，召回率高意味着预测正的能力强 召回率（Recall） 03 F1-Score是精确率和召回率的调和平均值，衡量二分类模型的准确性。值越大，模型越好 F1-Score 04 1.4.2 分类任务指标\n\n[3] 幻灯片14：精确率（Precision）：表示模型预测的正样本数占总正样本数的比例 召回率（Recall）：表示正样本中，被模型正确预测为正样本的比例 F1-Score：精确率和召回率的调和平均值，用于同时衡量模型的精确率和召回率 10.1.7 二分类评价指标",
+      "tip": "遮住原文，默写“Precision”的定义、关键参数和一个例子，再对照[1]补全遗漏。",
+      "test": "不看资料，复述“Precision”的输入、输出和适用场景。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "Precision",
+          "text": "Precision 精确率等于检出的相关项数除以返回项数。例如返回八条，六条相关，精确率为 75%。",
+          "location": "课程笔记",
+          "chunk_id": "aa8d9086ca666f9d",
+          "score": 0.9011998060951825,
+          "vector_score": 0.659319281578064
+        },
+        {
+          "source": "01_人工智能与机器学习/第1章-绪论.pptx",
+          "title": "幻灯片59",
+          "text": "准确率是正确预测数量占总预测数量的比例，在样本不平衡时可能无法准确反映模型性能 准确率（Accuracy） 01 精确率是预测为正类的样本中，实际为正类的比例，计算公式为：Precision = (真正正类数量) / (预测为正类的总数) 精确率（Precision） 02 召回率是实际为正的样本被预测为正的概率，它与精确率呈反比，召回率高意味着预测正的能力强 召回率（Recall） 03 F1-Score是精确率和召回率的调和平均值，衡量二分类模型的准确性。值越大，模型越好 F1-Score 04 1.4.2 分类任务指标",
+          "location": "幻灯片59",
+          "chunk_id": "85f9a68290c8d377",
+          "score": 0.7737779152549026,
+          "vector_score": 0.5975282788276672
+        },
+        {
+          "source": "01_人工智能与机器学习/10深度学习-第十章 计算机视觉.pptx",
+          "title": "幻灯片14",
+          "text": "精确率（Precision）：表示模型预测的正样本数占总正样本数的比例 召回率（Recall）：表示正样本中，被模型正确预测为正样本的比例 F1-Score：精确率和召回率的调和平均值，用于同时衡量模型的精确率和召回率 10.1.7 二分类评价指标",
+          "location": "幻灯片14",
+          "chunk_id": "23540c6dd17d54fe",
+          "score": 0.7676514609971844,
+          "vector_score": 0.553958535194397
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "精确率",
+          "english": "Precision",
+          "aliases": [
+            "Precision",
+            "precision"
+          ],
+          "definition": "",
+          "source": "01_人工智能与机器学习/10深度学习-第十章 计算机视觉.pptx",
+          "location": "幻灯片14",
+          "frequency": 4,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "Precision"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 27,
+    "mode": "混合",
+    "expected": {
+      "q": "Precision算错，返回八条命中六条",
+      "kind": "计算或操作失误",
+      "tags": [
+        "Precision"
+      ],
+      "answer": "Precision 精确率等于检出的相关项数除以返回项数。例如返回八条，六条相关，精确率为 75%。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "Precision算错，返回八条命中六条",
+      "kind": "计算或操作失误",
+      "tags": [
+        "Precision"
+      ],
+      "reason": "当前按“计算或操作失误”生成复习动作。",
+      "answer": "[1] Precision（课程笔记）：Precision 精确率等于检出的相关项数除以返回项数。例如返回八条，六条相关，精确率为 75%。\n\n[2] 第66页：……前缀索引的 B+ 树结构对比： 前缀索引的查询过程（以 WHERE email = 'alice@example.com' 为例）： 在 B+ 树中查找前缀 alice@exa ，可能命中多条记录（如 alice@example.com 、 alice@example.org ） 对每条命中记录回表，读取完整 email 值进行比对 返回精确匹配的记录 前缀索引的限制： 覆盖索引失效：因为索引中只有前 N 个字符，无法仅通过索引满足 SELECT email FROM users WHERE email LIKE 'alice%' ，必须回表 ORDE……\n\n[3] 第122页：……uation results... DONE (t=0.01s). Accumulating evaluation results... DONE (t=0.01s). IoU metric: bbox Average Precision (AP) @[ IoU=0.50:0.95 | area= all | maxDets=100 ] = 0.606 Average Precision (AP) @[ IoU=0.50 | area= all | maxDets=100 ] = 0.984 Average Precision (AP) @[ IoU=0",
+      "tip": "把“Precision”相关的输入、参数、单位和中间结果逐项列出，手工复算并定位第一个出错步骤。",
+      "test": "改变一个输入或参数，重新计算并说明结果为什么变化。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "Precision",
+          "text": "Precision 精确率等于检出的相关项数除以返回项数。例如返回八条，六条相关，精确率为 75%。",
+          "location": "课程笔记",
+          "chunk_id": "aa8d9086ca666f9d",
+          "score": 0.8914180403947831,
+          "vector_score": 0.6253734230995178
+        },
+        {
+          "source": "04_数据结构与算法/索引原理详解.md(1).pdf",
+          "title": "第66页",
+          "text": "全列索引 vs 前缀索引 全列索引：对整个字符串列建立 B+ 树索引，索引中存储完整的字符串值。 前缀索引：只对字符串的前 N 个字符建立索引，语法为 col_name(N) 。 前缀索引的 B+ 树结构对比： 前缀索引的查询过程（以 WHERE email = 'alice@example.com' 为例）： 在 B+ 树中查找前缀 alice@exa ，可能命中多条记录（如 alice@example.com 、 alice@example.org ） 对每条命中记录回表，读取完整 email 值进行比对 返回精确匹配的记录 前缀索引的限制： 覆盖索引失效：因为索引中只有前 N 个字符，无法仅通过索引满足 SELECT email FROM users WHERE email LIKE 'alice%' ，必须回表 ORDER BY / GROU",
+          "location": "第66页",
+          "chunk_id": "76a632a56b4deb36",
+          "score": 0.37633465462410187,
+          "vector_score": 0.5013190507888794
+        },
+        {
+          "source": "01_人工智能与机器学习/PyTorch官方教程中文版.pdf",
+          "title": "第122页",
+          "text": " / it) Averaged stats: model_time: 0.0628 (0.0687) evaluator_time: 0.0039 (0.0064) Accumulating evaluation results... DONE (t=0.01s). Accumulating evaluation results... DONE (t=0.01s). IoU metric: bbox Average Precision (AP) @[ IoU=0.50:0.95 | area= all | maxDets=100 ] = 0.606 Average Precision (AP) @[ IoU=0.50 | area= all | maxDets=100 ] = 0.984 Average Precision (AP) @[ IoU=0",
+          "location": "第122页",
+          "chunk_id": "980124c5d74fcbd2",
+          "score": 0.3682389326431059,
+          "vector_score": 0.5236241221427917
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "精确率",
+          "english": "Precision",
+          "aliases": [
+            "Precision",
+            "precision"
+          ],
+          "definition": "",
+          "source": "01_人工智能与机器学习/10深度学习-第十章 计算机视觉.pptx",
+          "location": "幻灯片14",
+          "frequency": 4,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "Precision"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 28,
+    "mode": "混合",
+    "expected": {
+      "q": "FAISS支持什么搜索",
+      "kind": "概念不清",
+      "tags": [
+        "FAISS"
+      ],
+      "answer": "FAISS 用于向量索引与近邻搜索。IndexFlatIP 执行精确内积搜索，添加和查询向量的维度必须一致。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "FAISS支持什么搜索",
+      "kind": "概念不清",
+      "tags": [],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] FAISS（课程笔记）：FAISS 用于向量索引与近邻搜索。IndexFlatIP 执行精确内积搜索，添加和查询向量的维度必须一致。\n\n[2] 第1页：❌ 不支持 ❌ O((V+E)logV) 贪心 + 优先 队列 Bellman- Ford 单源 ✅ 支持 ✅ O(VE) 边松弛迭代 A* 单源(点对) ❌ 不支持 ❌ 取决于启发 式 启发式搜索 Floyd 全源 ✅ 支持 ✅ O(V³) 动态规划 SPFA 单源 ✅ 支持 ✅ 平均O(E)， 最坏O(VE) 队列优化的 Bellman- Ford 1/78\n\n[3] 14.2 软件磁盘阵列 （Software RAID）（第717页）：……的空气品质模式所输出的数据文件一个案例通常需要好 几 GB ，连续跑个几个案例，磁盘容量就不够用了。 此时我该如何是好？其实可以通过一种储存机制，称 为磁盘阵列 （RAID） 的就是了。这种机制的功能是什么？他有哪些等级？什么是硬件、软件磁盘阵列？ Linux 支持什么样的软件磁盘阵列？ 下面就让我们来谈谈！ 14.2.1 什么是 RAID 磁盘阵列全名是“ Redundant Arrays of Inexpensive Disks, RAID ”，英翻中的意思是：容错式廉价磁 盘阵列。 RAID 可以通过一个技术（软件或硬件），将多个较小的磁盘整合成为",
+      "tip": "用自己的话说明“该知识点”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“该知识点”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "FAISS",
+          "text": "FAISS 用于向量索引与近邻搜索。IndexFlatIP 执行精确内积搜索，添加和查询向量的维度必须一致。",
+          "location": "课程笔记",
+          "chunk_id": "b0452fbac5dd87dc",
+          "score": 0.8433960616588594,
+          "vector_score": 0.6519912481307983
+        },
+        {
+          "source": "04_数据结构与算法/最短路径算法详解.md.pdf",
+          "title": "第1页",
+          "text": "❌ 不支持 ❌ O((V+E)logV) 贪心 + 优先 队列 Bellman- Ford 单源 ✅ 支持 ✅ O(VE) 边松弛迭代 A* 单源(点对) ❌ 不支持 ❌ 取决于启发 式 启发式搜索 Floyd 全源 ✅ 支持 ✅ O(V³) 动态规划 SPFA 单源 ✅ 支持 ✅ 平均O(E)， 最坏O(VE) 队列优化的 Bellman- Ford 1/78",
+          "location": "第1页",
+          "chunk_id": "3edd6d585139192d",
+          "score": 0.5604803512627771,
+          "vector_score": 0.6330356597900391
+        },
+        {
+          "source": "07_Linux与工具/鸟哥的 Linux 私房菜：基础学习篇 第四版.pdf",
+          "title": "14.2 软件磁盘阵列 （Software RAID）",
+          "text": "14.2 软件磁盘阵列 （Software RAID） 在过去鸟哥还年轻的时代，我们能使用的硬盘容量都不大，几十 GB 的容量就是大硬盘了！但是某些情况 下，我们需要很大容量的储存空间， 例如鸟哥在跑的空气品质模式所输出的数据文件一个案例通常需要好 几 GB ，连续跑个几个案例，磁盘容量就不够用了。 此时我该如何是好？其实可以通过一种储存机制，称 为磁盘阵列 （RAID） 的就是了。这种机制的功能是什么？他有哪些等级？什么是硬件、软件磁盘阵列？ Linux 支持什么样的软件磁盘阵列？ 下面就让我们来谈谈！ 14.2.1 什么是 RAID 磁盘阵列全名是“ Redundant Arrays of Inexpensive Disks, RAID ”，英翻中的意思是：容错式廉价磁 盘阵列。 RAID 可以通过一个技术（软件或硬件），将多个较小的磁盘整合成为",
+          "location": "第717页",
+          "chunk_id": "b1f0f4c48d93d32d",
+          "score": 0.47049507474808794,
+          "vector_score": 0.4505406618118286
+        }
+      ],
+      "term_cards": []
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "FAISS"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 29,
+    "mode": "混合",
+    "expected": {
+      "q": "忘了FAISS的索引类型",
+      "kind": "记忆不牢",
+      "tags": [
+        "FAISS"
+      ],
+      "answer": "FAISS 用于向量索引与近邻搜索。IndexFlatIP 执行精确内积搜索，添加和查询向量的维度必须一致。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "忘了FAISS的索引类型",
+      "kind": "记忆不牢",
+      "tags": [
+        "索引"
+      ],
+      "reason": "当前按“记忆不牢”生成复习动作。",
+      "answer": "[1] 第45页：选择建议： 范围查询多：选择 B+ 树（如 MySQL InnoDB） 等值查询多：可考虑哈希索引（如 Redis） 混合场景：B+ 树是最佳折中选择 MySQL索引数据结构原理 MySQL索引概述 MySQL 是世界上最流行的开源关系型数据库，其存储引擎架构使得索引设计与实现具有独特的工程价 值。 MySQL支持的索引类型 指标 B树 B+树 哈希 顺序访问 需要重新定位 链表顺序，效率高 不支持 插入/删除 较复杂 较复杂 简单 空间利用率 较低（所有节点存数 据） 高（内部节点只存指 针） 一般（受负载因子影 响） 树高 略高 矮 无树结构 适用场……\n\n[2] FAISS（课程笔记）：FAISS 用于向量索引与近邻搜索。IndexFlatIP 执行精确内积搜索，添加和查询向量的维度必须一致。\n\n[3] 第76页：空间代价： 每个索引都需要独立的 B+ 树结构： 时间代价： 案例：一个 1000 万行表的索引维护代价： 假设表有 3 个索引（1 个主键 + 2 个二级索引）： MySQL索引实战建议 何时建索引 适合建索引的场景： WHERE 子句中的列：频繁用于过滤条件的列 JOIN 操作的列：用于表连接的列 索引类型 空间占用 主键索引（聚簇） ~1× 数据量 二级索引 ~索引列大小 × 数据量 联合索引 ~组合键大小 × 数据量 操作 需要维护的索引 INSERT 所有索引（主键 + 二级索引） UPDATE 受影响列的所有索引 DELETE 所有索引 操作……",
+      "tip": "遮住原文，默写“索引”的定义、关键参数和一个例子，再对照[1]补全遗漏。",
+      "test": "不看资料，复述“索引”的输入、输出和适用场景。",
+      "hits": [
+        {
+          "source": "04_数据结构与算法/索引原理详解.md(1).pdf",
+          "title": "第45页",
+          "text": "选择建议： 范围查询多：选择 B+ 树（如 MySQL InnoDB） 等值查询多：可考虑哈希索引（如 Redis） 混合场景：B+ 树是最佳折中选择 MySQL索引数据结构原理 MySQL索引概述 MySQL 是世界上最流行的开源关系型数据库，其存储引擎架构使得索引设计与实现具有独特的工程价 值。 MySQL支持的索引类型 指标 B树 B+树 哈希 顺序访问 需要重新定位 链表顺序，效率高 不支持 插入/删除 较复杂 较复杂 简单 空间利用率 较低（所有节点存数 据） 高（内部节点只存指 针） 一般（受负载因子影 响） 树高 略高 矮 无树结构 适用场景 范围查询与等值查询 混合 范围查询为主 等值查询为主 磁盘 I/O 中等 最优 不适合磁盘存储 1. 2. 3. 索引类型 底层结构 适用场景 备注 B+Tree 索引 B+ 树 默认索引，适用于",
+          "location": "第45页",
+          "chunk_id": "054bb636f55e442a",
+          "score": 0.8535416529088481,
+          "vector_score": 0.6442129611968994
+        },
+        {
+          "source": "课程笔记.md",
+          "title": "FAISS",
+          "text": "FAISS 用于向量索引与近邻搜索。IndexFlatIP 执行精确内积搜索，添加和查询向量的维度必须一致。",
+          "location": "课程笔记",
+          "chunk_id": "b0452fbac5dd87dc",
+          "score": 0.8471634649835481,
+          "vector_score": 0.6341482400894165
+        },
+        {
+          "source": "04_数据结构与算法/索引原理详解.md(1).pdf",
+          "title": "第76页",
+          "text": "空间代价： 每个索引都需要独立的 B+ 树结构： 时间代价： 案例：一个 1000 万行表的索引维护代价： 假设表有 3 个索引（1 个主键 + 2 个二级索引）： MySQL索引实战建议 何时建索引 适合建索引的场景： WHERE 子句中的列：频繁用于过滤条件的列 JOIN 操作的列：用于表连接的列 索引类型 空间占用 主键索引（聚簇） ~1× 数据量 二级索引 ~索引列大小 × 数据量 联合索引 ~组合键大小 × 数据量 操作 需要维护的索引 INSERT 所有索引（主键 + 二级索引） UPDATE 受影响列的所有索引 DELETE 所有索引 操作 索引维护次数 页操作次数 INSERT 3 棵 B+ 树 ~9 次 I/O（每树 3 层） UPDATE 2 棵 B+ 树（若只更新非主键 列） ~6 次 I/O DELETE 3 棵 B+ 树 ~",
+          "location": "第76页",
+          "chunk_id": "8f74b7b0ec364c5c",
+          "score": 0.8405207079648973,
+          "vector_score": 0.6011571288108826
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "索引",
+          "english": "Index",
+          "aliases": [
+            "Index"
+          ],
+          "definition": "索引（Index）是一种特殊的数据结构，其核心目的是加速数据检索。",
+          "source": "04_数据结构与算法/索引原理详解.md(1).pdf",
+          "location": "第1页",
+          "frequency": 1,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": false,
+    "source_top1": false,
+    "source_top4": true,
+    "covered_tags": [
+      "FAISS"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 30,
+    "mode": "混合",
+    "expected": {
+      "q": "FAISS维度报错",
+      "kind": "计算或操作失误",
+      "tags": [
+        "FAISS"
+      ],
+      "answer": "FAISS 用于向量索引与近邻搜索。IndexFlatIP 执行精确内积搜索，添加和查询向量的维度必须一致。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "FAISS维度报错",
+      "kind": "计算或操作失误",
+      "tags": [
+        "维度"
+      ],
+      "reason": "当前按“计算或操作失误”生成复习动作。",
+      "answer": "[1] FAISS（课程笔记）：FAISS 用于向量索引与近邻搜索。IndexFlatIP 执行精确内积搜索，添加和查询向量的维度必须一致。\n\n[2] 第70页：长度、维度和形状 向量只是一个数字数组，就像每个数组都有一个长度一样，每个向量也是如此。在数学表示法中，如果我们想 说一个向量x由n个实值标量组成，可以将其表示为x ∈Rn。向量的长度通常称为向量的维度（dimension）。 与普通的Python数组一样，我们可以通过调用Python的内置len()函数来访问张量的长度。 len(x) 4 当用张量表示一个向量（只有一个轴）时，我们也可以通过.shape属性访问向量的长度。形状（shape）是一 个元素组，列出了张量沿每个轴的长度（维数）。对于只有一个轴的张量，形状只有一个元素。 x.shape tor……\n\n[3] 幻灯片34：……rd Tree等方法，使得YOLO v2的检测种类扩充到了上千种 其他策略 Batch Normalization (批量正则化) High Resolution Classifier (高分辨率分类器) Convolutional With Anchor Boxes Dimension Clusters (维度聚类) 直接定位预测 细粒度特征 尺度训练 [10] Redmon, J., & Farhadi, A. (2017). YOLO9000: better, faster, stronger. In Proceedings of the IEEE",
+      "tip": "把“维度”相关的输入、参数、单位和中间结果逐项列出，手工复算并定位第一个出错步骤。",
+      "test": "改变一个输入或参数，重新计算并说明结果为什么变化。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "FAISS",
+          "text": "FAISS 用于向量索引与近邻搜索。IndexFlatIP 执行精确内积搜索，添加和查询向量的维度必须一致。",
+          "location": "课程笔记",
+          "chunk_id": "b0452fbac5dd87dc",
+          "score": 0.8148009788990022,
+          "vector_score": 0.5440021753311157
+        },
+        {
+          "source": "01_人工智能与机器学习/d2l-zh-pytorch.pdf",
+          "title": "第70页",
+          "text": "长度、维度和形状 向量只是一个数字数组，就像每个数组都有一个长度一样，每个向量也是如此。在数学表示法中，如果我们想 说一个向量x由n个实值标量组成，可以将其表示为x ∈Rn。向量的长度通常称为向量的维度（dimension）。 与普通的Python数组一样，我们可以通过调用Python的内置len()函数来访问张量的长度。 len(x) 4 当用张量表示一个向量（只有一个轴）时，我们也可以通过.shape属性访问向量的长度。形状（shape）是一 个元素组，列出了张量沿每个轴的长度（维数）。对于只有一个轴的张量，形状只有一个元素。 x.shape torch.Size([4]) 请注意，维度（dimension）这个词在不同上下文时往往会有不同的含义，这经常会使人感到困惑。为了清楚 起见，我们在此明确一下：向量或轴的维度被用来表示向量或轴的长度，即向",
+          "location": "第70页",
+          "chunk_id": "a598c3057ebf42da",
+          "score": 0.587394296310489,
+          "vector_score": 0.4929618835449219
+        },
+        {
+          "source": "01_人工智能与机器学习/10深度学习-第十章 计算机视觉.pptx",
+          "title": "幻灯片34",
+          "text": "YOLOv2[10] 在速度上，YOLOv2使用DarkNet19作为特征提取网络，该网络比YOLO v2所使用的VGG-16要更快 在分类上，YOLOv2使用目标分类和检测的联合训练技巧，结合Word Tree等方法，使得YOLO v2的检测种类扩充到了上千种 其他策略 Batch Normalization (批量正则化) High Resolution Classifier (高分辨率分类器) Convolutional With Anchor Boxes Dimension Clusters (维度聚类) 直接定位预测 细粒度特征 尺度训练 [10] Redmon, J., & Farhadi, A. (2017). YOLO9000: better, faster, stronger. In Proceedings of the IEEE ",
+          "location": "幻灯片34",
+          "chunk_id": "090cedc43875d695",
+          "score": 0.5299822743585352,
+          "vector_score": 0.5074137449264526
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "维度",
+          "english": "dimension",
+          "aliases": [
+            "dimension"
+          ],
+          "definition": "x.shape torch.Size([4]) 请注意，维度（dimension）这个词在不同上下文时往往会有不同的含义，这经常会使人感到困惑。",
+          "source": "01_人工智能与机器学习/d2l-zh-pytorch.pdf",
+          "location": "第70页",
+          "frequency": 1,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "FAISS"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 31,
+    "mode": "混合",
+    "expected": {
+      "q": "光合作用是什么",
+      "kind": "资料缺失",
+      "tags": [],
+      "answer": "根据当前课程资料，暂未找到相关答案，建议先复习指定章节或补充资料。",
+      "source": null
+    },
+    "result": {
+      "q": "光合作用是什么",
+      "kind": "资料缺失",
+      "tags": [],
+      "reason": "",
+      "answer": "根据当前课程资料，暂未找到相关答案，建议先复习指定章节或补充资料。",
+      "tip": "",
+      "test": "",
+      "hits": [],
+      "term_cards": []
+    },
+    "top1": null,
+    "source_top1": null,
+    "source_top4": null,
+    "covered_tags": [],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": true
+  },
+  {
+    "id": 32,
+    "mode": "混合",
+    "expected": {
+      "q": "如何做红烧肉",
+      "kind": "资料缺失",
+      "tags": [],
+      "answer": "根据当前课程资料，暂未找到相关答案，建议先复习指定章节或补充资料。",
+      "source": null
+    },
+    "result": {
+      "q": "如何做红烧肉",
+      "kind": "资料缺失",
+      "tags": [],
+      "reason": "",
+      "answer": "根据当前课程资料，暂未找到相关答案，建议先复习指定章节或补充资料。",
+      "tip": "",
+      "test": "",
+      "hits": [],
+      "term_cards": []
+    },
+    "top1": null,
+    "source_top1": null,
+    "source_top4": null,
+    "covered_tags": [],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": true
+  },
+  {
+    "id": 33,
+    "mode": "混合",
+    "expected": {
+      "q": "量子纠缠的原理",
+      "kind": "资料缺失",
+      "tags": [],
+      "answer": "根据当前课程资料，暂未找到相关答案，建议先复习指定章节或补充资料。",
+      "source": null
+    },
+    "result": {
+      "q": "量子纠缠的原理",
+      "kind": "资料缺失",
+      "tags": [],
+      "reason": "",
+      "answer": "根据当前课程资料，暂未找到相关答案，建议先复习指定章节或补充资料。",
+      "tip": "",
+      "test": "",
+      "hits": [],
+      "term_cards": []
+    },
+    "top1": null,
+    "source_top1": null,
+    "source_top4": null,
+    "covered_tags": [],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": true
+  },
+  {
+    "id": 34,
+    "mode": "混合",
+    "expected": {
+      "q": "唐诗有哪些流派",
+      "kind": "资料缺失",
+      "tags": [],
+      "answer": "根据当前课程资料，暂未找到相关答案，建议先复习指定章节或补充资料。",
+      "source": null
+    },
+    "result": {
+      "q": "唐诗有哪些流派",
+      "kind": "资料缺失",
+      "tags": [],
+      "reason": "",
+      "answer": "根据当前课程资料，暂未找到相关答案，建议先复习指定章节或补充资料。",
+      "tip": "",
+      "test": "",
+      "hits": [],
+      "term_cards": []
+    },
+    "top1": null,
+    "source_top1": null,
+    "source_top4": null,
+    "covered_tags": [],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": true
+  },
+  {
+    "id": 35,
+    "mode": "混合",
+    "expected": {
+      "q": "勾股定理怎么证明",
+      "kind": "资料缺失",
+      "tags": [],
+      "answer": "根据当前课程资料，暂未找到相关答案，建议先复习指定章节或补充资料。",
+      "source": null
+    },
+    "result": {
+      "q": "勾股定理怎么证明",
+      "kind": "资料缺失",
+      "tags": [],
+      "reason": "",
+      "answer": "根据当前课程资料，暂未找到相关答案，建议先复习指定章节或补充资料。",
+      "tip": "",
+      "test": "",
+      "hits": [],
+      "term_cards": []
+    },
+    "top1": null,
+    "source_top1": null,
+    "source_top4": null,
+    "covered_tags": [],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": true
+  },
+  {
+    "id": 36,
+    "mode": "混合",
+    "expected": {
+      "q": "我换了个说法，一个字都没对上，怎么还能搜到意思差不多的段落？",
+      "kind": "概念不清",
+      "tags": [
+        "向量检索"
+      ],
+      "answer": "问题和段落编码后可以按相似度匹配同义表达。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "我换了个说法，一个字都没对上，怎么还能搜到意思差不多的段落？",
+      "kind": "概念不清",
+      "tags": [],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] 第14页：当我们使用一个多项式函数去逼近数据集时，下面 哪一个说法是正确的？ A. 多项式的次数是超参数 B. 多项式的系数是超参数 C. 多项式的次数必须通过数据去学习 D. 以上说法都是正确的\n\n[2] 旧版的 Linux 这个指令是使用 makewhatis 喔！这一版开使用 mandb 了！（第239页）：an 来查询指令或者是相关文件的用法； 但是，在Linux里面 则又额外提供了一种线上求助的方法，那就是利用info这个好用的家伙啦！ 基本上，info与man的用途其实差不多，都是用来查询指令的用法或者是文件的格式。但是与man page 一口气输出一堆信息不同的是，info page则是将文件数据拆成一个一个的段落，每个段落用自己的页面 来撰写， 并且在各个页面中还有类似网页的“超链接”来跳到各不同的页面中，每个独立的页面也被称为 一个节点（node）。 所以，你可以将info page想成是文字模式的网页显示数据啦！ 不过你要查询的目标数据的说明文……\n\n[3] 第638页：/etc/passwd 文件！ 4. GID： 这个与 /etc/group 有关！其实 /etc/group 的观念与 /etc/passwd 差不多，只是他是用来规范群组 名称与 GID 的对应而已！ 5. 使用者信息说明栏： 这个字段基本上并没有什么重要用途，只是用来解释这个帐号的意义而已！不过，如果您提供使用 finger 的功能时， 这个字段可以提供很多的讯息呢！本章后面的 chfn 指令会来解释这里的说明。 6. 主文件夹： 这是使用者的主文件夹，以上面为例， root 的主文件夹在 /root ，所以当 root 登陆之后，就会立刻 跑到……",
+      "tip": "用自己的话说明“该知识点”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“该知识点”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "01_人工智能与机器学习/2 模型评估与选择 练习题.pdf",
+          "title": "第14页",
+          "text": "当我们使用一个多项式函数去逼近数据集时，下面 哪一个说法是正确的？ A. 多项式的次数是超参数 B. 多项式的系数是超参数 C. 多项式的次数必须通过数据去学习 D. 以上说法都是正确的",
+          "location": "第14页",
+          "chunk_id": "7b518bb351075d1e",
+          "score": 0.7611073106527328,
+          "vector_score": 0.469127357006073
+        },
+        {
+          "source": "07_Linux与工具/鸟哥的 Linux 私房菜：基础学习篇 第四版.pdf",
+          "title": "旧版的 Linux 这个指令是使用 makewhatis 喔！这一版开使用 mandb 了！",
+          "text": "an 来查询指令或者是相关文件的用法； 但是，在Linux里面 则又额外提供了一种线上求助的方法，那就是利用info这个好用的家伙啦！ 基本上，info与man的用途其实差不多，都是用来查询指令的用法或者是文件的格式。但是与man page 一口气输出一堆信息不同的是，info page则是将文件数据拆成一个一个的段落，每个段落用自己的页面 来撰写， 并且在各个页面中还有类似网页的“超链接”来跳到各不同的页面中，每个独立的页面也被称为 一个节点（node）。 所以，你可以将info page想成是文字模式的网页显示数据啦！ 不过你要查询的目标数据的说明文档必须要以info的格式来写成才能够使用info的特殊功能（例如超链 接）。 而这个支持info指令的文件默认是放置在/usr/share/info/这个目录当中的。 举例来说，info这个 指令的说",
+          "location": "第239页",
+          "chunk_id": "9e7026be6c531635",
+          "score": 0.7504444510196902,
+          "vector_score": 0.4786103069782257
+        },
+        {
+          "source": "07_Linux与工具/鸟哥的 Linux 私房菜：基础学习篇 第四版.pdf",
+          "title": "第638页",
+          "text": "/etc/passwd 文件！ 4. GID： 这个与 /etc/group 有关！其实 /etc/group 的观念与 /etc/passwd 差不多，只是他是用来规范群组 名称与 GID 的对应而已！ 5. 使用者信息说明栏： 这个字段基本上并没有什么重要用途，只是用来解释这个帐号的意义而已！不过，如果您提供使用 finger 的功能时， 这个字段可以提供很多的讯息呢！本章后面的 chfn 指令会来解释这里的说明。 6. 主文件夹： 这是使用者的主文件夹，以上面为例， root 的主文件夹在 /root ，所以当 root 登陆之后，就会立刻 跑到 /root 目录里头啦！呵呵！ 如果你有个帐号的使用空间特别的大，你想要将该帐号的主文件夹移 动到其他的硬盘去该怎么作？ 没有错！可以在这个字段进行修改呦！默认的使用者主文件夹在 /home/your",
+          "location": "第638页",
+          "chunk_id": "4700126d6dd995cf",
+          "score": 0.7219642307777863,
+          "vector_score": 0.4625658392906189
+        }
+      ],
+      "term_cards": []
+    },
+    "top1": false,
+    "source_top1": false,
+    "source_top4": false,
+    "covered_tags": [],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 37,
+    "mode": "混合",
+    "expected": {
+      "q": "一段话拆得很碎，前半句的条件在上一段，后半句就看不懂了，怎么办？",
+      "kind": "概念不清",
+      "tags": [
+        "文本分块"
+      ],
+      "answer": "片段太短会丢失上下文，可让相邻片段适当重叠。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "一段话拆得很碎，前半句的条件在上一段，后半句就看不懂了，怎么办？",
+      "kind": "概念不清",
+      "tags": [],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] 9.5 求n个数中的最大者和最小者（幻灯片16）：……eturn Node; } mid=(start+end)/2; //取元素序列中的中间位置 MaxMinNode Node1=Max_Min_Div(a,start,mid); //求前半区间中的最大者和最小者 MaxMinNode Node2=Max_Min_Div(a,mid+1,end); //求后半区间中的最大者和最小者 if(Node1.GetMax()<=Node2.GetMax()) max=Node2.GetMax(); else max=Node1.GetMax(); if(Node1.GetMin()<=Node2.GetMin()……\n\n[2] 第603页：上面的结果你应该会觉得很奇怪，怎么我已经利用 showname.sh 设置好的变量竟然在 bash 环境下面无 效！怎么回事呢？ 如果将程序相关性绘制成图的话，我们以下图来说明。当你使用直接执行的方法来处理 时，系统会给予一支新的 bash 让我们来执行 showname.sh 里面的指令，因此你的 firstname, lastname 等变量其实是在下图中的子程序 bash 内执行的。 当 showname.sh 执行完毕后，子程序 bash 内的所有数据便被移除，因此上表的练习中，在父程序下面 echo ${firstname} 时， 就看不到任何……\n\n[3] 第377页：……24（Bytes/K） = 512 个 sector swidth = 7 个磁盘 sunit = 7 512 = 3584 个 sector 所以指令就得要变成如下模样： [root@study ~]# mkfs.xfs -f -d agcount=2,sunit=512,swidth=3584 -r extsize=1792k /dev/vda4 再说一次，这边你大概先有个概念即可，看不懂也没关系！等到 14 章看完后，未来回到这里，应该就能 够看得懂了！ 多看几次！多做几次～操作系统的练习就是这样才能学的会！看得懂！ ^_^ EXT4 文件系统 m",
+      "tip": "用自己的话说明“该知识点”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“该知识点”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "04_数据结构与算法/第9章 分治算法.pptx",
+          "title": "9.5 求n个数中的最大者和最小者",
+          "text": "lse { Node.SetMax(a[start]); Node.SetMin(a[end]); } return Node; } mid=(start+end)/2; //取元素序列中的中间位置 MaxMinNode Node1=Max_Min_Div(a,start,mid); //求前半区间中的最大者和最小者 MaxMinNode Node2=Max_Min_Div(a,mid+1,end); //求后半区间中的最大者和最小者 if(Node1.GetMax()<=Node2.GetMax()) max=Node2.GetMax(); else max=Node1.GetMax(); if(Node1.GetMin()<=Node2.GetMin()) min=Node1.GetMin(); else min=Node2.GetMin(); ",
+          "location": "幻灯片16",
+          "chunk_id": "da5460167b1fdf17",
+          "score": 0.7522641211748123,
+          "vector_score": 0.44947582483291626
+        },
+        {
+          "source": "07_Linux与工具/鸟哥的 Linux 私房菜：基础学习篇 第四版.pdf",
+          "title": "第603页",
+          "text": "上面的结果你应该会觉得很奇怪，怎么我已经利用 showname.sh 设置好的变量竟然在 bash 环境下面无 效！怎么回事呢？ 如果将程序相关性绘制成图的话，我们以下图来说明。当你使用直接执行的方法来处理 时，系统会给予一支新的 bash 让我们来执行 showname.sh 里面的指令，因此你的 firstname, lastname 等变量其实是在下图中的子程序 bash 内执行的。 当 showname.sh 执行完毕后，子程序 bash 内的所有数据便被移除，因此上表的练习中，在父程序下面 echo ${firstname} 时， 就看不到任何东西 了！这样可以理解吗？ 图12.2.1、showname.sh 在子程序当中运行的示 意图 利用 source 来执行脚本：在父程序中执行 如果你使用 source 来执行指令那就不一样了！同样的",
+          "location": "第603页",
+          "chunk_id": "fba7db9925d98c2e",
+          "score": 0.7403258086343473,
+          "vector_score": 0.4657226800918579
+        },
+        {
+          "source": "07_Linux与工具/鸟哥的 Linux 私房菜：基础学习篇 第四版.pdf",
+          "title": "第377页",
+          "text": "？那你得小心了！因为指令中的这两个参数用的是“几个 512Bytes 的 sector 数量”的意思！ 是“数量”单位而不是“容量”单位！因此先计算为： sunit = 256K/512Byte*1024（Bytes/K） = 512 个 sector swidth = 7 个磁盘 sunit = 7 512 = 3584 个 sector 所以指令就得要变成如下模样： [root@study ~]# mkfs.xfs -f -d agcount=2,sunit=512,swidth=3584 -r extsize=1792k /dev/vda4 再说一次，这边你大概先有个概念即可，看不懂也没关系！等到 14 章看完后，未来回到这里，应该就能 够看得懂了！ 多看几次！多做几次～操作系统的练习就是这样才能学的会！看得懂！ ^_^ EXT4 文件系统 m",
+          "location": "第377页",
+          "chunk_id": "0e2e8932def7a0fd",
+          "score": 0.7247463369515175,
+          "vector_score": 0.4593693017959595
+        }
+      ],
+      "term_cards": []
+    },
+    "top1": false,
+    "source_top1": false,
+    "source_top4": false,
+    "covered_tags": [],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 38,
+    "mode": "混合",
+    "expected": {
+      "q": "头一轮没挑出来的那篇，后面给入选的文章重新打分时还能捞回来吗？",
+      "kind": "概念不清",
+      "tags": [
+        "Rerank"
+      ],
+      "answer": "重新打分只针对候选段落，无法找回未入选的资料。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "头一轮没挑出来的那篇，后面给入选的文章重新打分时还能捞回来吗？",
+      "kind": "概念不清",
+      "tags": [],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] Rerank（课程笔记）：Rerank 即重排序，位于初步召回之后、生成之前。它对问题和候选段落重新打分，无法找回没有进入候选集的资料。\n\n[2] 22.1 软件管理员简介（第1052页）：Linux 社群所开发出来的，通过 dpkg 的机制， Debian 提供的软件就能 够简单的安装起来，同时还能提供安装后的软件信息，实在非常不错。 只要是衍生于 Debian 的其他 22.1 软件管理员简介 - 1052 - 本文档使用 看云 构建\n\n[3] 我们可以获取它的值，将其从历史中分离出来吗？（第193页）：new_z = z.detach()",
+      "tip": "用自己的话说明“该知识点”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“该知识点”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "Rerank",
+          "text": "Rerank 即重排序，位于初步召回之后、生成之前。它对问题和候选段落重新打分，无法找回没有进入候选集的资料。",
+          "location": "课程笔记",
+          "chunk_id": "6870c805048cf559",
+          "score": 0.8327719926834107,
+          "vector_score": 0.6283822059631348
+        },
+        {
+          "source": "07_Linux与工具/鸟哥的 Linux 私房菜：基础学习篇 第四版.pdf",
+          "title": "22.1 软件管理员简介",
+          "text": "Linux 社群所开发出来的，通过 dpkg 的机制， Debian 提供的软件就能 够简单的安装起来，同时还能提供安装后的软件信息，实在非常不错。 只要是衍生于 Debian 的其他 22.1 软件管理员简介 - 1052 - 本文档使用 看云 构建",
+          "location": "第1052页",
+          "chunk_id": "1dce84c7b7eef798",
+          "score": 0.6219990649627334,
+          "vector_score": 0.31848397850990295
+        },
+        {
+          "source": "01_人工智能与机器学习/PyTorch官方教程中文版.pdf",
+          "title": "我们可以获取它的值，将其从历史中分离出来吗？",
+          "text": "new_z = z.detach()",
+          "location": "第193页",
+          "chunk_id": "b1675dcd46815d2c",
+          "score": 0.6073207308710263,
+          "vector_score": 0.48985564708709717
+        }
+      ],
+      "term_cards": []
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "Rerank"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 39,
+    "mode": "混合",
+    "expected": {
+      "q": "同一个词在一篇文章里多出现一次，加的分每次都一样多吗？",
+      "kind": "概念不清",
+      "tags": [
+        "BM25"
+      ],
+      "answer": "词频增加时收益逐渐饱和。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "同一个词在一篇文章里多出现一次，加的分每次都一样多吗？",
+      "kind": "概念不清",
+      "tags": [],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] 3. 提前终止： 当maxReach已经能到达终点时，可以提前break优化（第15页）：……杂度： O(1) 🏆 LeetCode经典题3：划分字母区间（LeetCode 763） 题目难度： ⭐⭐ 中等 题目描述： 给你一个字符串 s。我们要把这个字符串划分为尽可能多的片段，同一字母最多出现在一个片段 中。返回一个表示每个字符串片段的长度的列表。 示例： 输入：s = \"ababcbacadefegdehijhklij\" 输出：[9,7,8] 解释： 划分结果为 \"ababcbaca\", \"defegde\", \"hijhklij\"。 每个字母最多出现在一个片段中。 像 \"ababcbacadefegde\", \"hijhklij\" 的划分是错误……\n\n[2] 第43页：相关联（Mesh是一个大约 有28000个标签的集合）。这是一个十分耗时的过程，注释器通常在归档和标记之间有一年的延迟。这里，机器 学习算法可以提供临时标签，直到每一篇文章都有严格的人工审核。事实上，近几年来，BioASQ组织已经举 1.3. 各种机器学习问题 25\n\n[3] 3.4.1 分类问题（第124页）：示分类 数据的简单方法：独热编码（one‐hot encoding）。独热编码是一个向量，它的分量和类别一样多。类别对 应的分量设置为1，其他所有分量设置为0。在我们的例子中，标签y将是一个三维向量，其中(1, 0, 0)对应于 “猫”、(0, 1, 0)对应于“鸡”、(0, 0, 1)对应于“狗”： y ∈{(1, 0, 0), (0, 1, 0), (0, 0, 1)}. (3.4.1) 3.4.2 网络架构 为了估计所有可能类别的条件概率，我们需要一个有多个输出的模型，每个类别对应一个输出。为了解决线 性模型的分类问题，我们需要和输出一样多的仿射函……",
+      "tip": "用自己的话说明“该知识点”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“该知识点”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "04_数据结构与算法/贪心算法讲稿-LeetCode经典案例详解 (1).pdf",
+          "title": "3. 提前终止： 当maxReach已经能到达终点时，可以提前break优化",
+          "text": "时间复杂度： O(n) 空间复杂度： O(1) 🏆 LeetCode经典题3：划分字母区间（LeetCode 763） 题目难度： ⭐⭐ 中等 题目描述： 给你一个字符串 s。我们要把这个字符串划分为尽可能多的片段，同一字母最多出现在一个片段 中。返回一个表示每个字符串片段的长度的列表。 示例： 输入：s = \"ababcbacadefegdehijhklij\" 输出：[9,7,8] 解释： 划分结果为 \"ababcbaca\", \"defegde\", \"hijhklij\"。 每个字母最多出现在一个片段中。 像 \"ababcbacadefegde\", \"hijhklij\" 的划分是错误的，因为划分的片段数较少。 输入：s = \"eccbbbbdec\" 输出：[10] 🔍 思路分析 贪心策略： 1. 预处理： 先遍历一次字符串，记录每个字符最后一次出现的",
+          "location": "第15页",
+          "chunk_id": "2a54e8a5c79a2996",
+          "score": 0.7806917011737824,
+          "vector_score": 0.5126482248306274
+        },
+        {
+          "source": "01_人工智能与机器学习/d2l-zh-pytorch.pdf",
+          "title": "第43页",
+          "text": "相关联（Mesh是一个大约 有28000个标签的集合）。这是一个十分耗时的过程，注释器通常在归档和标记之间有一年的延迟。这里，机器 学习算法可以提供临时标签，直到每一篇文章都有严格的人工审核。事实上，近几年来，BioASQ组织已经举 1.3. 各种机器学习问题 25",
+          "location": "第43页",
+          "chunk_id": "eb63616a5b42a410",
+          "score": 0.6962684451600025,
+          "vector_score": 0.47415781021118164
+        },
+        {
+          "source": "01_人工智能与机器学习/d2l-zh-pytorch.pdf",
+          "title": "3.4.1 分类问题",
+          "text": "示分类 数据的简单方法：独热编码（one‐hot encoding）。独热编码是一个向量，它的分量和类别一样多。类别对 应的分量设置为1，其他所有分量设置为0。在我们的例子中，标签y将是一个三维向量，其中(1, 0, 0)对应于 “猫”、(0, 1, 0)对应于“鸡”、(0, 0, 1)对应于“狗”： y ∈{(1, 0, 0), (0, 1, 0), (0, 0, 1)}. (3.4.1) 3.4.2 网络架构 为了估计所有可能类别的条件概率，我们需要一个有多个输出的模型，每个类别对应一个输出。为了解决线 性模型的分类问题，我们需要和输出一样多的仿射函数（affine function）。每个输出对应于它自己的仿射函 数。在我们的例子中，由于我们有4个特征和3个可能的输出类别，我们将需要12个标量来表示权重（带下标 的w），3个标量来表示偏置（带下",
+          "location": "第124页",
+          "chunk_id": "4218ff5ace202e72",
+          "score": 0.6526822765675971,
+          "vector_score": 0.518058180809021
+        }
+      ],
+      "term_cards": []
+    },
+    "top1": false,
+    "source_top1": false,
+    "source_top4": false,
+    "covered_tags": [],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 40,
+    "mode": "混合",
+    "expected": {
+      "q": "老师说过，给机器写要求时，手头材料不够该让它怎么回？我又忘了。",
+      "kind": "记忆不牢",
+      "tags": [
+        "Prompt"
+      ],
+      "answer": "要求回答以证据为限，证据不足时拒答。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "老师说过，给机器写要求时，手头材料不够该让它怎么回？我又忘了。",
+      "kind": "记忆不牢",
+      "tags": [],
+      "reason": "当前按“记忆不牢”生成复习动作。",
+      "answer": "[1] 0.4 软件程序运行（第63页）：……。因此，我们需要CPU帮忙工作时，就得要参考微指令集的内容， 然后撰写让CPU读的懂的 指令码给CPU执行，这样就能够让CPU运行了。 不过这样的流程有几个很麻烦的地方，包括： 需要了解机器语言：机器只认识0与1，因此你必须要学习直接写给机器看的语言！ 这个地方相当的 难呢！ 需要了解所有硬件的相关功能函数：因为你的程序必须要写给机器看， 当然你就得要参考机器本身的 功能，然后针对该功能去撰写程序码。例如，你要让DVD影片能够放映， 那就得要参考DVD光驱的 硬件信息才行。万一你的系统有比较冷门的硬件，光是参考技术手册可能会昏倒～ 程序不具有可携性：每个……\n\n[2] 见鬼！竟然 cups 自动被启动了！明明我们都没有驱动他啊！怎么回事啊？（第854页）：……？因此， 多了一个名为 cups.socket 的服务，这个服务可以在“用户有需要打印时，才会主动唤醒 cups.service ”的意思！ 因此，如果你仅是 disable/stop cups.service 而忘记了其他两个服务的话，那么当有用户向 其他两个 cups.path, cups.socket 提出要求时， cups.service 就会被唤醒！所以，你关掉也没用！ 强迫服务注销 （mask） 的练习 比较正规的作法是，要关闭 cups.service 时，连同其他两个会唤醒 service 的 cups.socket 与 cups.pat\n\n[3] 第846页：……用户的 服务行为，反应速度快。 总管程序 （super daemon）：由特殊的 xinetd 或 inetd 这两个总管程序提供 socket 对应或 port 对应的管理。当没有用户要求某 socket 或 port 时， 所需要的服务是不会被启动的。若有 用户要求时， xinetd 总管才会去唤醒相对应的服务程序。当该要求结束时，这个服务也会被结 束掉～ 因为通过 xinetd 所总管，因此这个家伙就被称为 super daemon。好处是可以通过 super daemon 来进行服务的时程、连线需求等的控制，缺点是唤醒服务需要一点时间的延迟。 服……",
+      "tip": "遮住原文，默写“该知识点”的定义、关键参数和一个例子，再对照[1]补全遗漏。",
+      "test": "不看资料，复述“该知识点”的输入、输出和适用场景。",
+      "hits": [
+        {
+          "source": "07_Linux与工具/鸟哥的 Linux 私房菜：基础学习篇 第四版.pdf",
+          "title": "0.4 软件程序运行",
+          "text": "其实是具 有微指令集的。因此，我们需要CPU帮忙工作时，就得要参考微指令集的内容， 然后撰写让CPU读的懂的 指令码给CPU执行，这样就能够让CPU运行了。 不过这样的流程有几个很麻烦的地方，包括： 需要了解机器语言：机器只认识0与1，因此你必须要学习直接写给机器看的语言！ 这个地方相当的 难呢！ 需要了解所有硬件的相关功能函数：因为你的程序必须要写给机器看， 当然你就得要参考机器本身的 功能，然后针对该功能去撰写程序码。例如，你要让DVD影片能够放映， 那就得要参考DVD光驱的 硬件信息才行。万一你的系统有比较冷门的硬件，光是参考技术手册可能会昏倒～ 程序不具有可携性：每个CPU都有独特的微指令集，同样的，每个硬件都有其功能函数。 因此，你为 A电脑写的程序，理论上是没有办法在B电脑上面运行的！而且程序码的修改非常困难！ 因为是机器 码，并不是人类",
+          "location": "第63页",
+          "chunk_id": "d6c8c285a4bc7950",
+          "score": 0.7714935934430043,
+          "vector_score": 0.5172661542892456
+        },
+        {
+          "source": "07_Linux与工具/鸟哥的 Linux 私房菜：基础学习篇 第四版.pdf",
+          "title": "见鬼！竟然 cups 自动被启动了！明明我们都没有驱动他啊！怎么回事啊？",
+          "text": "上面这个范例的练习在让您了解一下，很多服务彼此之间是有相依性的！cups 是一种打印服务，这个打 印服务会启用 port 631 来提供网络打印机的打印功能。 但是其实我们无须一直启动 631 端口吧？因此， 多了一个名为 cups.socket 的服务，这个服务可以在“用户有需要打印时，才会主动唤醒 cups.service ”的意思！ 因此，如果你仅是 disable/stop cups.service 而忘记了其他两个服务的话，那么当有用户向 其他两个 cups.path, cups.socket 提出要求时， cups.service 就会被唤醒！所以，你关掉也没用！ 强迫服务注销 （mask） 的练习 比较正规的作法是，要关闭 cups.service 时，连同其他两个会唤醒 service 的 cups.socket 与 cups.pat",
+          "location": "第854页",
+          "chunk_id": "d002f547c3f3397b",
+          "score": 0.7584928944706917,
+          "vector_score": 0.46331754326820374
+        },
+        {
+          "source": "07_Linux与工具/鸟哥的 Linux 私房菜：基础学习篇 第四版.pdf",
+          "title": "第846页",
+          "text": "存中，提供本机或用户的 服务行为，反应速度快。 总管程序 （super daemon）：由特殊的 xinetd 或 inetd 这两个总管程序提供 socket 对应或 port 对应的管理。当没有用户要求某 socket 或 port 时， 所需要的服务是不会被启动的。若有 用户要求时， xinetd 总管才会去唤醒相对应的服务程序。当该要求结束时，这个服务也会被结 束掉～ 因为通过 xinetd 所总管，因此这个家伙就被称为 super daemon。好处是可以通过 super daemon 来进行服务的时程、连线需求等的控制，缺点是唤醒服务需要一点时间的延迟。 服务的相依性问题： 服务是可能会有相依性的～例如，你要启动网络服务，但是系统没有网络， 那怎么可能可以唤醒网络 服务呢？如果你需要连线到外部取得认证服务器的连线，但该连线需要另一个A服务",
+          "location": "第846页",
+          "chunk_id": "19424bfc0c236247",
+          "score": 0.6545417198249426,
+          "vector_score": 0.43892794847488403
+        }
+      ],
+      "term_cards": []
+    },
+    "top1": false,
+    "source_top1": false,
+    "source_top4": false,
+    "covered_tags": [],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 41,
+    "mode": "混合",
+    "expected": {
+      "q": "八条结果里六条有用，我把 Precision 写成了 8÷6，哪里反了？",
+      "kind": "计算或操作失误",
+      "tags": [
+        "Precision"
+      ],
+      "answer": "应以返回项数为分母，精确率为 6÷8，即 75%。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "八条结果里六条有用，我把 Precision 写成了 8÷6，哪里反了？",
+      "kind": "概念不清",
+      "tags": [
+        "Precision"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] Precision（课程笔记）：Precision 精确率等于检出的相关项数除以返回项数。例如返回八条，六条相关，精确率为 75%。\n\n[2] 幻灯片24：六条通道指令构成的简单程序 程序结束 第一条记录结束 将内存中不同地址中的数据写成一个记录（写到某设备）\n\n[3] 第123页：5 | area= all | maxDets=100 ] = 0.761 Average Precision (AP) @[ IoU=0.50 | area= all | maxDets=100 ] = 0.969 Average Precision (AP) @[ IoU=0.75 | area= all | maxDets=100 ] = 0.919 Average Precision (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.341 Average Precision (AP)……",
+      "tip": "用自己的话说明“Precision”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“Precision”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "Precision",
+          "text": "Precision 精确率等于检出的相关项数除以返回项数。例如返回八条，六条相关，精确率为 75%。",
+          "location": "课程笔记",
+          "chunk_id": "aa8d9086ca666f9d",
+          "score": 0.8610490775108339,
+          "vector_score": 0.5578868389129639
+        },
+        {
+          "source": "03_操作系统/6.1-6.4 IO系统.pptx",
+          "title": "幻灯片24",
+          "text": "六条通道指令构成的简单程序 程序结束 第一条记录结束 将内存中不同地址中的数据写成一个记录（写到某设备）",
+          "location": "幻灯片24",
+          "chunk_id": "330a38093f159401",
+          "score": 0.4767421159940336,
+          "vector_score": 0.49823254346847534
+        },
+        {
+          "source": "01_人工智能与机器学习/PyTorch官方教程中文版.pdf",
+          "title": "第123页",
+          "text": "5 | area= all | maxDets=100 ] = 0.761 Average Precision (AP) @[ IoU=0.50 | area= all | maxDets=100 ] = 0.969 Average Precision (AP) @[ IoU=0.75 | area= all | maxDets=100 ] = 0.919 Average Precision (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.341 Average Precision (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.464 Average Precision (AP) @[ IoU=0.50:0.95 | ar",
+          "location": "第123页",
+          "chunk_id": "a138c6255b75736d",
+          "score": 0.41991422042691695,
+          "vector_score": 0.47311317920684814
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "精确率",
+          "english": "Precision",
+          "aliases": [
+            "Precision",
+            "precision"
+          ],
+          "definition": "",
+          "source": "01_人工智能与机器学习/10深度学习-第十章 计算机视觉.pptx",
+          "location": "幻灯片14",
+          "frequency": 4,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "Precision"
+    ],
+    "covered_keywords": [],
+    "correct": false,
+    "refusal": null
+  },
+  {
+    "id": 42,
+    "mode": "混合",
+    "expected": {
+      "q": "总共十条相关记录，我找出六条，作业上 Recall 填了 40%，对吗？",
+      "kind": "计算或操作失误",
+      "tags": [
+        "Recall"
+      ],
+      "answer": "召回率为 6÷10，即 60%。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "总共十条相关记录，我找出六条，作业上 Recall 填了 40%，对吗？",
+      "kind": "概念不清",
+      "tags": [
+        "Recall"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] Recall（课程笔记）：Recall 召回率等于检出的相关项数除以全部相关项数。例如共有十条相关记录，检出六条，召回率为 60%。\n\n[2] Precision（课程笔记）：Precision 精确率等于检出的相关项数除以返回项数。例如返回八条，六条相关，精确率为 75%。\n\n[3] 第123页：……(AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.582 Average Precision (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.612 Average Recall (AR) @[ IoU=0.50:0.95 | area= all | maxDets= 1 ] = 0.270 Average Recall (AR) @[ IoU=0.50:0.95 | area= all | maxDets= 10 ] = 0.6",
+      "tip": "用自己的话说明“Recall”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“Recall”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "Recall",
+          "text": "Recall 召回率等于检出的相关项数除以全部相关项数。例如共有十条相关记录，检出六条，召回率为 60%。",
+          "location": "课程笔记",
+          "chunk_id": "0848f0bfe7fe6641",
+          "score": 0.8690880602598192,
+          "vector_score": 0.5757512450218201
+        },
+        {
+          "source": "课程笔记.md",
+          "title": "Precision",
+          "text": "Precision 精确率等于检出的相关项数除以返回项数。例如返回八条，六条相关，精确率为 75%。",
+          "location": "课程笔记",
+          "chunk_id": "aa8d9086ca666f9d",
+          "score": 0.4298225568584003,
+          "vector_score": 0.5225015878677368
+        },
+        {
+          "source": "01_人工智能与机器学习/PyTorch官方教程中文版.pdf",
+          "title": "第123页",
+          "text": "因此，在一个epoch训练之后，我们获得了COCO-style mAP为60.6，并且mask mAP为70.4。 经过训练10个epoch后，我得到了以下指标： Average Precision (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.582 Average Precision (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.612 Average Recall (AR) @[ IoU=0.50:0.95 | area= all | maxDets= 1 ] = 0.270 Average Recall (AR) @[ IoU=0.50:0.95 | area= all | maxDets= 10 ] = 0.6",
+          "location": "第123页",
+          "chunk_id": "5fadf7f1994715e3",
+          "score": 0.3543386908951152,
+          "vector_score": 0.5882008075714111
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "召回率",
+          "english": "Recall",
+          "aliases": [
+            "Recall",
+            "recall"
+          ],
+          "definition": "",
+          "source": "01_人工智能与机器学习/10深度学习-第十章 计算机视觉.pptx",
+          "location": "幻灯片14",
+          "frequency": 4,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "Recall"
+    ],
+    "covered_keywords": [],
+    "correct": false,
+    "refusal": null
+  },
+  {
+    "id": 43,
+    "mode": "混合",
+    "expected": {
+      "q": "我给 FAISS 存的是 384 维，查询直接传了 768 维，为什么跑不通？",
+      "kind": "计算或操作失误",
+      "tags": [
+        "FAISS"
+      ],
+      "answer": "添加与查询向量维度必须一致。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "我给 FAISS 存的是 384 维，查询直接传了 768 维，为什么跑不通？",
+      "kind": "概念不清",
+      "tags": [],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] FAISS（课程笔记）：FAISS 用于向量索引与近邻搜索。IndexFlatIP 执行精确内积搜索，添加和查询向量的维度必须一致。\n\n[2] 第545页：/IP连接之间的差异。 11. 直接内存访问允许CPU以外的设备直接向内存写入（和读取）。为什么要这样？ 12. 看看Turing T4GPU的性能数字。为什么从FP16到INT8和INT4的性能只翻倍？ 12.4. 硬件 527\n\n[3] 第1页：束条件) { 结果.add(路径的副本); // 注意：必须传副本，不能直接传引用 return; 回溯算法讲稿-LeetCode经典案例详解.md 2026-06-03 1 / 31",
+      "tip": "用自己的话说明“该知识点”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“该知识点”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "FAISS",
+          "text": "FAISS 用于向量索引与近邻搜索。IndexFlatIP 执行精确内积搜索，添加和查询向量的维度必须一致。",
+          "location": "课程笔记",
+          "chunk_id": "b0452fbac5dd87dc",
+          "score": 0.7687472879886628,
+          "vector_score": 0.4861050844192505
+        },
+        {
+          "source": "01_人工智能与机器学习/d2l-zh-pytorch.pdf",
+          "title": "第545页",
+          "text": "/IP连接之间的差异。 11. 直接内存访问允许CPU以外的设备直接向内存写入（和读取）。为什么要这样？ 12. 看看Turing T4GPU的性能数字。为什么从FP16到INT8和INT4的性能只翻倍？ 12.4. 硬件 527",
+          "location": "第545页",
+          "chunk_id": "9e11631271fc3574",
+          "score": 0.6311441545323071,
+          "vector_score": 0.5311923027038574
+        },
+        {
+          "source": "04_数据结构与算法/回溯算法讲稿-LeetCode经典案例详解.pdf",
+          "title": "第1页",
+          "text": "束条件) { 结果.add(路径的副本); // 注意：必须传副本，不能直接传引用 return; 回溯算法讲稿-LeetCode经典案例详解.md 2026-06-03 1 / 31",
+          "location": "第1页",
+          "chunk_id": "e8f5ddd908890329",
+          "score": 0.6271570373628039,
+          "vector_score": 0.5158290863037109
+        }
+      ],
+      "term_cards": []
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "FAISS"
+    ],
+    "covered_keywords": [],
+    "correct": false,
+    "refusal": null
+  },
+  {
+    "id": 44,
+    "mode": "混合",
+    "expected": {
+      "q": "我画的图把 Shuffle 放在 Reduce 完成以后才开始，这步放对了吗？",
+      "kind": "流程混淆",
+      "tags": [
+        "Shuffle"
+      ],
+      "answer": "Shuffle 在 Map 输出和 Reduce 处理之间。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "我画的图把 Shuffle 放在 Reduce 完成以后才开始，这步放对了吗？",
+      "kind": "概念不清",
+      "tags": [
+        "Shuffle",
+        "reduce"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] Shuffle（课程笔记）：Shuffle 位于 Map 输出与 Reduce 处理之间，负责按键分区、传输、排序和分组，让相同键的数据交给同一 Reduce 任务。它不是 Map 结束前的清洗步骤，传输可与其他 Map 任务重叠。\n\n[2] 第35页：Hadoop MapReduce架构 l Reduce Task 执行过程下图所示。该过程分为三个阶段： Ø ①从远程节点上读取MapTask 中间结果（称为“Shuffle 阶段”）； Ø ②按照key 对key/value 对进行排序（称为“Sort 阶段”）； Ø ③依次读取<key, value list>，调用用户自定义的reduce() 函数处理，并将 最终结果存到HDFS 上（称为“Reduce 阶段”）。\n\n[3] 第6页：MapReduce的编程 l 各个map函数对所划分的数据并行处理，从不同的输入数据产生 不同的中间结果输出 l 各个reduce也各自并行计算，各自负责处理不同的中间结果 l 数据集合进行reduce处理之前,必须等到所有的map函数做完 l 在进入reduce前需要有一个同步障(barrier) Ø 这个阶段也负责对map的中间结果数据进行收集整理(aggregation & shuffle)处理,以便reduce更有效地计算最终结果, Ƙ 最 终汇总所有reduce 的输出结果即可获得最终结果",
+      "tip": "用自己的话说明“Shuffle”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“Shuffle”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "Shuffle",
+          "text": "Shuffle 位于 Map 输出与 Reduce 处理之间，负责按键分区、传输、排序和分组，让相同键的数据交给同一 Reduce 任务。它不是 Map 结束前的清洗步骤，传输可与其他 Map 任务重叠。",
+          "location": "课程笔记",
+          "chunk_id": "554ead1be2670107",
+          "score": 0.8174931827187538,
+          "vector_score": 0.41665151715278625
+        },
+        {
+          "source": "02_大数据_Hadoop_Hive/第06章 认识MapReduce编程模型.pdf",
+          "title": "第35页",
+          "text": "Hadoop MapReduce架构 l Reduce Task 执行过程下图所示。该过程分为三个阶段： Ø ①从远程节点上读取MapTask 中间结果（称为“Shuffle 阶段”）； Ø ②按照key 对key/value 对进行排序（称为“Sort 阶段”）； Ø ③依次读取<key, value list>，调用用户自定义的reduce() 函数处理，并将 最终结果存到HDFS 上（称为“Reduce 阶段”）。",
+          "location": "第35页",
+          "chunk_id": "f51ed93d8545baae",
+          "score": 0.7349734945989888,
+          "vector_score": 0.4934360086917877
+        },
+        {
+          "source": "02_大数据_Hadoop_Hive/第08章 MapReduce应用编程开发.pdf",
+          "title": "第6页",
+          "text": "MapReduce的编程 l 各个map函数对所划分的数据并行处理，从不同的输入数据产生 不同的中间结果输出 l 各个reduce也各自并行计算，各自负责处理不同的中间结果 l 数据集合进行reduce处理之前,必须等到所有的map函数做完 l 在进入reduce前需要有一个同步障(barrier) Ø 这个阶段也负责对map的中间结果数据进行收集整理(aggregation & shuffle)处理,以便reduce更有效地计算最终结果, Ƙ 最 终汇总所有reduce 的输出结果即可获得最终结果",
+          "location": "第6页",
+          "chunk_id": "410f236fad2e6e16",
+          "score": 0.6911751346541831,
+          "vector_score": 0.4969945251941681
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "Shuffle",
+          "english": "",
+          "aliases": [],
+          "definition": "",
+          "source": "01_人工智能与机器学习/d2l-zh-pytorch.pdf",
+          "location": "第114页",
+          "frequency": 44,
+          "confidence": "medium"
+        },
+        {
+          "term": "减少",
+          "english": "reduce",
+          "aliases": [
+            "reduce"
+          ],
+          "definition": "",
+          "source": "07_Linux与工具/鸟哥的 Linux 私房菜：基础学习篇 第四版.pdf",
+          "location": "第745页",
+          "frequency": 1,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "Shuffle"
+    ],
+    "covered_keywords": [],
+    "correct": false,
+    "refusal": null
+  },
+  {
+    "id": 45,
+    "mode": "混合",
+    "expected": {
+      "q": "我在卷子上写 BM25 能直接理解同义改写，老师给划掉了，为什么？",
+      "kind": "概念不清",
+      "tags": [
+        "BM25"
+      ],
+      "answer": "BM25 适合精确术语匹配，不能直接理解同义改写。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "我在卷子上写 BM25 能直接理解同义改写，老师给划掉了，为什么？",
+      "kind": "概念不清",
+      "tags": [
+        "bm25"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] BM25（课程笔记）：BM25 是关键词检索算法，根据词频、逆文档频率和文档长度打分。词频增加时收益逐渐饱和。它适合精确术语匹配，不能直接理解同义改写。\n\n[2] 将数据给他安装在 /usr/local/ntp 下面（第1037页）：到的核心的编 译！） 从上面的说明当中，我们可以发现，如果可以将旧版的源代码数据改写成新版的版本， 那么就能直接编译 了，而不需要将全部的新版 Tarball 重新下载一次呢！可以节省带宽与时间说！那么如何改写源代码？ 难 道要我们一个文件一个文件去参考然后修订吗？当然没有这么没人性！ 21.4 Tarball 的管理与建议 - 1037 - 本文档使用 看云 构建\n\n[3] 第1页：束条件) { 结果.add(路径的副本); // 注意：必须传副本，不能直接传引用 return; 回溯算法讲稿-LeetCode经典案例详解.md 2026-06-03 1 / 31",
+      "tip": "用自己的话说明“bm25”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“bm25”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "BM25",
+          "text": "BM25 是关键词检索算法，根据词频、逆文档频率和文档长度打分。词频增加时收益逐渐饱和。它适合精确术语匹配，不能直接理解同义改写。",
+          "location": "课程笔记",
+          "chunk_id": "d47b70bb433ea6a2",
+          "score": 0.8583054995536805,
+          "vector_score": 0.5517899990081787
+        },
+        {
+          "source": "07_Linux与工具/鸟哥的 Linux 私房菜：基础学习篇 第四版.pdf",
+          "title": "将数据给他安装在 /usr/local/ntp 下面",
+          "text": "到的核心的编 译！） 从上面的说明当中，我们可以发现，如果可以将旧版的源代码数据改写成新版的版本， 那么就能直接编译 了，而不需要将全部的新版 Tarball 重新下载一次呢！可以节省带宽与时间说！那么如何改写源代码？ 难 道要我们一个文件一个文件去参考然后修订吗？当然没有这么没人性！ 21.4 Tarball 的管理与建议 - 1037 - 本文档使用 看云 构建",
+          "location": "第1037页",
+          "chunk_id": "24fc142ae439ecfa",
+          "score": 0.33414007123822137,
+          "vector_score": 0.5213748812675476
+        },
+        {
+          "source": "04_数据结构与算法/回溯算法讲稿-LeetCode经典案例详解.pdf",
+          "title": "第1页",
+          "text": "束条件) { 结果.add(路径的副本); // 注意：必须传副本，不能直接传引用 return; 回溯算法讲稿-LeetCode经典案例详解.md 2026-06-03 1 / 31",
+          "location": "第1页",
+          "chunk_id": "e8f5ddd908890329",
+          "score": 0.31658498147923175,
+          "vector_score": 0.5316640734672546
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "关键词检索",
+          "english": "bm25",
+          "aliases": [
+            "bm25"
+          ],
+          "definition": "",
+          "source": "",
+          "location": "",
+          "frequency": 1,
+          "confidence": "medium"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "BM25"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 46,
+    "mode": "混合",
+    "expected": {
+      "q": "相关的共十条，返回八条命中六条。我代入后写 Recall 是 75%，Precision 是 60%，是不是弄反了？",
+      "kind": "计算或操作失误",
+      "tags": [
+        "Recall",
+        "Precision"
+      ],
+      "answer": "召回率用全部相关项作分母，为 60%。精确率用返回项作分母，为 75%。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "相关的共十条，返回八条命中六条。我代入后写 Recall 是 75%，Precision 是 60%，是不是弄反了？",
+      "kind": "计算或操作失误",
+      "tags": [
+        "Precision",
+        "Recall"
+      ],
+      "reason": "当前按“计算或操作失误”生成复习动作。",
+      "answer": "[1] Precision（课程笔记）：Precision 精确率等于检出的相关项数除以返回项数。例如返回八条，六条相关，精确率为 75%。\n\n[2] Recall（课程笔记）：Recall 召回率等于检出的相关项数除以全部相关项数。例如共有十条相关记录，检出六条，召回率为 60%。\n\n[3] 第123页：因此，在一个epoch训练之后，我们获得了COCO-style mAP为60.6，并且mask mAP为70.4。 经过训练10个epoch后，我得到了以下指标： Average Precision (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.582 Average Precision (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.612 Average Recall (AR) @[ IoU=0.50:0.95 | are……",
+      "tip": "把“Precision”相关的输入、参数、单位和中间结果逐项列出，手工复算并定位第一个出错步骤。",
+      "test": "改变一个输入或参数，重新计算并说明结果为什么变化。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "Precision",
+          "text": "Precision 精确率等于检出的相关项数除以返回项数。例如返回八条，六条相关，精确率为 75%。",
+          "location": "课程笔记",
+          "chunk_id": "aa8d9086ca666f9d",
+          "score": 0.9038358634710313,
+          "vector_score": 0.6529685854911804
+        },
+        {
+          "source": "课程笔记.md",
+          "title": "Recall",
+          "text": "Recall 召回率等于检出的相关项数除以全部相关项数。例如共有十条相关记录，检出六条，召回率为 60%。",
+          "location": "课程笔记",
+          "chunk_id": "0848f0bfe7fe6641",
+          "score": 0.7216146717804781,
+          "vector_score": 0.6586374640464783
+        },
+        {
+          "source": "01_人工智能与机器学习/PyTorch官方教程中文版.pdf",
+          "title": "第123页",
+          "text": "因此，在一个epoch训练之后，我们获得了COCO-style mAP为60.6，并且mask mAP为70.4。 经过训练10个epoch后，我得到了以下指标： Average Precision (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.582 Average Precision (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.612 Average Recall (AR) @[ IoU=0.50:0.95 | area= all | maxDets= 1 ] = 0.270 Average Recall (AR) @[ IoU=0.50:0.95 | area= all | maxDets= 10 ] = 0.6",
+          "location": "第123页",
+          "chunk_id": "5fadf7f1994715e3",
+          "score": 0.4749923687043968,
+          "vector_score": 0.5690382122993469
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "精确率",
+          "english": "Precision",
+          "aliases": [
+            "Precision",
+            "precision"
+          ],
+          "definition": "",
+          "source": "01_人工智能与机器学习/10深度学习-第十章 计算机视觉.pptx",
+          "location": "幻灯片14",
+          "frequency": 4,
+          "confidence": "high"
+        },
+        {
+          "term": "召回率",
+          "english": "Recall",
+          "aliases": [
+            "Recall",
+            "recall"
+          ],
+          "definition": "",
+          "source": "01_人工智能与机器学习/10深度学习-第十章 计算机视觉.pptx",
+          "location": "幻灯片14",
+          "frequency": 4,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "Precision",
+      "Recall"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 47,
+    "mode": "混合",
+    "expected": {
+      "q": "我在 RAG 流程图里先让模型写完答案，再做 Rerank，还指望它补回漏掉的材料，哪里有问题？",
+      "kind": "流程混淆",
+      "tags": [
+        "RAG",
+        "Rerank"
+      ],
+      "answer": "应在召回后、生成前重排序。它只能重新打分，不能补回未入选的材料。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "我在 RAG 流程图里先让模型写完答案，再做 Rerank，还指望它补回漏掉的材料，哪里有问题？",
+      "kind": "流程混淆",
+      "tags": [
+        "rerank",
+        "rag"
+      ],
+      "reason": "当前按“流程混淆”生成复习动作。",
+      "answer": "[1] RAG（课程笔记）：RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。\n\n[2] Rerank（课程笔记）：Rerank 即重排序，位于初步召回之后、生成之前。它对问题和候选段落重新打分，无法找回没有进入候选集的资料。\n\n[3] 第29页：文件的写入 l 客户端将数据写入HDFS的流程图，如下图所示：",
+      "tip": "按顺序写出“rerank”的输入、处理步骤、输出和每步依赖，标出最容易颠倒的两步。",
+      "test": "画出流程图，说明上一步的输出如何成为下一步的输入。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "RAG",
+          "text": "RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。",
+          "location": "课程笔记",
+          "chunk_id": "3f4cd193d1cf0913",
+          "score": 0.9026415306329728,
+          "vector_score": 0.6058700680732727
+        },
+        {
+          "source": "课程笔记.md",
+          "title": "Rerank",
+          "text": "Rerank 即重排序，位于初步召回之后、生成之前。它对问题和候选段落重新打分，无法找回没有进入候选集的资料。",
+          "location": "课程笔记",
+          "chunk_id": "6870c805048cf559",
+          "score": 0.5863334224249765,
+          "vector_score": 0.5585117340087891
+        },
+        {
+          "source": "02_大数据_Hadoop_Hive/第05章 HDFS的运行机制.pdf",
+          "title": "第29页",
+          "text": "文件的写入 l 客户端将数据写入HDFS的流程图，如下图所示：",
+          "location": "第29页",
+          "chunk_id": "08969976d0fb089d",
+          "score": 0.4956630979300397,
+          "vector_score": 0.6118390560150146
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "重排序",
+          "english": "rerank",
+          "aliases": [
+            "rerank"
+          ],
+          "definition": "",
+          "source": "",
+          "location": "",
+          "frequency": 1,
+          "confidence": "medium"
+        },
+        {
+          "term": "检索增强生成",
+          "english": "rag",
+          "aliases": [
+            "rag"
+          ],
+          "definition": "",
+          "source": "",
+          "location": "",
+          "frequency": 1,
+          "confidence": "medium"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "RAG",
+      "Rerank"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 48,
+    "mode": "混合",
+    "expected": {
+      "q": "我说 BM25 专门找同义句，向量检索肯定不会漏掉编号，这两句话都对吗？",
+      "kind": "概念不清",
+      "tags": [
+        "BM25",
+        "向量检索"
+      ],
+      "answer": "BM25 适合精确术语匹配，向量检索能匹配同义表达，但可能漏掉精确编号。",
+      "source": "课程笔记.md"
+    },
+    "result": {
+      "q": "我说 BM25 专门找同义句，向量检索肯定不会漏掉编号，这两句话都对吗？",
+      "kind": "概念不清",
+      "tags": [
+        "bm25",
+        "语义搜索"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] 向量检索（课程笔记）：向量检索把问题与段落编码成稠密向量，通过相似度召回语义接近的内容。归一化后内积等于余弦相似度。它能匹配同义表达，但可能漏掉精确编号。\n\n[2] RAG（课程笔记）：RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。\n\n[3] BM25（课程笔记）：BM25 是关键词检索算法，根据词频、逆文档频率和文档长度打分。词频增加时收益逐渐饱和。它适合精确术语匹配，不能直接理解同义改写。",
+      "tip": "用自己的话说明“bm25”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“bm25”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "课程笔记.md",
+          "title": "向量检索",
+          "text": "向量检索把问题与段落编码成稠密向量，通过相似度召回语义接近的内容。归一化后内积等于余弦相似度。它能匹配同义表达，但可能漏掉精确编号。",
+          "location": "课程笔记",
+          "chunk_id": "da0820d014565fef",
+          "score": 0.9158027803897859,
+          "vector_score": 0.6795617341995239
+        },
+        {
+          "source": "课程笔记.md",
+          "title": "RAG",
+          "text": "RAG 即检索增强生成。离线先解析、分块、编码、建索引。在线先用 BM25 和向量检索召回，再融合、重排序，最后将证据和问题交给模型生成带引用的答案。",
+          "location": "课程笔记",
+          "chunk_id": "3f4cd193d1cf0913",
+          "score": 0.6225515808107487,
+          "vector_score": 0.54477858543396
+        },
+        {
+          "source": "课程笔记.md",
+          "title": "BM25",
+          "text": "BM25 是关键词检索算法，根据词频、逆文档频率和文档长度打分。词频增加时收益逐渐饱和。它适合精确术语匹配，不能直接理解同义改写。",
+          "location": "课程笔记",
+          "chunk_id": "d47b70bb433ea6a2",
+          "score": 0.5723271345462864,
+          "vector_score": 0.5545397996902466
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "关键词检索",
+          "english": "bm25",
+          "aliases": [
+            "bm25"
+          ],
+          "definition": "",
+          "source": "",
+          "location": "",
+          "frequency": 1,
+          "confidence": "medium"
+        },
+        {
+          "term": "语义搜索",
+          "english": "",
+          "aliases": [
+            "向量检索"
+          ],
+          "definition": "",
+          "source": "",
+          "location": "",
+          "frequency": 1,
+          "confidence": "medium"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [
+      "BM25",
+      "向量检索"
+    ],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 49,
+    "mode": "混合",
+    "expected": {
+      "q": "老师让填 BM25 在这次实验里用的 k1 和 b 的具体数值，笔记里是多少？",
+      "kind": "资料缺失",
+      "tags": [],
+      "answer": "根据当前课程资料，暂未找到相关答案，建议先复习指定章节或补充资料。",
+      "source": null
+    },
+    "result": {
+      "q": "老师让填 BM25 在这次实验里用的 k1 和 b 的具体数值，笔记里是多少？",
+      "kind": "资料缺失",
+      "tags": [],
+      "reason": "",
+      "answer": "根据当前课程资料，暂未找到相关答案，建议先复习指定章节或补充资料。",
+      "tip": "",
+      "test": "",
+      "hits": [],
+      "term_cards": []
+    },
+    "top1": null,
+    "source_top1": null,
+    "source_top4": null,
+    "covered_tags": [],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": true
+  },
+  {
+    "id": 50,
+    "mode": "混合",
+    "expected": {
+      "q": "下周这门课在哪间教室考试，几点开考？",
+      "kind": "资料缺失",
+      "tags": [],
+      "answer": "根据当前课程资料，暂未找到相关答案，建议先复习指定章节或补充资料。",
+      "source": null
+    },
+    "result": {
+      "q": "下周这门课在哪间教室考试，几点开考？",
+      "kind": "资料缺失",
+      "tags": [],
+      "reason": "",
+      "answer": "根据当前课程资料，暂未找到相关答案，建议先复习指定章节或补充资料。",
+      "tip": "",
+      "test": "",
+      "hits": [],
+      "term_cards": []
+    },
+    "top1": null,
+    "source_top1": null,
+    "source_top4": null,
+    "covered_tags": [],
+    "covered_keywords": [],
+    "correct": true,
+    "refusal": true
+  },
+  {
+    "id": 51,
+    "mode": "混合",
+    "expected": {
+      "id": "COURSE-001",
+      "course": "大数据_Hadoop_Hive",
+      "question": "Hive是什么？它和MapReduce是什么关系？",
+      "kind": "概念不清",
+      "question_type": "course_qa",
+      "tags": [
+        "Hive",
+        "MapReduce"
+      ],
+      "expected_sources": [
+        "02_大数据_Hadoop_Hive/尚硅谷大数据技术之Hive(1).pdf"
+      ],
+      "expected_locations": [
+        "第1页"
+      ],
+      "expected_keywords": [
+        "Hive",
+        "数据仓库",
+        "HQL",
+        "MapReduce"
+      ],
+      "expected_answer": "Hive是基于Hadoop的数据仓库工具，可以将结构化数据文件映射为表，并提供类SQL查询功能。Hive的本质是将HQL转化为MapReduce程序。",
+      "difficulty": "基础",
+      "source_type": "课件原文人工定位",
+      "generation_method": "依据课件第1页原文整理",
+      "verified": false,
+      "verification_note": "AI已定位原文片段，提交前需由项目负责人最终核对表述。",
+      "q": "Hive是什么？它和MapReduce是什么关系？"
+    },
+    "result": {
+      "q": "Hive是什么？它和MapReduce是什么关系？",
+      "kind": "概念不清",
+      "tags": [
+        "MapReduce",
+        "Hive"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] 6. Hive 和 Hadoop 的关系（第8页）：1）Hive 构建在 Hadoop 之上。 2）所有的数据都是存储在 Hadoop 分布式文件系统中 。 3）HQL 中对查询语句的解释、优化、生成查询计划是由 Hive 完成 的。查询计划被转化为 MapReduce 任务，在 Hadoop 集群上由Yarn执 行（有些查询没有执行MapReduce任务，比如：select * from table） 。\n\n[2] 第1页：尚硅谷大数据技术之Hive ————————————————————————————————————— 更多Java –大数据 –前端 –python 人工智能资料下载，可百度访问：尚硅谷官网 尚硅谷大数据技术之Hive (作者：尚硅谷大数据研发部) 版本：V3.1 第1 章 Hive 基本概念 1.1 什么是Hive 1） hive 简介 Hive：由Facebook 开源用于解决海量结构化日志的数据统计工具。 Hive 是基于Hadoop 的一个数据仓库工具，可以将结构化的数据文件映射为一张表，并 提供类SQL 查询功能。 2） Hive 本质：将H……\n\n[3] 第14页：1．Hive的 （1）适合大数据的 ，解决了传统关系型数据库在大数据处理上的瓶颈。 （2）Hive构建在Hadoop之上，充分利用了集群的存储资源，计算资源，最终实现并行计算。 （3）Hive学习使用成本低，Hive支持标准的SQL语法，这样就免去了编写MapReduce程序的 过程，减少了开发成本. （4）具有良好的 ，且能够实现和其他组件的结合使用。 2．Hive的 （1）HQL的表达能力依然有限 由于本身SQL 的不足， ，有些复杂的运算用HQL不易表达，还需要单独编写 MapReduce来实现， 。 （2）Hive的运行效率低、 Hive是转换成……",
+      "tip": "用自己的话说明“MapReduce”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“MapReduce”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "02_大数据_Hadoop_Hive/第9章 Hive（上）.pdf",
+          "title": "6. Hive 和 Hadoop 的关系",
+          "text": "1）Hive 构建在 Hadoop 之上。 2）所有的数据都是存储在 Hadoop 分布式文件系统中 。 3）HQL 中对查询语句的解释、优化、生成查询计划是由 Hive 完成 的。查询计划被转化为 MapReduce 任务，在 Hadoop 集群上由Yarn执 行（有些查询没有执行MapReduce任务，比如：select * from table） 。",
+          "location": "第8页",
+          "chunk_id": "3c4f66c1db533070",
+          "score": 0.8989885497093201,
+          "vector_score": 0.5977523326873779
+        },
+        {
+          "source": "02_大数据_Hadoop_Hive/尚硅谷大数据技术之Hive(1).pdf",
+          "title": "第1页",
+          "text": "尚硅谷大数据技术之Hive ————————————————————————————————————— 更多Java –大数据 –前端 –python 人工智能资料下载，可百度访问：尚硅谷官网 尚硅谷大数据技术之Hive (作者：尚硅谷大数据研发部) 版本：V3.1 第1 章 Hive 基本概念 1.1 什么是Hive 1） hive 简介 Hive：由Facebook 开源用于解决海量结构化日志的数据统计工具。 Hive 是基于Hadoop 的一个数据仓库工具，可以将结构化的数据文件映射为一张表，并 提供类SQL 查询功能。 2） Hive 本质：将HQL 转化成MapReduce 程序 SQL—Mapreduce client 通过Hive框架 匹配出相应的 MapReduce模 板 运行MapReduce 程序，生成相应 的分析结果 MapRe",
+          "location": "第1页",
+          "chunk_id": "6be42d23d595df6e",
+          "score": 0.813775678683986,
+          "vector_score": 0.5213227272033691
+        },
+        {
+          "source": "02_大数据_Hadoop_Hive/第9章 Hive（上）.pdf",
+          "title": "第14页",
+          "text": "1．Hive的 （1）适合大数据的 ，解决了传统关系型数据库在大数据处理上的瓶颈。 （2）Hive构建在Hadoop之上，充分利用了集群的存储资源，计算资源，最终实现并行计算。 （3）Hive学习使用成本低，Hive支持标准的SQL语法，这样就免去了编写MapReduce程序的 过程，减少了开发成本. （4）具有良好的 ，且能够实现和其他组件的结合使用。 2．Hive的 （1）HQL的表达能力依然有限 由于本身SQL 的不足， ，有些复杂的运算用HQL不易表达，还需要单独编写 MapReduce来实现， 。 （2）Hive的运行效率低、 Hive是转换成MapReduce任务来进行数据的分析的，MapReduce是离线计算，所以Hive的 运行效率也是很低的，而且是高延迟的。 （3）Hive的 由于Hive是构建在Hadoop之上的，Hive的调优还",
+          "location": "第14页",
+          "chunk_id": "5b9b36fcfb23c2ab",
+          "score": 0.7964312948908054,
+          "vector_score": 0.5095342993736267
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "MapReduce",
+          "english": "",
+          "aliases": [],
+          "definition": "尚硅谷大数据技术之Hive ————————————————————————————————————— 更多Java –大数据 –前端 –python 人工智能资料下载，可百度访问：尚硅谷官网 （2）避免了去写MapReduce，减少开发人员的学习成本。",
+          "source": "02_大数据_Hadoop_Hive/尚硅谷大数据技术之Hive(1).pdf",
+          "location": "第1页",
+          "frequency": 135,
+          "confidence": "medium"
+        },
+        {
+          "term": "Hive",
+          "english": "",
+          "aliases": [],
+          "definition": "Hive是一个 ，并 ，所以Hive的安装部署相对 简单。",
+          "source": "02_大数据_Hadoop_Hive/第9章 Hive（上）.pdf",
+          "location": "第18页",
+          "frequency": 1,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": false,
+    "source_top1": false,
+    "source_top4": true,
+    "covered_tags": [],
+    "covered_keywords": [
+      "HQL",
+      "Hive",
+      "MapReduce",
+      "数据仓库"
+    ],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 52,
+    "mode": "混合",
+    "expected": {
+      "id": "COURSE-002",
+      "course": "大数据_Hadoop_Hive",
+      "question": "HDFS不适合哪些访问场景？",
+      "kind": "概念不清",
+      "question_type": "course_qa",
+      "tags": [
+        "HDFS"
+      ],
+      "expected_sources": [
+        "02_大数据_Hadoop_Hive/第03章 HDFS入门.pdf"
+      ],
+      "expected_locations": [
+        "第6页"
+      ],
+      "expected_keywords": [
+        "低延迟",
+        "小文件",
+        "多用户写入"
+      ],
+      "expected_answer": "HDFS不适合低延迟数据访问、大量小文件存储以及多用户写入和任意修改文件的场景。它主要为大型数据集分析和高数据吞吐量设计。",
+      "difficulty": "基础",
+      "source_type": "课件原文人工定位",
+      "generation_method": "依据HDFS局限性页面整理",
+      "verified": false,
+      "verification_note": "AI已定位原文片段，提交前需由项目负责人最终核对表述。",
+      "q": "HDFS不适合哪些访问场景？"
+    },
+    "result": {
+      "q": "HDFS不适合哪些访问场景？",
+      "kind": "概念不清",
+      "tags": [
+        "HDFS"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] 第6页：HDFS简介 § 局限性 不适合处理低延迟数据访问 HDFS是为了处理大型数据集分析任务的，主要是为了达到高的数据吞吐量而设计的 对于低延时的访问需求，Hive是更好的选择（Hive其实也就那么快，均不如关系数据库） 无法高效存储大量的小文件 小文件会给Hadoop的扩展性和性能带来严重问题 利用SequenceFile、MapFile等方式归档小文件 不支持多用户写入及任意修改文件 只有一个写入者，只能执行追加操作 不支持多个用户对同一文件的写操作，以及在文件任意位置进行修改\n\n[2] 第45页：优 不适合磁盘存储 1. 2. 3. 索引类型 底层结构 适用场景 备注 B+Tree 索引 B+ 树 默认索引，适用于大 多数场景 InnoDB、MyISAM Hash 索引 哈希表 等值查询 Memory 存储引擎 Full-text 索引 倒排索引 全文搜索 MySQL 5.6+ R-Tree 索引 R 树 空间数据 MyISAM 地理空间类 型 45/81\n\n[3] 第8页：HDFS目标 §检测和快速恢复硬件故障 故障的检测和快速自动恢复是HDFS的一个核心目标 §批量数据访问 设计成适合进行批量处理 重视数据吞吐量，而不是数据访问的反应速度 §大规模数据集 支持大文件存储 一个单一的HDFS实例能支撑数以千万计的文件 §简化一致性模型 对文件实行一次性写入，多次读取的访问模式",
+      "tip": "用自己的话说明“HDFS”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“HDFS”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "02_大数据_Hadoop_Hive/第03章 HDFS入门.pdf",
+          "title": "第6页",
+          "text": "HDFS简介 § 局限性 不适合处理低延迟数据访问 HDFS是为了处理大型数据集分析任务的，主要是为了达到高的数据吞吐量而设计的 对于低延时的访问需求，Hive是更好的选择（Hive其实也就那么快，均不如关系数据库） 无法高效存储大量的小文件 小文件会给Hadoop的扩展性和性能带来严重问题 利用SequenceFile、MapFile等方式归档小文件 不支持多用户写入及任意修改文件 只有一个写入者，只能执行追加操作 不支持多个用户对同一文件的写操作，以及在文件任意位置进行修改",
+          "location": "第6页",
+          "chunk_id": "932be51cded7ba5c",
+          "score": 0.7997515187760533,
+          "vector_score": 0.6422880291938782
+        },
+        {
+          "source": "04_数据结构与算法/索引原理详解.md(1).pdf",
+          "title": "第45页",
+          "text": "优 不适合磁盘存储 1. 2. 3. 索引类型 底层结构 适用场景 备注 B+Tree 索引 B+ 树 默认索引，适用于大 多数场景 InnoDB、MyISAM Hash 索引 哈希表 等值查询 Memory 存储引擎 Full-text 索引 倒排索引 全文搜索 MySQL 5.6+ R-Tree 索引 R 树 空间数据 MyISAM 地理空间类 型 45/81",
+          "location": "第45页",
+          "chunk_id": "bc46d20cc0ed32ac",
+          "score": 0.7956417441368103,
+          "vector_score": 0.5458705425262451
+        },
+        {
+          "source": "02_大数据_Hadoop_Hive/第03章 HDFS入门.pdf",
+          "title": "第8页",
+          "text": "HDFS目标 §检测和快速恢复硬件故障 故障的检测和快速自动恢复是HDFS的一个核心目标 §批量数据访问 设计成适合进行批量处理 重视数据吞吐量，而不是数据访问的反应速度 §大规模数据集 支持大文件存储 一个单一的HDFS实例能支撑数以千万计的文件 §简化一致性模型 对文件实行一次性写入，多次读取的访问模式",
+          "location": "第8页",
+          "chunk_id": "e3d6df6730e39594",
+          "score": 0.7345729845026956,
+          "vector_score": 0.5340039730072021
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "HDFS",
+          "english": "",
+          "aliases": [],
+          "definition": "",
+          "source": "02_大数据_Hadoop_Hive/尚硅谷大数据技术之Hive(1).pdf",
+          "location": "第2页",
+          "frequency": 36,
+          "confidence": "medium"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [],
+    "covered_keywords": [
+      "低延迟",
+      "多用户写入",
+      "小文件"
+    ],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 53,
+    "mode": "混合",
+    "expected": {
+      "id": "COURSE-003",
+      "course": "大数据_Hadoop_Hive",
+      "question": "Hive分桶表根据什么决定数据放入哪个桶？",
+      "kind": "概念不清",
+      "question_type": "course_qa",
+      "tags": [
+        "Hive分桶"
+      ],
+      "expected_sources": [
+        "02_大数据_Hadoop_Hive/尚硅谷大数据技术之Hive(1).pdf"
+      ],
+      "expected_locations": [
+        "第40页"
+      ],
+      "expected_keywords": [
+        "哈希",
+        "桶的个数",
+        "余数"
+      ],
+      "expected_answer": "Hive分桶采用对分桶字段的值进行哈希，再除以桶的个数求余的方式，决定该条记录存放在哪个桶中。",
+      "difficulty": "中等",
+      "source_type": "课件原文人工定位",
+      "generation_method": "依据Hive分桶规则页面整理",
+      "verified": false,
+      "verification_note": "AI已定位原文片段，提交前需由项目负责人最终核对表述。",
+      "q": "Hive分桶表根据什么决定数据放入哪个桶？"
+    },
+    "result": {
+      "q": "Hive分桶表根据什么决定数据放入哪个桶？",
+      "kind": "概念不清",
+      "tags": [
+        "Hive"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] 第40页：o 4 buckets row format delimited fields terminated by '\\t'; （3）查看表结构 hive (default)> desc formatted stu_buck; Num Buckets: 4 （4）导入数据到分桶表中，load 的方式 hive (default)> load data inpath '/student.txt' into table stu_buck; （5）查看创建的分桶表中是否分成4 个桶 （6）查询分桶的数据 hive(default)> select * from stu……\n\n[2] 第40页：进行哈希，然后除以桶的个数求余的方 式决定该条记录存放在哪个桶当中 2）分桶表操作需要注意的事项: （1）reduce 的个数设置为-1,让Job 自行决定需要用多少个reduce 或者将reduce 的个 数设置为大于等于分桶表的桶数 （2）从hdfs 中load 数据到分桶表中，避免本地文件找不到问题\n\n[3] 第18页：1．在创建桶表之前，要先通过“set hive.enforce.bucketing=true;”命 令开启分桶的功能，具体操作命令如下所示。 5.桶表",
+      "tip": "用自己的话说明“Hive”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“Hive”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "02_大数据_Hadoop_Hive/尚硅谷大数据技术之Hive(1).pdf",
+          "title": "第40页",
+          "text": "o 4 buckets row format delimited fields terminated by '\\t'; （3）查看表结构 hive (default)> desc formatted stu_buck; Num Buckets: 4 （4）导入数据到分桶表中，load 的方式 hive (default)> load data inpath '/student.txt' into table stu_buck; （5）查看创建的分桶表中是否分成4 个桶 （6）查询分桶的数据 hive(default)> select * from stu_buck; （7）分桶规则： 根据结果可知：Hive 的分桶采用对分桶字段的值进行哈希，然后除以桶的个数求余的方 式决定该条记录存放在哪个桶当中 2）分桶表操作需要注意的事项: （1）reduce ",
+          "location": "第40页",
+          "chunk_id": "8862c36dfb126866",
+          "score": 0.8730043512582779,
+          "vector_score": 0.6733430027961731
+        },
+        {
+          "source": "02_大数据_Hadoop_Hive/尚硅谷大数据技术之Hive(1).pdf",
+          "title": "第40页",
+          "text": "进行哈希，然后除以桶的个数求余的方 式决定该条记录存放在哪个桶当中 2）分桶表操作需要注意的事项: （1）reduce 的个数设置为-1,让Job 自行决定需要用多少个reduce 或者将reduce 的个 数设置为大于等于分桶表的桶数 （2）从hdfs 中load 数据到分桶表中，避免本地文件找不到问题",
+          "location": "第40页",
+          "chunk_id": "966e18b8b5a87fdd",
+          "score": 0.7825793089451554,
+          "vector_score": 0.7234461307525635
+        },
+        {
+          "source": "02_大数据_Hadoop_Hive/第9章 Hive（下）.pdf",
+          "title": "第18页",
+          "text": "1．在创建桶表之前，要先通过“set hive.enforce.bucketing=true;”命 令开启分桶的功能，具体操作命令如下所示。 5.桶表",
+          "location": "第18页",
+          "chunk_id": "30a35bacb11334f9",
+          "score": 0.6149192927397922,
+          "vector_score": 0.6881630420684814
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "Hive",
+          "english": "",
+          "aliases": [],
+          "definition": "Hive是一个 ，并 ，所以Hive的安装部署相对 简单。",
+          "source": "02_大数据_Hadoop_Hive/第9章 Hive（上）.pdf",
+          "location": "第18页",
+          "frequency": 1,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [],
+    "covered_keywords": [
+      "哈希",
+      "桶的个数"
+    ],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 54,
+    "mode": "混合",
+    "expected": {
+      "id": "COURSE-004",
+      "course": "操作系统",
+      "question": "什么是死锁？",
+      "kind": "概念不清",
+      "question_type": "course_qa",
+      "tags": [
+        "死锁"
+      ],
+      "expected_sources": [
+        "03_操作系统/3.5-3.8 死锁的预防和检测.pptx"
+      ],
+      "expected_locations": [
+        "幻灯片7"
+      ],
+      "expected_keywords": [
+        "进程",
+        "等待",
+        "其他进程",
+        "事件"
+      ],
+      "expected_answer": "如果一组进程中的每一个进程都在等待仅由该组进程中的其他进程才能引发的事件，那么该组进程就处于死锁状态。",
+      "difficulty": "基础",
+      "source_type": "课件原文人工定位",
+      "generation_method": "依据死锁定义幻灯片整理",
+      "verified": false,
+      "verification_note": "AI已定位原文片段，提交前需由项目负责人最终核对表述。",
+      "q": "什么是死锁？"
+    },
+    "result": {
+      "q": "什么是死锁？",
+      "kind": "概念不清",
+      "tags": [
+        "死锁"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] 3.5.3 死锁的定义、必要条件和处理方法（幻灯片7）：1.死锁的定义 如果一组进程中的每一个进程都在等待仅由该组进程中的其它进程才能引发的事件，那么该组进程就是死锁的（Deadlock）。",
+      "tip": "用自己的话说明“死锁”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“死锁”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "03_操作系统/3.5-3.8 死锁的预防和检测.pptx",
+          "title": "3.5.3 死锁的定义、必要条件和处理方法",
+          "text": "1.死锁的定义 如果一组进程中的每一个进程都在等待仅由该组进程中的其它进程才能引发的事件，那么该组进程就是死锁的（Deadlock）。",
+          "location": "幻灯片7",
+          "chunk_id": "55a594fb59bb3398",
+          "score": 0.930875319838524,
+          "vector_score": 0.7130562663078308
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "死锁",
+          "english": "",
+          "aliases": [],
+          "definition": "死锁:指多个进程因竞争资源而造成的一种僵局，若无外力作用，这些进程将永远不能向前推进。",
+          "source": "03_操作系统/3.5-3.8 死锁的预防和检测.pptx",
+          "location": "幻灯片2",
+          "frequency": 1,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [],
+    "covered_keywords": [
+      "事件",
+      "等待",
+      "进程"
+    ],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 55,
+    "mode": "混合",
+    "expected": {
+      "id": "COURSE-005",
+      "course": "操作系统",
+      "question": "消息队列为什么需要互斥访问？",
+      "kind": "概念不清",
+      "question_type": "course_qa",
+      "tags": [
+        "消息队列",
+        "临界资源"
+      ],
+      "expected_sources": [
+        "03_操作系统/2.6 进程通信.pptx"
+      ],
+      "expected_locations": [
+        "幻灯片32"
+      ],
+      "expected_keywords": [
+        "消息缓冲区",
+        "链表",
+        "临界资源",
+        "互斥"
+      ],
+      "expected_answer": "消息队列是由若干消息缓冲区构成的链表，发送进程会挂入消息，接收进程会摘取消息。它是临界资源，因此多个发送和接收进程必须互斥进入。",
+      "difficulty": "中等",
+      "source_type": "课件原文人工定位",
+      "generation_method": "依据消息缓冲通信页面整理",
+      "verified": false,
+      "verification_note": "AI已定位原文片段，提交前需由项目负责人最终核对表述。",
+      "q": "消息队列为什么需要互斥访问？"
+    },
+    "result": {
+      "q": "消息队列为什么需要互斥访问？",
+      "kind": "概念不清",
+      "tags": [
+        "消息队列"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] 2.6.3 消息缓冲通信（幻灯片32）：消息队列是由若干消息缓冲区msgbuf构成的链表，它允许发送消息进程将消息挂入消息队列，也允许接收消息进程从消息队列上摘取消息。 消息队列是一个临界资源，针对同一消息队列的诸发送和接收进程必须互斥进入。\n\n[2] 3. 从消息队列接收消息（幻灯片37）：命令格式： int msgrcv( int msgid, struct msgbuf*msgp, int size, int type, int flag)； 功能： 从指定的消息队列接收一个消息。将消息复制到msgp所指的msgbuf中，从消息队列中删除此消息，若消息未到则调用进程阻塞插入等待消息队列尾。 参数说明： msgid——消息队列描述符； msgp—— 用来存放要接收消息的用户消息缓冲msgbuf的地址； size ——msgp中数据数组的大小； type——用户要读的消息类型： ＝0--接收队列的第一个消息； ＞0--接收类型type的第一……\n\n[3] 幻灯片40：消息队列不再使用时，使用系统调用函数msgctl()删除消息队列。 msgctl(msgid,IPC_RMID,0); //撤消指定的消息队列",
+      "tip": "用自己的话说明“消息队列”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“消息队列”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "03_操作系统/2.6 进程通信.pptx",
+          "title": "2.6.3 消息缓冲通信",
+          "text": "消息队列是由若干消息缓冲区msgbuf构成的链表，它允许发送消息进程将消息挂入消息队列，也允许接收消息进程从消息队列上摘取消息。 消息队列是一个临界资源，针对同一消息队列的诸发送和接收进程必须互斥进入。",
+          "location": "幻灯片32",
+          "chunk_id": "0109d32a58ce0196",
+          "score": 0.865044493675232,
+          "vector_score": 0.6556544303894043
+        },
+        {
+          "source": "03_操作系统/2.6 进程通信.pptx",
+          "title": "3. 从消息队列接收消息",
+          "text": "命令格式： int msgrcv( int msgid, struct msgbuf*msgp, int size, int type, int flag)； 功能： 从指定的消息队列接收一个消息。将消息复制到msgp所指的msgbuf中，从消息队列中删除此消息，若消息未到则调用进程阻塞插入等待消息队列尾。 参数说明： msgid——消息队列描述符； msgp—— 用来存放要接收消息的用户消息缓冲msgbuf的地址； size ——msgp中数据数组的大小； type——用户要读的消息类型： ＝0--接收队列的第一个消息； ＞0--接收类型type的第一个消息； ＜0—接收小于或等于|type|的最低类型的第一个消息。 flag——规定若该队列无消息，操作系统核心应当做什么，可置0。",
+          "location": "幻灯片37",
+          "chunk_id": "3372f6e97043f5c3",
+          "score": 0.768776074019696,
+          "vector_score": 0.5743114352226257
+        },
+        {
+          "source": "03_操作系统/2.6 进程通信.pptx",
+          "title": "幻灯片40",
+          "text": "消息队列不再使用时，使用系统调用函数msgctl()删除消息队列。 msgctl(msgid,IPC_RMID,0); //撤消指定的消息队列",
+          "location": "幻灯片40",
+          "chunk_id": "dc8b39dd0feabd08",
+          "score": 0.73582660648033,
+          "vector_score": 0.610437273979187
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "消息队列",
+          "english": "",
+          "aliases": [],
+          "definition": "消息队列是一个临界资源，针对同一消息队列的诸发送和接收进程必须互斥进入。",
+          "source": "03_操作系统/2.6 进程通信.pptx",
+          "location": "幻灯片32",
+          "frequency": 1,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": true,
+    "source_top1": true,
+    "source_top4": true,
+    "covered_tags": [],
+    "covered_keywords": [
+      "临界资源",
+      "互斥",
+      "消息缓冲区",
+      "链表"
+    ],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 56,
+    "mode": "混合",
+    "expected": {
+      "id": "COURSE-006",
+      "course": "数据结构与算法",
+      "question": "快速排序的分区过程是怎样的？",
+      "kind": "流程混淆",
+      "question_type": "course_qa",
+      "tags": [
+        "快速排序",
+        "分区"
+      ],
+      "expected_sources": [
+        "04_数据结构与算法/分治算法讲稿-LeetCode经典案例详解 (1).pdf"
+      ],
+      "expected_locations": [
+        "第11页"
+      ],
+      "expected_keywords": [
+        "基准元素",
+        "小于",
+        "大于",
+        "递归"
+      ],
+      "expected_answer": "快速排序选择一个基准元素，将数组分为小于基准和大于基准的两部分，然后递归地对左右子数组排序；分区完成后不需要额外合并。",
+      "difficulty": "中等",
+      "source_type": "课件原文人工定位",
+      "generation_method": "依据快速排序思路分析整理",
+      "verified": false,
+      "verification_note": "AI已定位原文片段，提交前需由项目负责人最终核对表述。",
+      "q": "快速排序的分区过程是怎样的？"
+    },
+    "result": {
+      "q": "快速排序的分区过程是怎样的？",
+      "kind": "概念不清",
+      "tags": [
+        "快速排序"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] 第32页：实际应用中，快速排序通常不追求稳定性 2.2.9 Java实现代码 • /** * 快速排序 - Lomuto分区方案 */ public static void quickSort(int[] arr) { if (arr == null || arr.length <= 1) return; quickSort(arr, 0, arr.length - 1); } private static void quickSort(int[] arr, int low, int high) { if (low < high) { int pivotIndex……\n\n[2] 第14页：关键要点： 1. 基准元素的选择很重要，影响性能 2. 分区操作是原地进行的，不需要额外空间 3. 快速排序是不稳定排序（相等元素的相对位置可能改变） 💻 Java代码实现 import java.util.Arrays; import java.util.Random; public class QuickSort { private Random random = new Random(); // 快速排序主函数 public void quickSort(int[] nums) { if (nums == null || nums.length <……\n\n[3] 2.2 快速排序（Quick Sort）（第21页）：2.2.1 算法原理 快速排序是分治思想的典型应用，由Tony Hoare于1959年发明，是目前最常用的高效排序算法之一。 分治思想的核心步骤： 分解（Divide）：将数组划分为两个子数组，使得左子数组的所有元素都小于等于基准，右子数组的所 有元素都大于等于基准 解决（Conquer）：递归地对两个子数组进行快速排序 合并（Combine）：由于子数组已经就地排序，不需要额外合并操作 基准元素的选择： 可以选择第一个元素、最后一个元素、中间元素或随机元素 不同的选择会影响算法的最坏情况发生概率 常见策略：三数取中（Median-of-Three） 2……",
+      "tip": "用自己的话说明“快速排序”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“快速排序”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "04_数据结构与算法/排序算法详解.md.pdf",
+          "title": "第32页",
+          "text": "实际应用中，快速排序通常不追求稳定性 2.2.9 Java实现代码 • /** * 快速排序 - Lomuto分区方案 */ public static void quickSort(int[] arr) { if (arr == null || arr.length <= 1) return; quickSort(arr, 0, arr.length - 1); } private static void quickSort(int[] arr, int low, int high) { if (low < high) { int pivotIndex = lomutoPartition(arr, low, high); quickSort(arr, low, pivotIndex - 1); quickSort(arr, pivotIndex +",
+          "location": "第32页",
+          "chunk_id": "16db32ae92b70a0e",
+          "score": 0.9114903503656389,
+          "vector_score": 0.7144230008125305
+        },
+        {
+          "source": "04_数据结构与算法/分治算法讲稿-LeetCode经典案例详解 (1).pdf",
+          "title": "第14页",
+          "text": "关键要点： 1. 基准元素的选择很重要，影响性能 2. 分区操作是原地进行的，不需要额外空间 3. 快速排序是不稳定排序（相等元素的相对位置可能改变） 💻 Java代码实现 import java.util.Arrays; import java.util.Random; public class QuickSort { private Random random = new Random(); // 快速排序主函数 public void quickSort(int[] nums) { if (nums == null || nums.length <= 1) { return; } quickSort(nums, 0, nums.length - 1); } // 递归分治 private void quickSort(int[] nums, i",
+          "location": "第14页",
+          "chunk_id": "7fbb4b35008f8b3c",
+          "score": 0.8496425904298169,
+          "vector_score": 0.6801670789718628
+        },
+        {
+          "source": "04_数据结构与算法/排序算法详解.md.pdf",
+          "title": "2.2 快速排序（Quick Sort）",
+          "text": "2.2.1 算法原理 快速排序是分治思想的典型应用，由Tony Hoare于1959年发明，是目前最常用的高效排序算法之一。 分治思想的核心步骤： 分解（Divide）：将数组划分为两个子数组，使得左子数组的所有元素都小于等于基准，右子数组的所 有元素都大于等于基准 解决（Conquer）：递归地对两个子数组进行快速排序 合并（Combine）：由于子数组已经就地排序，不需要额外合并操作 基准元素的选择： 可以选择第一个元素、最后一个元素、中间元素或随机元素 不同的选择会影响算法的最坏情况发生概率 常见策略：三数取中（Median-of-Three） 2.2.2 Partition过程详解 Partition（划分）是快速排序的核心操作，其目的是将数组划分为两个部分。常用的分区方案有两种： 方案一：Hoare分区方案 Hoare分区是最早提出的分区方",
+          "location": "第21页",
+          "chunk_id": "5418038ecdb44e48",
+          "score": 0.8477802651868573,
+          "vector_score": 0.7416883707046509
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "快速排序",
+          "english": "QuickSort",
+          "aliases": [
+            "QuickSort"
+          ],
+          "definition": "快速排序是一种不稳定的排序算法，其空间复杂度为O(log2n)。",
+          "source": "04_数据结构与算法/分治算法讲稿-LeetCode经典案例详解 (1).pdf",
+          "location": "第11页",
+          "frequency": 2,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": false,
+    "source_top1": false,
+    "source_top4": true,
+    "covered_tags": [],
+    "covered_keywords": [
+      "基准元素",
+      "大于",
+      "小于",
+      "递归"
+    ],
+    "correct": false,
+    "refusal": null
+  },
+  {
+    "id": 57,
+    "mode": "混合",
+    "expected": {
+      "id": "COURSE-007",
+      "course": "数据结构与算法",
+      "question": "BFS和DFS分别使用什么数据结构？",
+      "kind": "概念不清",
+      "question_type": "course_qa",
+      "tags": [
+        "BFS",
+        "DFS"
+      ],
+      "expected_sources": [
+        "04_数据结构与算法/图论核心算法详解(1).pdf"
+      ],
+      "expected_locations": [
+        "第29页"
+      ],
+      "expected_keywords": [
+        "队列",
+        "栈",
+        "FIFO",
+        "LIFO"
+      ],
+      "expected_answer": "BFS使用队列，按FIFO顺序逐层扩展；DFS使用栈或递归，沿一条路径深入到底再回溯。",
+      "difficulty": "基础",
+      "source_type": "课件原文人工定位",
+      "generation_method": "依据BFS与DFS对比表整理",
+      "verified": false,
+      "verification_note": "AI已定位原文片段，提交前需由项目负责人最终核对表述。",
+      "q": "BFS和DFS分别使用什么数据结构？"
+    },
+    "result": {
+      "q": "BFS和DFS分别使用什么数据结构？",
+      "kind": "概念不清",
+      "tags": [
+        "数据结构",
+        "BFS",
+        "DFS"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] 幻灯片55：参考书目： 1、李春葆，《数据结构（第5版）》，清华大学出版社。 2、耿国华，《数据结构（C语言版）》，高等教育出版社。 3、孙玉胜，陈锐，等，《Python数据结构与算法》，清华大学出版社 4、陈锐、张志锋、马军霞等，《数据结构与算法详解》，人民邮电出版社。 5、严蔚敏，吴伟民，《数据结构（C语言版）》，清华大学出版社。 6、潘金贵译，《算法导论》，机械工业出版社。 7、《算法（第4版）》，人民邮电出版社。 8、陈锐，张建伟，马军霞等，《数据结构习题精解》，清华大学出版社。\n\n[2] 第29页：答案：C A对：递归和栈是等价的 B对：这是无向图环检测的经典方法 C错：DFS不保证最短路径，只保证访问所有可达顶点 D对：每个顶点和边最多访问一次 练习3：编程实现题 实现DFS，输出遍历顺序、discover/finish时间戳、以及DFS树（前驱数组）。 2.4 BFS与DFS对比 2.5 Java实现代码 2.5.1 BFS Java实现 • • • • 维度 BFS DFS 数据结构 队列（FIFO） 栈（LIFO） 遍历策略 逐层扩展 深入到底再回溯 最短路径 无权图保证 不保证 空间复杂度 O(V) O(V)（递归深度） 典型应用 最短路……\n\n[3] 第二章 图的搜索算法（第21页）：……py] = px; else { ufParent[py] = px; ufRank[px]++; } return true; } public static void main(String[] args) { SwingUtilities.invokeLater(() -> new KruskalAnimation().setVisible(true)); } } java 算法 数据结构 遍历特征 空间复杂度 BFS 队列 逐层扩展 O(V) DFS 栈/递归 深入到底再回溯 O(V) 应用 BFS DFS 最短路径(无权图) ✅ ❌ 21/66",
+      "tip": "用自己的话说明“数据结构”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“数据结构”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "04_数据结构与算法/第2章 线性表 .pptx",
+          "title": "幻灯片55",
+          "text": "参考书目： 1、李春葆，《数据结构（第5版）》，清华大学出版社。 2、耿国华，《数据结构（C语言版）》，高等教育出版社。 3、孙玉胜，陈锐，等，《Python数据结构与算法》，清华大学出版社 4、陈锐、张志锋、马军霞等，《数据结构与算法详解》，人民邮电出版社。 5、严蔚敏，吴伟民，《数据结构（C语言版）》，清华大学出版社。 6、潘金贵译，《算法导论》，机械工业出版社。 7、《算法（第4版）》，人民邮电出版社。 8、陈锐，张建伟，马军霞等，《数据结构习题精解》，清华大学出版社。",
+          "location": "幻灯片55",
+          "chunk_id": "385b80f272e67071",
+          "score": 0.8514401429891587,
+          "vector_score": 0.5809780955314636
+        },
+        {
+          "source": "04_数据结构与算法/图论核心算法详解(1).pdf",
+          "title": "第29页",
+          "text": "答案：C A对：递归和栈是等价的 B对：这是无向图环检测的经典方法 C错：DFS不保证最短路径，只保证访问所有可达顶点 D对：每个顶点和边最多访问一次 练习3：编程实现题 实现DFS，输出遍历顺序、discover/finish时间戳、以及DFS树（前驱数组）。 2.4 BFS与DFS对比 2.5 Java实现代码 2.5.1 BFS Java实现 • • • • 维度 BFS DFS 数据结构 队列（FIFO） 栈（LIFO） 遍历策略 逐层扩展 深入到底再回溯 最短路径 无权图保证 不保证 空间复杂度 O(V) O(V)（递归深度） 典型应用 最短路径、层次遍历 拓扑排序、强连通分量、回溯 完备性 有解时必能找到 有解时必能找到 最优性 无权图中最优 不保证最优 import java.util.*; public class BFSTraver",
+          "location": "第29页",
+          "chunk_id": "5e1d0913464b1c58",
+          "score": 0.7267672797627971,
+          "vector_score": 0.5667276382446289
+        },
+        {
+          "source": "04_数据结构与算法/图论核心算法详解(1).pdf",
+          "title": "第二章 图的搜索算法",
+          "text": "e if (ufRank[px] > ufRank[py]) ufParent[py] = px; else { ufParent[py] = px; ufRank[px]++; } return true; } public static void main(String[] args) { SwingUtilities.invokeLater(() -> new KruskalAnimation().setVisible(true)); } } java 算法 数据结构 遍历特征 空间复杂度 BFS 队列 逐层扩展 O(V) DFS 栈/递归 深入到底再回溯 O(V) 应用 BFS DFS 最短路径(无权图) ✅ ❌ 21/66",
+          "location": "第21页",
+          "chunk_id": "7ed0a131e41ada1e",
+          "score": 0.7211424972409695,
+          "vector_score": 0.5366681814193726
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "数据结构",
+          "english": "datastructure",
+          "aliases": [
+            "C语言版",
+            "datastructure"
+          ],
+          "definition": "2、耿国华，《数据结构（C语言版）》，高等教育出版社。",
+          "source": "04_数据结构与算法/第2章 线性表 .pptx",
+          "location": "幻灯片55",
+          "frequency": 3,
+          "confidence": "high"
+        },
+        {
+          "term": "BFS",
+          "english": "",
+          "aliases": [],
+          "definition": "",
+          "source": "04_数据结构与算法/图论核心算法详解(1).pdf",
+          "location": "第21页",
+          "frequency": 13,
+          "confidence": "medium"
+        },
+        {
+          "term": "深度优先搜索",
+          "english": "DFS",
+          "aliases": [
+            "DFS"
+          ],
+          "definition": "",
+          "source": "04_数据结构与算法/图论核心算法详解(1).pdf",
+          "location": "第26页",
+          "frequency": 1,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": false,
+    "source_top1": false,
+    "source_top4": true,
+    "covered_tags": [],
+    "covered_keywords": [
+      "FIFO",
+      "LIFO",
+      "栈",
+      "队列"
+    ],
+    "correct": true,
+    "refusal": null
+  },
+  {
+    "id": 58,
+    "mode": "混合",
+    "expected": {
+      "id": "COURSE-008",
+      "course": "人工智能与机器学习",
+      "question": "卷积神经网络为什么能提升图像分类效果？",
+      "kind": "概念不清",
+      "question_type": "course_qa",
+      "tags": [
+        "卷积神经网络",
+        "图像分类"
+      ],
+      "expected_sources": [
+        "01_人工智能与机器学习/10深度学习-第十章 计算机视觉.pptx"
+      ],
+      "expected_locations": [
+        "幻灯片8"
+      ],
+      "expected_keywords": [
+        "卷积神经网络",
+        "图像分类",
+        "深度学习"
+      ],
+      "expected_answer": "传统图像分类方法在复杂场景和大规模数据集上表现受限，卷积神经网络的兴起提升了图像分类性能，能够从图像中学习更有效的特征表示。",
+      "difficulty": "基础",
+      "source_type": "课件原文人工定位",
+      "generation_method": "依据计算机视觉方法介绍页整理",
+      "verified": false,
+      "verification_note": "AI已定位原文片段，提交前需由项目负责人最终核对表述。",
+      "q": "卷积神经网络为什么能提升图像分类效果？"
+    },
+    "result": {
+      "q": "卷积神经网络为什么能提升图像分类效果？",
+      "kind": "概念不清",
+      "tags": [
+        "卷积神经网络",
+        "图像分类"
+      ],
+      "reason": "当前按“概念不清”生成复习动作。",
+      "answer": "[1] 13.8.2 Fast R-CNN（第619页）：R‐CNN的主要性能瓶颈在于，对每个提议区域，卷积神经网络的前向传播是独立的，而没有共享计算。由于 这些区域通常有重叠，独立的特征抽取会导致重复的计算。Fast R-CNN (Girshick, 2015)对R‐CNN的主要改进 之一，是仅在整张图象上执行卷积神经网络的前向传播。 图13.8.2: Fast R‐CNN模型 图13.8.2中描述了Fast R‐CNN模型。它的主要计算如下： 1. 与R‐CNN相比，Fast R‐CNN用来提取特征的卷积神经网络的输入是整个图像，而不是各个提议区域。此 外，这个网络通常会参与训练。设输入为一张图像，将卷积神……\n\n[2] 第635页：练习 1. 在13.10.3节中，卷积输入X和转置的卷积输出Z具有相同的形状。他们的数值也相同吗？为什么？ 2. 使用矩阵乘法来实现卷积是否有效率？为什么？ Discussions181 13.11 全卷积网络 如13.9节中所介绍的那样，语义分割是对图像中的每个像素分类。全卷积网络（fully convolutional network， FCN）采用卷积神经网络实现了从图像像素到像素类别的变换(Long et al., 2015)。与我们之前在图像分类或 目标检测部分介绍的卷积神经网络不同，全卷积网络将中间层特征图的高和宽变换回输入图像的尺寸：这是……\n\n[3] 10.1.3 深度学习方法（幻灯片8）：传统图像分类方法在处理复杂场景和大规模数据集时表现受限 随着深度学习尤其是卷积神经网络的兴起，图像分类的性能得到了显著提升 AlexNet, 2012[4] DenseNet, 2017[5] [4] Krizhevsky, A., Sutskever, I., & Hinton, G. E. (2012). Imagenet classification with deep convolutional neural networks. Advances in neural information processing systems, 25. [5]……",
+      "tip": "用自己的话说明“卷积神经网络”的定义、输入输出和适用条件，再对照[1]修正。",
+      "test": "写出“卷积神经网络”与相邻概念的区别，并各举一个正例和反例。",
+      "hits": [
+        {
+          "source": "01_人工智能与机器学习/d2l-zh-pytorch.pdf",
+          "title": "13.8.2 Fast R-CNN",
+          "text": "R‐CNN的主要性能瓶颈在于，对每个提议区域，卷积神经网络的前向传播是独立的，而没有共享计算。由于 这些区域通常有重叠，独立的特征抽取会导致重复的计算。Fast R-CNN (Girshick, 2015)对R‐CNN的主要改进 之一，是仅在整张图象上执行卷积神经网络的前向传播。 图13.8.2: Fast R‐CNN模型 图13.8.2中描述了Fast R‐CNN模型。它的主要计算如下： 1. 与R‐CNN相比，Fast R‐CNN用来提取特征的卷积神经网络的输入是整个图像，而不是各个提议区域。此 外，这个网络通常会参与训练。设输入为一张图像，将卷积神经网络的输出的形状记为1 × c × h1 × w1； 2. 假设选择性搜索生成了n个提议区域。这些形状各异的提议区域在卷积神经网络的输出上分别标出了形 状各异的兴趣区域。然后，这些感兴趣的区域需要进",
+          "location": "第619页",
+          "chunk_id": "6db4b89f38d1892c",
+          "score": 0.9098216037287432,
+          "vector_score": 0.6842482089996338
+        },
+        {
+          "source": "01_人工智能与机器学习/d2l-zh-pytorch.pdf",
+          "title": "第635页",
+          "text": "练习 1. 在13.10.3节中，卷积输入X和转置的卷积输出Z具有相同的形状。他们的数值也相同吗？为什么？ 2. 使用矩阵乘法来实现卷积是否有效率？为什么？ Discussions181 13.11 全卷积网络 如13.9节中所介绍的那样，语义分割是对图像中的每个像素分类。全卷积网络（fully convolutional network， FCN）采用卷积神经网络实现了从图像像素到像素类别的变换(Long et al., 2015)。与我们之前在图像分类或 目标检测部分介绍的卷积神经网络不同，全卷积网络将中间层特征图的高和宽变换回输入图像的尺寸：这是 通过在13.10节中引入的转置卷积（transposed convolution）实现的。因此，输出的类别预测与输入图像在 像素级别上具有一一对应关系：通道维的输出即该位置对应像素的类别预测。 %ma",
+          "location": "第635页",
+          "chunk_id": "29612316a91c0ed3",
+          "score": 0.9024820709228516,
+          "vector_score": 0.6944046020507812
+        },
+        {
+          "source": "01_人工智能与机器学习/10深度学习-第十章 计算机视觉.pptx",
+          "title": "10.1.3 深度学习方法",
+          "text": "传统图像分类方法在处理复杂场景和大规模数据集时表现受限 随着深度学习尤其是卷积神经网络的兴起，图像分类的性能得到了显著提升 AlexNet, 2012[4] DenseNet, 2017[5] [4] Krizhevsky, A., Sutskever, I., & Hinton, G. E. (2012). Imagenet classification with deep convolutional neural networks. Advances in neural information processing systems, 25. [5] Huang, G., Liu, Z., Van Der Maaten, L., & Weinberger, K. Q. (2017). Densely connected convolutional ",
+          "location": "幻灯片8",
+          "chunk_id": "6f7b0e81cfbc7b7b",
+          "score": 0.8937608263901164,
+          "vector_score": 0.7126807570457458
+        }
+      ],
+      "term_cards": [
+        {
+          "term": "卷积神经网络",
+          "english": "CNN",
+          "aliases": [
+            "CNN",
+            "LeNet"
+          ],
+          "definition": "• 卷积神经网络（CNN）是一类特殊的神经网络，它可以包含多个卷积层。",
+          "source": "01_人工智能与机器学习/d2l-zh-pytorch.pdf",
+          "location": "第8页",
+          "frequency": 7,
+          "confidence": "high"
+        },
+        {
+          "term": "图像分类",
+          "english": "CIFAR-10",
+          "aliases": [
+            "CIFAR-10"
+          ],
+          "definition": "图像分类是指将输入图像归类到预定义的类别中的任务 一般的图像分类任务通常涉及的类别相对宽泛，例如左图所示，将图片分类为鸟、狗或橘子 细粒度的图像分类任务要求在已经分出基本类别的基础上，进行更加精细的子类划分。",
+          "source": "01_人工智能与机器学习/10深度学习-第十章 计算机视觉.pptx",
+          "location": "幻灯片3",
+          "frequency": 7,
+          "confidence": "high"
+        }
+      ]
+    },
+    "top1": false,
+    "source_top1": false,
+    "source_top4": true,
+    "covered_tags": [],
+    "covered_keywords": [
+      "卷积神经网络",
+      "图像分类",
+      "深度学习"
+    ],
+    "correct": true,
+    "refusal": null
+  }
+]

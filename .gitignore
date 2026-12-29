@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 课程项目本地数据与大文件
+data/history.jsonl
+data/index.faiss
+data/chunks.json
+data/raw/*
+!data/raw/课程笔记.md
+!data/raw/README.md
+model/
+*.zip
+install.log
+Thumbs.db
+.DS_Store
+data/practice_attempts.jsonl
+data/review_progress.json
+src/backup/

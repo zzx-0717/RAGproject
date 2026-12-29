@@ -1,0 +1,10 @@
+streamlit
+python-docx
+python-pptx
+pymupdf
+rank-bm25
+faiss-cpu
+onnxruntime
+tokenizers
+requests
+matplotlib

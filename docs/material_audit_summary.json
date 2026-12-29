@@ -1,0 +1,89 @@
+{
+  "generated_at": "2026-12-25T21:35:31",
+  "raw_directory": "D:\\RAGproject\\data\\raw",
+  "total_files": 75,
+  "total_size_mb": 340.4,
+  "total_chunks": 14133,
+  "total_text_chars": 3864218,
+  "status": {
+    "可解析": 75
+  },
+  "duplicate_file_groups": 0,
+  "duplicate_files": 0,
+  "by_course": {
+    "01_人工智能与机器学习": {
+      "files": 24,
+      "parsed": 24,
+      "failed": 0,
+      "empty": 0,
+      "chunks": 5160,
+      "chars": 1386048,
+      "size_mb": 242.27
+    },
+    "02_大数据_Hadoop_Hive": {
+      "files": 12,
+      "parsed": 12,
+      "failed": 0,
+      "empty": 0,
+      "chunks": 957,
+      "chars": 220908,
+      "size_mb": 22.21
+    },
+    "03_操作系统": {
+      "files": 10,
+      "parsed": 10,
+      "failed": 0,
+      "empty": 0,
+      "chunks": 557,
+      "chars": 74327,
+      "size_mb": 13.19
+    },
+    "04_数据结构与算法": {
+      "files": 19,
+      "parsed": 19,
+      "failed": 0,
+      "empty": 0,
+      "chunks": 1689,
+      "chars": 456431,
+      "size_mb": 22.09
+    },
+    "05_Java与编程基础": {
+      "files": 7,
+      "parsed": 7,
+      "failed": 0,
+      "empty": 0,
+      "chunks": 470,
+      "chars": 117261,
+      "size_mb": 19.21
+    },
+    "06_Python与数据分析": {
+      "files": 1,
+      "parsed": 1,
+      "failed": 0,
+      "empty": 0,
+      "chunks": 321,
+      "chars": 104484,
+      "size_mb": 8.81
+    },
+    "07_Linux与工具": {
+      "files": 1,
+      "parsed": 1,
+      "failed": 0,
+      "empty": 0,
+      "chunks": 4969,
+      "chars": 1504129,
+      "size_mb": 12.63
+    },
+    "根目录": {
+      "files": 1,
+      "parsed": 1,
+      "failed": 0,
+      "empty": 0,
+      "chunks": 10,
+      "chars": 630,
+      "size_mb": 0.0
+    }
+  },
+  "duplicates": [],
+  "failed_or_empty": []
+}
