@@ -6,14 +6,13 @@
 
 所有结果均为自动抽取候选，报告和界面应标注“待人工校对”。
 """
+
 from __future__ import annotations
 
 import csv
 import json
 import re
-from collections import Counter, defaultdict
 from datetime import datetime
-from pathlib import Path
 
 from core import DATA, Chunk, aliases, TERM_STOPWORDS
 
@@ -21,21 +20,113 @@ TERM_JSON = DATA / "term_dictionary.json"
 TERM_CSV = DATA / "term_candidates.csv"
 
 GENERIC = set(TERM_STOPWORDS) | {
-    "一个过程", "这个过程", "如下", "所示", "意味着", "也就是说",
+    "一个过程",
+    "这个过程",
+    "如下",
+    "所示",
+    "意味着",
+    "也就是说",
 }
 
 BAD_PREFIXES = (
-    "使用", "说明", "创建", "查询", "工作", "首先", "一般", "传统", "例如",
-    "比如", "对于", "关于", "所谓", "需要", "可以", "通过", "进行", "表示",
-    "称为", "这个", "那个", "这里", "那里", "其中", "因此", "所以", "但是", "如图", "例如",
-    "本例", "如下", "同时", "另外", "给定", "根据", "按照", "为了", "由于", "如果",
-    "经常", "往往", "大多", "很多", "许多", "一些", "某个", "某种", "这种", "那种",
-    "统计", "输出", "输入", "计算", "实现", "提供", "支持", "允许", "要求", "保证",
-    "显示", "展示", "介绍", "描述", "解释", "采用", "还有", "也", "还", "就", "请",
+    "使用",
+    "说明",
+    "创建",
+    "查询",
+    "工作",
+    "首先",
+    "一般",
+    "传统",
+    "例如",
+    "比如",
+    "对于",
+    "关于",
+    "所谓",
+    "需要",
+    "可以",
+    "通过",
+    "进行",
+    "表示",
+    "称为",
+    "这个",
+    "那个",
+    "这里",
+    "那里",
+    "其中",
+    "因此",
+    "所以",
+    "但是",
+    "如图",
+    "例如",
+    "本例",
+    "如下",
+    "同时",
+    "另外",
+    "给定",
+    "根据",
+    "按照",
+    "为了",
+    "由于",
+    "如果",
+    "经常",
+    "往往",
+    "大多",
+    "很多",
+    "许多",
+    "一些",
+    "某个",
+    "某种",
+    "这种",
+    "那种",
+    "统计",
+    "输出",
+    "输入",
+    "计算",
+    "实现",
+    "提供",
+    "支持",
+    "允许",
+    "要求",
+    "保证",
+    "显示",
+    "展示",
+    "介绍",
+    "描述",
+    "解释",
+    "采用",
+    "还有",
+    "也",
+    "还",
+    "就",
+    "请",
 )
 BAD_SUFFIX = (
-    "的", "了", "在", "是", "为", "有", "和", "与", "及", "或", "而", "把", "被",
-    "让", "使", "给", "对", "从", "向", "到", "以", "于", "就", "也", "都", "还",
+    "的",
+    "了",
+    "在",
+    "是",
+    "为",
+    "有",
+    "和",
+    "与",
+    "及",
+    "或",
+    "而",
+    "把",
+    "被",
+    "让",
+    "使",
+    "给",
+    "对",
+    "从",
+    "向",
+    "到",
+    "以",
+    "于",
+    "就",
+    "也",
+    "都",
+    "还",
 )
 BAD_INNER = ("的", "了", "在", "是", "我", "你", "他", "它", "这", "那", "如何", "怎么", "为什么")
 
@@ -56,9 +147,32 @@ SEED_EN_TERMS = {
     "Shuffle": r"shuffle",
 }
 EN_STOPWORDS = {
-    "THE", "AND", "FOR", "WITH", "THIS", "THAT", "FROM", "WHERE", "SELECT",
-    "CREATE", "TABLE", "GROUP", "ORDER", "JOIN", "INSERT", "VALUES", "NULL",
-    "TRUE", "FALSE", "HTTP", "HTTPS", "URL", "JSON", "CSV", "HTML", "PDF",
+    "THE",
+    "AND",
+    "FOR",
+    "WITH",
+    "THIS",
+    "THAT",
+    "FROM",
+    "WHERE",
+    "SELECT",
+    "CREATE",
+    "TABLE",
+    "GROUP",
+    "ORDER",
+    "JOIN",
+    "INSERT",
+    "VALUES",
+    "NULL",
+    "TRUE",
+    "FALSE",
+    "HTTP",
+    "HTTPS",
+    "URL",
+    "JSON",
+    "CSV",
+    "HTML",
+    "PDF",
 }
 SENT_SPLIT_RE = re.compile(r"(?<=[。！？])")
 
@@ -71,6 +185,7 @@ def load_chunks():
             fields = set(Chunk._fields)
             return [Chunk(**{k: v for k, v in item.items() if k in fields}) for item in raw]
     from core import iter_material_files, chunks
+
     return [row for p in iter_material_files() for row in chunks(p)]
 
 
@@ -114,9 +229,15 @@ def valid_definition(definition: str) -> bool:
         return False
     if definition.count("。") > 2 or definition.count("；") > 2:
         return False
-    if "$" in definition or re.search(r"\b(?:SELECT|FROM|WHERE|CREATE|TABLE|GROUP|ORDER)\b", definition, re.I):
+    if "$" in definition or re.search(
+        r"\b(?:SELECT|FROM|WHERE|CREATE|TABLE|GROUP|ORDER)\b", definition, re.I
+    ):
         return False
-    if re.search(r"https?://|root@|#\s*\w+|^\s*(?:def|class|import|from|return|for|if|while)\b", definition, re.I | re.M):
+    if re.search(
+        r"https?://|root@|#\s*\w+|^\s*(?:def|class|import|from|return|for|if|while)\b",
+        definition,
+        re.I | re.M,
+    ):
         return False
     if re.search(r"[{};=<>]", definition) and not re.search(r"[\u4e00-\u9fff]{4,}", definition):
         return False
@@ -146,14 +267,17 @@ def add_occurrence(store, canonical, alias, definition, chunk, confidence):
     alias = clean_term(alias or "")
     if not valid_term(canonical):
         return
-    item = store.setdefault(canonical, {
-        "canonical": canonical,
-        "aliases": set(),
-        "definitions": [],
-        "sources": [],
-        "frequency": 0,
-        "confidence": confidence,
-    })
+    item = store.setdefault(
+        canonical,
+        {
+            "canonical": canonical,
+            "aliases": set(),
+            "definitions": [],
+            "sources": [],
+            "frequency": 0,
+            "confidence": confidence,
+        },
+    )
     if alias and valid_term(alias) and alias != canonical:
         item["aliases"].add(alias)
     if definition:
@@ -194,9 +318,23 @@ def extract():
             # 中文术语后接英文/缩写，或英文缩写后接中文解释。
             definition = first_sentence(text, match.start())
             if re.search(r"[\u4e00-\u9fff]", left) and re.search(r"[A-Za-z]", right):
-                add_occurrence(store, left, right, definition if valid_definition(definition) else "", chunk, "high")
+                add_occurrence(
+                    store,
+                    left,
+                    right,
+                    definition if valid_definition(definition) else "",
+                    chunk,
+                    "high",
+                )
             elif re.fullmatch(r"[A-Z0-9_\- ]{2,12}", left) and re.search(r"[\u4e00-\u9fff]", right):
-                add_occurrence(store, right, left, definition if valid_definition(definition) else "", chunk, "high")
+                add_occurrence(
+                    store,
+                    right,
+                    left,
+                    definition if valid_definition(definition) else "",
+                    chunk,
+                    "high",
+                )
 
         # 只保留在多个课件块中出现的英文缩写；不根据“缩写附近有中文”臆造定义。
         for match in ACRONYM_RE.finditer(text):
@@ -235,7 +373,9 @@ def extract():
                 re.I,
             ):
                 continue
-            if re.search(r"(?:是指|定义为|是一种|是一个|是一类|指的是|[:：]\s*(?:指|是|为))", definition):
+            if re.search(
+                r"(?:是指|定义为|是一种|是一个|是一类|指的是|[:：]\s*(?:指|是|为))", definition
+            ):
                 best_definition = definition
                 break
             if not best_definition and re.search(r"[\u4e00-\u9fff]{8,}", definition):
@@ -253,18 +393,22 @@ def extract():
     for canonical, item in store.items():
         aliases_list = sorted(item["aliases"])
         english = next((a for a in aliases_list if re.fullmatch(r"[A-Za-z0-9_+\- ]{2,40}", a)), "")
-        terms.append({
-            "term": canonical,
-            "canonical": canonical,
-            "english": english,
-            "aliases": aliases_list,
-            "definition": item["definitions"][0] if item["definitions"] else "",
-            "definitions": item["definitions"][:3],
-            "sources": item["sources"][:5],
-            "frequency": item["frequency"],
-            "confidence": item["confidence"],
-            "status": "seed_candidate_pending_review" if canonical in seed_canonicals else "auto_candidate",
-        })
+        terms.append(
+            {
+                "term": canonical,
+                "canonical": canonical,
+                "english": english,
+                "aliases": aliases_list,
+                "definition": item["definitions"][0] if item["definitions"] else "",
+                "definitions": item["definitions"][:3],
+                "sources": item["sources"][:5],
+                "frequency": item["frequency"],
+                "confidence": item["confidence"],
+                "status": "seed_candidate_pending_review"
+                if canonical in seed_canonicals
+                else "auto_candidate",
+            }
+        )
 
     terms.sort(key=lambda x: (x["confidence"] != "high", -x["frequency"], x["term"]))
     result = {
@@ -280,8 +424,14 @@ def extract():
         writer = csv.DictWriter(
             f,
             fieldnames=[
-                "term", "english", "aliases", "definition", "frequency",
-                "confidence", "status", "sources",
+                "term",
+                "english",
+                "aliases",
+                "definition",
+                "frequency",
+                "confidence",
+                "status",
+                "sources",
             ],
             quoting=csv.QUOTE_ALL,
         )
@@ -290,8 +440,14 @@ def extract():
             row = {
                 key: item.get(key, "")
                 for key in [
-                    "term", "english", "aliases", "definition", "frequency",
-                    "confidence", "status", "sources",
+                    "term",
+                    "english",
+                    "aliases",
+                    "definition",
+                    "frequency",
+                    "confidence",
+                    "status",
+                    "sources",
                 ]
             }
             row["aliases"] = "|".join(item["aliases"])
@@ -302,7 +458,7 @@ def extract():
     print(f"抽取术语 {len(terms)} 个：{TERM_JSON}")
     print(f"候选 CSV：{TERM_CSV}")
     high = sum(x["confidence"] == "high" for x in terms)
-    print(f"高置信 {high} 个，中置信 {len(terms)-high} 个")
+    print(f"高置信 {high} 个，中置信 {len(terms) - high} 个")
 
 
 if __name__ == "__main__":

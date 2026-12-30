@@ -136,8 +136,12 @@ background:radial-gradient(circle at 92% 130%,#ffffff22 0 16%,transparent 16.3% 
 """
 HERO = """<div class="hero"><div class="logo">📚</div><div><h1>智学错题本</h1>
 <small>基于检索增强生成的知识点复盘、错题归因与复习建议系统</small></div></div>"""
-COLORS = dict(zip(['概念不清','流程混淆','计算或操作失误','记忆不牢','资料缺失'],
-                  ['blue','purple','orange','green','red']))
+COLORS = dict(
+    zip(
+        ["概念不清", "流程混淆", "计算或操作失误", "记忆不牢", "资料缺失"],
+        ["blue", "purple", "orange", "green", "red"],
+    )
+)
 
 
 def section(title):
@@ -145,112 +149,122 @@ def section(title):
 
 
 def badge(text, color=None):
-    return f'<span class="chip {color or COLORS.get(text,"blue")}">{escape(text)}</span>'
+    return f'<span class="chip {color or COLORS.get(text, "blue")}">{escape(text)}</span>'
 
 
 def tips(r):
-    if r.get('kind') == '资料缺失':
+    if r.get("kind") == "资料缺失":
         return
-    tip = r.get('tip') or ''
-    test = r.get('test') or ''
+    tip = r.get("tip") or ""
+    test = r.get("test") or ""
     if not tip and not test:
         return
     st.html(f"""<div class="tips">
-      {f'<div class="note green"><b>复习建议</b>{escape(tip)}</div>' if tip else ''}
-      {f'<div class="note orange"><b>自测题</b>{escape(test)}</div>' if test else ''}
+      {f'<div class="note green"><b>复习建议</b>{escape(tip)}</div>' if tip else ""}
+      {f'<div class="note orange"><b>自测题</b>{escape(test)}</div>' if test else ""}
     </div>""")
 
 
 def term_cards(r):
-    cards = r.get('term_cards') or []
+    cards = r.get("term_cards") or []
     if not cards:
-        return ''
-    confidence_label = {'high': '高置信候选', 'medium': '中置信候选', 'low': '低置信候选'}.get
+        return ""
     html = ['<div class="term-grid">']
     for card in cards:
-        aliases = [a for a in card.get('aliases', []) if a and a != card.get('term')]
-        source = card.get('source', '')
-        location = card.get('location', '')
-        source_text = escape(citation(card)) if source else '来源信息待补全'
-        definition = short(card.get('definition') or '定义待补充，请对照原文。',180)
-        html.append(f'''
+        aliases = [a for a in card.get("aliases", []) if a and a != card.get("term")]
+        source = card.get("source", "")
+        source_text = escape(citation(card)) if source else "来源信息待补全"
+        definition = short(card.get("definition") or "定义待补充，请对照原文。", 180)
+        html.append(f"""
         <div class="term-card">
           <div class="term-head">
-            <span class="term-name">{escape(card.get('term', ''))}</span>
-            {f'<span class="term-en">{escape(card.get("english", ""))}</span>' if card.get('english') else ''}
-            {''.join(f'<span class="term-alias">{escape(a)}</span>' for a in aliases[:3])}
+            <span class="term-name">{escape(card.get("term", ""))}</span>
+            {f'<span class="term-en">{escape(card.get("english", ""))}</span>' if card.get("english") else ""}
+            {"".join(f'<span class="term-alias">{escape(a)}</span>' for a in aliases[:3])}
           </div>
-          {f'<div class="term-def">{escape(definition)}</div>' if definition else ''}
+          {f'<div class="term-def">{escape(definition)}</div>' if definition else ""}
           <div class="term-src">课程资料自动提取 · 仅供参考<br>{source_text}</div>
-        </div>''')
-    html.append('</div>')
-    return ''.join(html)
+        </div>""")
+    html.append("</div>")
+    return "".join(html)
 
 
 def show_sources(hits):
     """保留答案编号，按位置展示原文。"""
-    groups=grouped_sources(hits)
-    for offset in range(0,len(groups),3):
-        label='查看引用来源（最多 3 条）' if offset==0 else '查看其余历史引用'
+    groups = grouped_sources(hits)
+    for offset in range(0, len(groups), 3):
+        label = "查看引用来源（最多 3 条）" if offset == 0 else "查看其余历史引用"
         with st.expander(label):
-            for group in groups[offset:offset+3]:
-                h=group[0][1]
-                nums=' '.join(f'[{i}]' for i,_ in group)
-                title=h.get('title') or ''
-                st.html(f'<div class="copy"><b class="ref">{nums}</b> <b>{escape(citation(h))}</b></div>')
-                if title and title!=h.get('location'):
-                    st.text('章节 · '+title)
-                st.text(short(h.get('text',''),260))
-                if len(group)>1 or len(h.get('text',''))>260:
-                    with st.expander('展开完整原文 '+nums):
-                        for n,part in group:
-                            st.text(f'[{n}] '+str(part.get('text') or ''))
+            for group in groups[offset : offset + 3]:
+                h = group[0][1]
+                nums = " ".join(f"[{i}]" for i, _ in group)
+                title = h.get("title") or ""
+                st.html(
+                    f'<div class="copy"><b class="ref">{nums}</b> <b>{escape(citation(h))}</b></div>'
+                )
+                if title and title != h.get("location"):
+                    st.text("章节 · " + title)
+                st.text(short(h.get("text", ""), 260))
+                if len(group) > 1 or len(h.get("text", "")) > 260:
+                    with st.expander("展开完整原文 " + nums):
+                        for n, part in group:
+                            st.text(f"[{n}] " + str(part.get("text") or ""))
 
 
-def result(r, records=(), key='current'):
+def result(r, records=(), key="current"):
     st.html(f'<div class="question"><b>我的问题</b>{escape(r.get("q", ""))}</div>')
-    section('直接回答')
-    if not r.get('hits'):
-        st.warning('资料不足，未找到可引用的课件证据。')
+    section("直接回答")
+    if not r.get("hits"):
+        st.warning("资料不足，未找到可引用的课件证据。")
     else:
-        st.caption({'本地摘录':'以下为课件原文摘录，不是模型生成的完整答案',
-                    '模型生成':'以下由大模型根据检索证据生成，引用编号对应下方来源'
-                    }.get(r.get('answer_mode'),'旧记录未注明生成方式，请核对课件原文。'))
-        if not r.get('term_cards'):
-            subject=re.split(r'和|与|的|是|怎么|如何|什么',r['q'].strip())[0]
-            if not subject or not any(subject.casefold() in (h.get('text') or '').casefold() for h in r['hits']):
-                st.warning('资料可能不足，以下片段未必能回答问题，请先核对原文。')
-    answer=re.sub(r'(\[\d+\])',r'<span class="ref">\1</span>',escape(r.get('answer','')))
+        st.caption(
+            {
+                "本地摘录": "以下为课件原文摘录，不是模型生成的完整答案",
+                "模型生成": "以下由大模型根据检索证据生成，引用编号对应下方来源",
+            }.get(r.get("answer_mode"), "旧记录未注明生成方式，请核对课件原文。")
+        )
+        if not r.get("term_cards"):
+            subject = re.split(r"和|与|的|是|怎么|如何|什么", r["q"].strip())[0]
+            if not subject or not any(
+                subject.casefold() in (h.get("text") or "").casefold() for h in r["hits"]
+            ):
+                st.warning("资料可能不足，以下片段未必能回答问题，请先核对原文。")
+    answer = re.sub(r"(\[\d+\])", r'<span class="ref">\1</span>', escape(r.get("answer", "")))
     st.html(f'<div class="copy">{answer}</div>')
 
     diagnosis(r)
-    tags=r.get('tags') or []
+    tags = r.get("tags") or []
     if tags:
-        section('知识点')
-        selected=st.pills('知识点',range(len(tags)),format_func=lambda i:plain_label(tags[i]),
-                          key='tag_'+key,label_visibility='collapsed')
-        if selected is not None and selected<len(tags):
-            tag=tags[selected]
-            for item in [x for x in records if tag in x.get('tags',[])][-5:][::-1]:
-                st.text(short(item.get('q',''),100))
-            for i,h in enumerate(r.get('hits',[]),1):
-                if tag.lower() in str(h.get('text','')).lower():
-                    st.text(f'[{i}] '+short(h.get('text',''),240))
+        section("知识点")
+        selected = st.pills(
+            "知识点",
+            range(len(tags)),
+            format_func=lambda i: plain_label(tags[i]),
+            key="tag_" + key,
+            label_visibility="collapsed",
+        )
+        if selected is not None and selected < len(tags):
+            tag = tags[selected]
+            for item in [x for x in records if tag in x.get("tags", [])][-5:][::-1]:
+                st.text(short(item.get("q", ""), 100))
+            for i, h in enumerate(r.get("hits", []), 1):
+                if tag.lower() in str(h.get("text", "")).lower():
+                    st.text(f"[{i}] " + short(h.get("text", ""), 240))
 
-    cards=r.get('term_cards') or []
+    cards = r.get("term_cards") or []
     if cards:
-        section('术语证据链')
-        st.html(term_cards({'term_cards':cards[:2]}))
-        if len(cards)>2:
-            with st.expander('展开更多术语'):
-                st.html(term_cards({'term_cards':cards[2:]}))
+        section("术语证据链")
+        st.html(term_cards({"term_cards": cards[:2]}))
+        if len(cards) > 2:
+            with st.expander("展开更多术语"):
+                st.html(term_cards({"term_cards": cards[2:]}))
 
-    if r.get('hits'):
+    if r.get("hits"):
         evidence(r)
-        show_sources(r['hits'])
+        show_sources(r["hits"])
 
-    section('复习行动')
-    if r.get('kind') == '资料缺失':
-        st.info('请补充相关课件或切换课程范围，再核对哪些原句能支持你的答案。')
+    section("复习行动")
+    if r.get("kind") == "资料缺失":
+        st.info("请补充相关课件或切换课程范围，再核对哪些原句能支持你的答案。")
     else:
         tips(r)

@@ -4,12 +4,12 @@
 运行：
     .venv/Scripts/python src/build_course_questions.py
 """
+
 from __future__ import annotations
 
 import json
 import re
 from collections import defaultdict
-from pathlib import Path
 
 from core import DATA, chunks, course_name, iter_material_files
 
@@ -18,8 +18,21 @@ TARGET_PER_COURSE = 10
 MAX_ANSWER_CHARS = 260
 
 GENERIC_TITLES = {
-    "目录", "引言", "概述", "总结", "小结", "思考题", "习题", "作业",
-    "第一章", "第二章", "第三章", "第四章", "第五章", "第六章", "第七章",
+    "目录",
+    "引言",
+    "概述",
+    "总结",
+    "小结",
+    "思考题",
+    "习题",
+    "作业",
+    "第一章",
+    "第二章",
+    "第三章",
+    "第四章",
+    "第五章",
+    "第六章",
+    "第七章",
 }
 
 DEFINITION_RE = re.compile(
@@ -50,12 +63,41 @@ def valid_concept(concept: str, title: str) -> bool:
         return False
     if re.fullmatch(r"[\d\.\s\-_]+", concept):
         return False
-    if any(bad in concept for bad in (
-        "我们", "他们", "这个", "那个", "这里", "因此", "所以",
-        "以下", "哪个", "什么", "____", "邮箱", "电话", "QQ", "http",
-        "该", "分别", "可以", "用于", "解决", "包括", "通过", "利用",
-        "使得", "具有", "表示", "进行", "实现", "获得", "得到",
-    )):
+    if any(
+        bad in concept
+        for bad in (
+            "我们",
+            "他们",
+            "这个",
+            "那个",
+            "这里",
+            "因此",
+            "所以",
+            "以下",
+            "哪个",
+            "什么",
+            "____",
+            "邮箱",
+            "电话",
+            "QQ",
+            "http",
+            "该",
+            "分别",
+            "可以",
+            "用于",
+            "解决",
+            "包括",
+            "通过",
+            "利用",
+            "使得",
+            "具有",
+            "表示",
+            "进行",
+            "实现",
+            "获得",
+            "得到",
+        )
+    ):
         return False
     if re.search(r"第[一二三四五六七八九十\d]+[页章节]", concept):
         return False
@@ -75,7 +117,9 @@ def valid_answer(answer: str) -> bool:
 def normalize_concept(concept: str) -> str:
     concept = clean_concept(concept)
     # “KITTI数据集 该数据集是用于……”只保留真正的主语。
-    concept = re.split(r"(?:该|这|其)(?:数据集|模型|算法|方法|系统|过程|操作|参数|指标)?", concept)[0]
+    concept = re.split(r"(?:该|这|其)(?:数据集|模型|算法|方法|系统|过程|操作|参数|指标)?", concept)[
+        0
+    ]
     concept = re.sub(
         r"(?:的)?(?:经典定义|基本定义|定义|含义|作用|功能|用途|分别|主要|通常|一般)$",
         "",
@@ -131,22 +175,24 @@ def main() -> None:
             seen_concepts[course].add(concept)
             seen_questions.add(question)
 
-            by_course[course].append({
-                "question": question,
-                "kind": error_type,
-                "question_type": "course_qa",
-                "tags": [concept],
-                "expected_sources": [chunk.source],
-                "expected_locations": [chunk.location],
-                "expected_titles": [chunk.title],
-                "expected_keywords": [concept],
-                "expected_answer": answer[:MAX_ANSWER_CHARS],
-                "difficulty": "基础",
-                "source_type": "课件原文规则抽取",
-                "generation_method": "deterministic_definition_or_function_template",
-                "verified": False,
-                "verification_note": "自动生成的候选评测题，提交报告前需人工核对答案、来源和问题表述。",
-            })
+            by_course[course].append(
+                {
+                    "question": question,
+                    "kind": error_type,
+                    "question_type": "course_qa",
+                    "tags": [concept],
+                    "expected_sources": [chunk.source],
+                    "expected_locations": [chunk.location],
+                    "expected_titles": [chunk.title],
+                    "expected_keywords": [concept],
+                    "expected_answer": answer[:MAX_ANSWER_CHARS],
+                    "difficulty": "基础",
+                    "source_type": "课件原文规则抽取",
+                    "generation_method": "deterministic_definition_or_function_template",
+                    "verified": False,
+                    "verification_note": "自动生成的候选评测题，提交报告前需人工核对答案、来源和问题表述。",
+                }
+            )
 
     selected = []
     for course in sorted(by_course):

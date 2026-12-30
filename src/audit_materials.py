@@ -7,6 +7,7 @@
     data/material_audit.csv
     docs/material_audit_summary.json
 """
+
 from __future__ import annotations
 
 import csv
@@ -68,7 +69,8 @@ def main() -> None:
     DOCS.mkdir(exist_ok=True)
 
     files = sorted(
-        p for p in RAW.rglob("*")
+        p
+        for p in RAW.rglob("*")
         if p.is_file() and p.suffix.lower() in SUPPORTED and not p.name.startswith("~$")
     )
 
@@ -85,40 +87,58 @@ def main() -> None:
         chunk_count, char_count, chunk_error = count_chunks(path)
         error = page_error or chunk_error
 
-        records.append({
-            "file_id": f"M{idx:03d}",
-            "course": course_of(path),
-            "relative_path": str(path.relative_to(RAW)),
-            "file_name": path.name,
-            "extension": path.suffix.lower().lstrip("."),
-            "size_mb": round(size / 1024 / 1024, 3),
-            "text_pages": page_count,
-            "text_chunks": chunk_count,
-            "text_chars": char_count,
-            "status": "解析失败" if error else ("无文本" if chunk_count == 0 else "可解析"),
-            "error": error,
-            "sha256": digest,
-        })
+        records.append(
+            {
+                "file_id": f"M{idx:03d}",
+                "course": course_of(path),
+                "relative_path": str(path.relative_to(RAW)),
+                "file_name": path.name,
+                "extension": path.suffix.lower().lstrip("."),
+                "size_mb": round(size / 1024 / 1024, 3),
+                "text_pages": page_count,
+                "text_chunks": chunk_count,
+                "text_chars": char_count,
+                "status": "解析失败" if error else ("无文本" if chunk_count == 0 else "可解析"),
+                "error": error,
+                "sha256": digest,
+            }
+        )
 
-    duplicate_paths = {
-        p for paths in hash_groups.values() if len(paths) > 1 for p in paths
-    }
+    duplicate_paths = {p for paths in hash_groups.values() if len(paths) > 1 for p in paths}
     for row in records:
         row["duplicate"] = "是" if row["relative_path"] in duplicate_paths else "否"
 
     fields = [
-        "file_id", "course", "relative_path", "file_name", "extension", "size_mb",
-        "text_pages", "text_chunks", "text_chars", "status", "duplicate", "error", "sha256",
+        "file_id",
+        "course",
+        "relative_path",
+        "file_name",
+        "extension",
+        "size_mb",
+        "text_pages",
+        "text_chunks",
+        "text_chars",
+        "status",
+        "duplicate",
+        "error",
+        "sha256",
     ]
     with AUDIT_CSV.open("w", encoding="utf-8-sig", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fields)
         writer.writeheader()
         writer.writerows(records)
 
-    by_course = defaultdict(lambda: {
-        "files": 0, "parsed": 0, "failed": 0, "empty": 0,
-        "chunks": 0, "chars": 0, "size_mb": 0.0,
-    })
+    by_course = defaultdict(
+        lambda: {
+            "files": 0,
+            "parsed": 0,
+            "failed": 0,
+            "empty": 0,
+            "chunks": 0,
+            "chars": 0,
+            "size_mb": 0.0,
+        }
+    )
     for row in records:
         c = by_course[row["course"]]
         c["files"] += 1
@@ -151,13 +171,12 @@ def main() -> None:
         "duplicates": duplicate_groups,
         "failed_or_empty": [
             {k: r[k] for k in ("relative_path", "status", "error")}
-            for r in records if r["status"] != "可解析"
+            for r in records
+            if r["status"] != "可解析"
         ],
     }
 
-    SUMMARY_JSON.write_text(
-        json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8"
-    )
+    SUMMARY_JSON.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
 
     print(json.dumps(summary, ensure_ascii=False, indent=2))
     print(f"\n审计表已写入：{AUDIT_CSV}")
